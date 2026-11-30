@@ -1,0 +1,60 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+pej {'ok': True, 'n': (4, 4), 's': 20, 'od_startu': 20}
+pracuj {'ok': True, 'n': 14, 's': 26, 'od_startu': 47}
+ncbj {'ok': True, 'n': 6, 's': 11, 'od_startu': 57}
+kprm: 293 na liście, 0 w terminie
+kprm {'ok': False, 'err': 'KPRM: pusta lista', 's': 115, 'od_startu': 172}
+clor {'ok': True, 'n': 3, 's': 1, 'od_startu': 173}
+lista kznpp: 11 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (11, 0), 's': 2, 'od_startu': 175}
+lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
+lista snn: 61 ofert, stron 8, 15 s, pełna: True
+snn {'ok': True, 'n': (61, 0), 's': 15, 'od_startu': 191}
+szc {'ok': True, 'n': (16, 0), 's': 2, 'od_startu': 193}
+hpc {'ok': True, 'n': (208, 0), 's': 17, 'od_startu': 210}
+iter {'ok': True, 'n': (27, 0), 's': 4, 'od_startu': 214}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1383517", "contestNo": "TAL-NENP20261117-001", "column": ["Consultant - Country Nuclear Power Profiles (CNPP)", "[\"Austria-Vienna-Vienna-IAEA Headquarters\"]", "2026-12-11, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 23}
+iaea {'ok': True, 'n': (22, 0), 's': 2, 'od_startu': 215}
+lista edfuk: 24 ofert, stron 3, 4 s, pełna: True
+edfuk {'ok': True, 'n': (24, 0), 's': 4, 'od_startu': 219}
+fortum {'ok': True, 'n': (10, 5), 's': 11, 'od_startu': 230}
+lista cea: 727 ofert, stron 74, 121 s, pełna: True
+cea {'ok': True, 'n': (727, 0), 's': 121, 'od_startu': 351}
+lista vattenfall: 180 ofert, stron 16, 23 s, pełna: True
+vattenfall {'ok': True, 'n': (180, 0), 's': 23, 'od_startu': 374}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 376}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 377}
+lista pr_blykalla: 20 ofert, stron 1, 1 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 1, 'od_startu': 378}
+lista pr_endel: 188 ofert, stron 11, 12 s, pełna: True
+pr_endel {'ok': True, 'n': (188, 0), 's': 12, 'od_startu': 390}
+lista pr_axpo: 77 ofert, stron 10, 20 s, pełna: True
+pr_axpo {'ok': True, 'n': (77, 0), 's': 20, 'od_startu': 410}
+lista pr_psi: 15 ofert, stron 1, 1 s, pełna: True
+pr_psi {'ok': True, 'n': (15, 0), 's': 1, 'od_startu': 410}
+lista pr_egis: 300 ofert, stron 26, 43 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 2), 's': 46, 'od_startu': 456}
+lista pr_nda: 36 ofert, stron 6, 10 s, pełna: True
+pr_nda {'ok': True, 'n': (36, 0), 's': 10, 'od_startu': 465}
+lista pr_ukaea: 10 ofert, stron 1, 2 s, pełna: True
+pr_ukaea {'ok': True, 'n': (10, 0), 's': 2, 'od_startu': 468}
+bechtel {'ok': True, 'n': (1251, 128, 0), 's': 184, 'od_startu': 652}
+wec {'ok': True, 'n': (1093, 289), 's': 429, 'od_startu': 1081}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:151: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (17, 0), 's': 2, 'od_startu': 1083}
+druga próba po 90 s: ['kprm']
+kprm: 293 na liście, 0 w terminie
+kprm {'ok': False, 'err': 'KPRM: pusta lista', 'druga_proba': True, 's': 113, 'od_startu': 1286}

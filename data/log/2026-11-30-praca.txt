@@ -1,0 +1,3 @@
+ofert na stronie: 1935 | kraje: {'US': 688, 'FR': 422, 'GB': 325, 'SE': 153, 'PL': 127, 'RO': 61, 'IT': 25, 'ES': 23, 'DE': 22, 'AT': 20, 'CH': 17, 'BG': 13, 'CZ': 12, 'CA': 7, 'BE': 6, 'SK': 4, 'CN': 4, 'FI': 3, 'JP': 2, 'AE': 1} | sektory: {'bud': 456, 'dos': 1090, 'odp': 66, 'eks': 219, 'nau': 84, 'doz': 20} | pracodawcy: 30 | pominięte: {'tylko_analiza': 0, 'po_terminie': 117, 'duplikat': 7}
+praca pl: strona 7194, zapisano 1935 ofert, status draft, zgodne po odczycie: True
+praca en: strona 7238, zapisano 1935 ofert, status draft, zgodne po odczycie: True
