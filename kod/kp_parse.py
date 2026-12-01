@@ -417,6 +417,7 @@ def parse_swiat(path, pam=None):
         if ZLY_H1.search(tytul or '') and it.get('tytul'): tytul = it['tytul']        # 14.11.2026: „Обяви за работа”, „Bewirb dich jetzt”, „OGŁOSZENIE”
         if ZLY_H1.search(tytul or ''): tytul = _tytul_awaryjny(it.get('url') or '', text) or tytul   # 15.11.2026: gdy i lista ma śmieciowy tytuł
         tytul = re.sub(r'\s+', ' ', napraw_kodowanie(tytul)).strip()[:200]
+        tytul = re.sub(r'^(?:Apply (?:now )?for|Apply:)\s+', '', tytul, flags=re.I) or tytul   # 01.12.2026: Sellafield - tekst linku „Apply for …”
         prac = it.get('pracodawca') or d.get('pracodawca') or ''
         if d.get('filtr') == 'jadrowy' or (d.get('filtr') == 'kprm' and 'Atomistyki' not in prac):
             _meta = tr.get('meta') or {}
@@ -430,6 +431,9 @@ def parse_swiat(path, pam=None):
             if not ok: continue
         meta = tr.get('meta') or {}
         lok = it.get('miasto') or it.get('lokalizacja') or meta.get('jobLocation') or meta.get('addressLocality') or ''
+        if not lok:   # 01.12.2026: lokalizacja tylko w treści („Location: Sellafield Site, West Cumbria”)
+            _m = re.search(r'^\s*(?:Location|Lokalizacja|Miejsce pracy)\s*(?::\s*|\n\s*)(\S.{2,79})$', text, re.M | re.I)
+            if _m: lok = _m.group(1).strip()
         smin, smax, per, cur = placa(text)
         if zr == 'kprm':
             m = re.search(r'(\d[\d ]{3,})[,.]\d{2}\s*zł[^\n]{0,30}brutto', text)
