@@ -33,7 +33,7 @@ Sesje Claude w chmurze nie mają dostępu do stron kariery (proxy 403) - każdą
 ## Sprawdzone, NIE podłączone
 | Źródło | Wynik sondy | Co dalej |
 |---|---|---|
-| ENEC (enec.gov.ae, careers.enec.gov.ae), Nawah (careers.nawah.ae) | brak połączenia z runnera GitHub (serwery w ZEA odrzucają) | Barakah: spróbować przez LinkedIn/agregator tylko do odkrywania albo przez inny runner - do decyzji |
+| ENEC + Nawah (careers.enec.ae, SAP SuccessFactors) | 01.12.2026: podłączone (`pr_enec`), 54 oferty, Barakah; stare adresy enec.gov.ae / careers.nawah.ae nie odpowiadają nawet z Polski | ✅ |
 | F4E (fusionforenergy.europa.eu/vacancies) | 01.12.2026: podłączone (`f4e`, lista HTML z f4e-jobs.gestmax.eu, link do ogłoszenia na stronie F4E) | ✅ |
 | EDF FR (edf.fr/edf-recrute) | 01.12.2026 sprawdzone: lista tylko ze skryptu za ochroną antybotową, brak ofert w HTML i w sitemap; 1810 ofert, głównie niejądrowe | odłożone |
 | Framatome | 403 / brak połączenia | blokuje runner |
@@ -41,7 +41,7 @@ Sesje Claude w chmurze nie mają dostępu do stron kariery (proxy 403) - każdą
 | Slovenské elektrárne (profesia.sk) | lista ładowana skryptem | wyłączone |
 | OSGE (kariera.osge.com, softgarden) | 01.12.2026: podłączone (`osge`, widżet softgarden POST tylko odczyt; robots.txt pozwala); 01.12.2026 brak otwartych ofert | ✅ |
 | UDT (eRecruiter) | tylko formularze, brak listy ofert | ogłoszenia UDT trafiają też na pracuj.pl |
-| ZUOP, KCOR (BIP) | 403 / strona ładowana skryptem | BIP blokuje runner |
+| ZUOP, KCOR (BIP) | 01.12.2026: ZUOP ogłasza na gov.pl/web/zuop/pracuj-w-zuop (dziś bez ofert) i na pracuj.pl (łapane słowami „odpady promieniotwórcze”, „Świerk”); KCOR = ochrona radiologiczna w ochronie zdrowia (medycyna) - poza zakresem do decyzji o medycynie nuklearnej | do decyzji |
 | TVO | strona „open positions” bez listy (zewnętrzny system) | do rozpoznania |
 | Kozloduy NPP-Newbuild, NDA, Urenco, Sogin, NPCIL | brak połączenia | |
 | UKAEA, Rolls-Royce SMR, CNL, NEK, OKG, SKB, SCK CEN, NRG, Enresa, Tecnatom, Axpo, newcleo, Fermi Energia | 404 pod zgadywanym adresem | rozpoznanie właściwego adresu - kolejna sonda |
