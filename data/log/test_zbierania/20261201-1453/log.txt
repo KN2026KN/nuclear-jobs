@@ -1,0 +1,5 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+f4e {'ok': True, 'n': (1, 1), 's': 1, 'od_startu': 1}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 2}

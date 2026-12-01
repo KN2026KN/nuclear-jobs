@@ -1,0 +1,27 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "f4e": {
+  "ok": true,
+  "n": [
+   1,
+   1
+  ],
+  "s": 1,
+  "od_startu": 1
+ },
+ "osge": {
+  "ok": true,
+  "n": [
+   0,
+   0
+  ],
+  "s": 2,
+  "od_startu": 2
+ }
+}
