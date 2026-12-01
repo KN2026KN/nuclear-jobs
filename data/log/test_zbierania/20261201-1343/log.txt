@@ -1,0 +1,6 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 2}
+lista pr_sellafield: 6 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (6, 6), 's': 12, 'od_startu': 13}

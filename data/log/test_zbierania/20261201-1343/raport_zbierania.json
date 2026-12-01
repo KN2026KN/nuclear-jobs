@@ -1,0 +1,27 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "osge": {
+  "ok": true,
+  "n": [
+   0,
+   0
+  ],
+  "s": 2,
+  "od_startu": 2
+ },
+ "pr_sellafield": {
+  "ok": true,
+  "n": [
+   6,
+   6
+  ],
+  "s": 12,
+  "od_startu": 13
+ }
+}
