@@ -37,9 +37,9 @@ Sesje Claude w chmurze nie mają dostępu do stron kariery (proxy 403) - każdą
 | F4E (fusionforenergy.europa.eu/vacancies) | lista ładowana skryptem z platformy e-rekrutacji | do zrobienia |
 | EDF FR (edf.fr/edf-recrute) | lista ładowana skryptem (Drupal), API nieznane | do rozpoznania |
 | Framatome | 403 / brak połączenia | blokuje runner |
-| Sellafield Ltd (careers.sellafieldsite.co.uk/vacancies) | lista przez admin-ajax (POST) | do zrobienia |
+| Sellafield Ltd (careers.sellafieldsite.co.uk/vacancies) | 01.12.2026: podłączone (`pr_sellafield`, lista w HTML, GET; bez praktyk szkolnych) | ✅ |
 | Slovenské elektrárne (profesia.sk) | lista ładowana skryptem | wyłączone |
-| OSGE (kariera.osge.com, softgarden) | brak ofert w HTML (skrypt) | do rozpoznania API softgarden |
+| OSGE (kariera.osge.com, softgarden) | 01.12.2026: podłączone (`osge`, widżet softgarden POST tylko odczyt; robots.txt pozwala); 01.12.2026 brak otwartych ofert | ✅ |
 | UDT (eRecruiter) | tylko formularze, brak listy ofert | ogłoszenia UDT trafiają też na pracuj.pl |
 | ZUOP, KCOR (BIP) | 403 / strona ładowana skryptem | BIP blokuje runner |
 | TVO | strona „open positions” bez listy (zewnętrzny system) | do rozpoznania |

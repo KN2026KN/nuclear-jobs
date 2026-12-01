@@ -282,6 +282,43 @@ def iaea(out, day):
     zapisz(out, day, 'iaea', {'pracodawca': 'IAEA', 'kraj': 'AT', 'filtr': None}, lista, T)
     return len(lista), len(T)
 
+def osge(out, day):
+    """01.12.2026: ORLEN Synthos Green Energy (BWRX-300) - kariera.osge.com (softgarden). Lista z publicznego widżetu strony
+    (POST, tylko odczyt - to samo zapytanie, które wysyła przeglądarka). 0 ofert = brak naborów, nie błąd."""
+    from siec import S
+    api = 'https://pcw-api.softgarden.de/widget-api/job-list/jobAds/'
+    lista = []; strona = 1
+    while strona <= 20:
+        body = {'userId': '35a0ed6a-087f-4bdc-bbc1-02e1e02bd6ba', 'projectId': '7122d622-eb6e-42e7-beb8-65c8abeea05d',
+                'pageId': 'e1767421-511c-46f3-ac0a-936e27b95afd', 'isStandalone': False, 'locale': 'pl', 'isActiveCustomJobPages': True,
+                'isUseLayoutsOfSubsidiaries': False, 'filterStatus': {'careerLevel': False, 'category': True, 'partnership': True, 'region': True, 'location': True, 'company': False},
+                'pageNumber': strona, 'numberOfJobsOnPage': 12, 'listState': {'search': '', 'location': {}, 'filters': {}, 'filterPredictions': {}},
+                'jobListTitleNew': 'Nowa', 'isForCurrentLocale': False}
+        time.sleep(1.2)
+        r = S.post(api, json=body, headers={'Content-Type': 'application/json', 'Origin': 'https://kariera.osge.com', 'Referer': 'https://kariera.osge.com/'}, timeout=40)
+        if r.status_code != 200: raise RuntimeError(f'OSGE: HTTP {r.status_code} {r.text[:200]}')
+        d = (r.json() or {}).get('data') or {}
+        jobs = d.get('jobs') or []
+        if strona == 1: print('osge diag', d.get('jobsLength'), json.dumps(jobs[:1], ensure_ascii=False)[:600], flush=True)
+        for j in jobs:
+            i = str(j.get('id') or j.get('jobDbPVId') or j.get('jobId') or j.get('jobAdId') or '')
+            u = j.get('jobUrl') or j.get('url') or j.get('link') or j.get('applyUrl') or ''
+            if u and not u.startswith('http'): u = urllib.parse.urljoin('https://kariera.osge.com/', u)
+            if not u and i: u = f'https://kariera.osge.com/job/{i}'
+            if not (i or u): continue
+            lok = j.get('location') or j.get('locations') or j.get('city') or 'Warszawa'
+            if isinstance(lok, list): lok = ', '.join(str(x.get('city') if isinstance(x, dict) else x) for x in lok)
+            if isinstance(lok, dict): lok = lok.get('city') or lok.get('name') or 'Warszawa'
+            lista.append({'id': i or u, 'url': u, 'tytul': j.get('title') or j.get('jobTitle') or j.get('name') or '', 'miasto': str(lok).split(',')[0].strip(),
+                          'lokalizacja': f'{lok}, Polska', 'data': str(j.get('releaseDate') or j.get('createdAt') or '')[:10]})
+        if len(jobs) < 12 or len(lista) >= (d.get('jobsLength') or 0): break
+        strona += 1
+    if not lista:
+        print('osge: brak otwartych ofert - źródło działa', flush=True); return 0, 0
+    T = tresci_nowych('osge', lista, day, 60, out=out)
+    zapisz(out, day, 'osge', {'pracodawca': 'ORLEN Synthos Green Energy (OSGE)', 'kraj': 'PL', 'filtr': None, 'sektor': 'bud'}, lista, T)
+    return len(lista), len(T)
+
 # ---------------------------------------------------------------- pracodawcy z konfiguracji (11.11.2026): data/pracodawcy/podlaczone.json
 # typ „linki”: strona listy (opcjonalnie {p} = numer strony) + wzorzec linku oferty; „workday”: publiczna wyszukiwarka JSON (POST, tylko odczyt);
 # „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK. filtr „jadrowy” = tylko oferty z treścią jądrową.
@@ -343,6 +380,6 @@ def _z_konfiguracji(c):
     return f
 
 KOLEKTORY = {'kprm': kprm, 'clor': clor, 'hpc': hpc, 'szc': szc, 'edfuk': edfuk, 'orano': orano, 'cea': cea, 'kznpp': kznpp, 'snn': snn,
-             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea}
+             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge}
 for _c in _konfig():
     if _c.get('aktywny', True): KOLEKTORY['pr_' + _c['klucz']] = _z_konfiguracji(_c)
