@@ -5,7 +5,7 @@ var D=JSON.parse(document.getElementById('kp-dane').textContent);
 var J=D.oferty, EN=D.jez==='en', LOC=EN?'en-GB':'pl-PL';
 var $=function(i){return document.getElementById(i)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-var IC={bud:'<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',eks:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',dos:'<path d="M3 21V9l6 4V9l6 4V5h6v16z"/>',doz:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',nau:'<path d="M10 3v6L4 19a1.5 1.5 0 001.3 2h13.4A1.5 1.5 0 0020 19l-6-10V3M8 3h8"/>',odp:'<path d="M4 7h16M6 7l1 13h10l1-13M9 7V4h6v3"/><circle cx="12" cy="13.5" r="2.2"/>',pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/>',lvl:'<path d="M4 20V14M10 20V9M16 20V4"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'};
+var IC={bud:'<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',eks:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',dos:'<path d="M3 21V9l6 4V9l6 4V5h6v16z"/>',doz:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',nau:'<path d="M10 3v6L4 19a1.5 1.5 0 001.3 2h13.4A1.5 1.5 0 0020 19l-6-10V3M8 3h8"/>',odp:'<path d="M4 7h16M6 7l1 13h10l1-13M9 7V4h6v3"/><circle cx="12" cy="13.5" r="2.2"/>',pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/>',grad:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/>',lvl:'<path d="M4 20V14M10 20V9M16 20V4"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'};
 var svg=function(k){return '<svg viewBox="0 0 24 24">'+IC[k]+'</svg>'};
 var T=EN?{
  sect:{bud:'Nuclear new build',eks:'Operating plants',dos:'Suppliers and manufacturing',doz:'Regulators and institutions',nau:'Research and fusion',odp:'Waste and decommissioning'},
@@ -13,14 +13,14 @@ var T=EN?{
  f:{s:'Sector',k:'Country',l:'Job ad language',p:'Project',c:'City',e:'Employer',fn:'Area',lv:'Level',m:'Work mode',sal:'Salary'},
  salY:'Salary stated only',salN:'Salary not stated',noSal:'Salary not stated',gross:'gross',see:'View job →',added:'added',valid:'valid until',src:'Source',
  all:'All',more:'Show all',less:'Show less',empty:'No jobs match the selected filters.',stan:'as of',
- n:function(n){return n===1?'job':'jobs'},allC:'All countries',allL:'All languages',labC:'Country',labL:'Ad language'
+ n:function(n){return n===1?'job':'jobs'},staz:'Internships and graduates',allC:'All countries',allL:'All languages',labC:'Country',labL:'Ad language'
 }:{
  sect:{bud:'Budowa elektrowni jądrowych',eks:'Eksploatacja elektrowni',dos:'Dostawcy i produkcja',doz:'Dozór i instytucje',nau:'Nauka i fuzja',odp:'Odpady i wycofywanie'},
  mode:{st:'Stacjonarnie',hy:'Hybrydowo',zd:'Zdalnie',np:'Tryb pracy: nie podano'},per:{mies:'miesiąc',rok:'rok',godz:'godzinę',dzien:'dzień'},
  f:{s:'Sektor',k:'Kraj',l:'Język ogłoszenia',p:'Projekt',c:'Miasto',e:'Pracodawca',fn:'Obszar',lv:'Poziom',m:'Tryb pracy',sal:'Wynagrodzenie'},
  salY:'Tylko z podanym wynagrodzeniem',salN:'Bez podanego wynagrodzenia',noSal:'Wynagrodzenie nie podane',gross:'brutto',see:'Zobacz ofertę →',added:'dodano',valid:'ważna do',src:'Źródło',
  all:'Wszystkie',more:'Pokaż wszystkie',less:'Pokaż mniej',empty:'Brak ofert dla wybranych filtrów.',stan:'stan na',
- n:function(n){return n===1?'oferta':(n%10>=2 && n%10<=4 && (n%100<12 || n%100>14)?'oferty':'ofert')},allC:'Wszystkie kraje',allL:'Wszystkie języki',labC:'Kraj',labL:'Język ogłoszenia'
+ n:function(n){return n===1?'oferta':(n%10>=2 && n%10<=4 && (n%100<12 || n%100>14)?'oferty':'ofert')},staz:'Praktyki i staże',allC:'Wszystkie kraje',allL:'Wszystkie języki',labC:'Kraj',labL:'Język ogłoszenia'
 };
 var LV_EN={'Praktyka lub staż':'Internship','Kierownik':'Manager','Senior lub ekspert':'Senior or expert','Junior / wykonawczy':'Junior / operative','Specjalista':'Specialist'};
 var FN_EN={'Inżynieria i projektowanie': 'Engineering and design', 'Budowa i montaż': 'Construction and installation', 'Eksploatacja i utrzymanie ruchu': 'Operations and maintenance', 'Bezpieczeństwo jądrowe i ochrona radiologiczna': 'Nuclear safety and radiation protection', 'Jakość (QA/QC)': 'Quality (QA/QC)', 'BHP i środowisko': 'Health, safety and environment', 'Zarządzanie projektem': 'Project management', 'Zakupy i łańcuch dostaw': 'Procurement and supply chain', 'IT i cyberbezpieczeństwo': 'IT and cybersecurity', 'Finanse i administracja': 'Finance and administration', 'HR i szkolenia': 'HR and training', 'Prawo i regulacje': 'Legal and regulatory', 'Ochrona fizyczna': 'Physical security', 'Badania i rozwój': 'Research and development', 'Staże i praktyki': 'Internships and graduates', 'Inne': 'Other'};
@@ -51,8 +51,9 @@ var FACETS=[
 var TOP=[{id:'k',v:function(j){return j.k},lab:function(v){return flag(v)+esc(kraj(v))},all:T.allC,first:'PL',name:T.labC},
  {id:'l',v:function(j){return j.l},lab:function(v){return esc(v)},all:T.allL,first:EN?'EN':'PL',name:T.labL}];
 var sel={},more={};FACETS.concat(TOP).forEach(function(f){sel[f.id]=new Set()});
-var q='',sort='sal',tylkoJ=false;
-function pasuje(j,pomin){if(tylkoJ && !j.nj)return false;if(q && (j.t+' '+j.e+' '+j.c+' '+j.fn+' '+j.p+' '+kraj(j.k)).toLowerCase().indexOf(q)<0)return false;
+var q='',sort='sal',tylkoJ=false,tylkoS=false;
+var jestStaz=function(j){return j.fn==='Staże i praktyki'||j.lv==='Praktyka lub staż'};   // 01.12.2026: kafelek „Praktyki i staże”
+function pasuje(j,pomin){if(tylkoJ && !j.nj)return false;if(tylkoS && pomin!=='staz' && !jestStaz(j))return false;if(q && (j.t+' '+j.e+' '+j.c+' '+j.fn+' '+j.p+' '+kraj(j.k)).toLowerCase().indexOf(q)<0)return false;
  return FACETS.concat(TOP).every(function(f){return f.id===pomin || !sel[f.id].size || sel[f.id].has(f.v(j))})}
 function wartosci(f){var m={};J.forEach(function(j){var v=f.v(j);if(v)m[v]=(m[v]||0)+1});return m}
 function renderTop(){$('topf').innerHTML=TOP.map(function(f){var w=wartosci(f),vs=Object.keys(w);if(vs.length<2)return '';
@@ -73,7 +74,8 @@ function renderFacets(){$('facets').innerHTML=FACETS.map(function(f){var w=warto
  $('facets').querySelectorAll('[data-more]').forEach(function(b){b.onclick=function(){more[b.dataset.more]=!more[b.dataset.more];renderFacets()}})}
 function renderSectors(){var w={};J.forEach(function(j){if(pasuje(j,'s'))w[j.s]=(w[j.s]||0)+1});
  $('sectors').innerHTML=Object.keys(T.sect).filter(function(k){return w[k] || sel.s.has(k)}).map(function(k){var n=w[k]||0;return '<button class="sec'+(sel.s.has(k)?' on':'')+'" data-s="'+k+'"><span class="ic">'+svg(k)+'</span><span><b>'+T.sect[k]+'</b><span class="n">'+n+' '+T.n(n)+'</span></span></button>'}).join('');
- $('sectors').querySelectorAll('.sec').forEach(function(b){b.onclick=function(){var k=b.dataset.s;sel.s.has(k)?sel.s.delete(k):sel.s.add(k);render()}})}
+ var ns=J.filter(function(j){return jestStaz(j) && pasuje(j,'staz')}).length;if(ns||tylkoS)$('sectors').insertAdjacentHTML('beforeend','<button class="sec staz'+(tylkoS?' on':'')+'" data-staz="1"><span class="ic">'+svg('grad')+'</span><span><b>'+T.staz+'</b><span class="n">'+ns+' '+T.n(ns)+'</span></span></button>');
+ $('sectors').querySelectorAll('.sec').forEach(function(b){b.onclick=function(){if(b.dataset.staz){tylkoS=!tylkoS;render();return}var k=b.dataset.s;sel.s.has(k)?sel.s.delete(k):sel.s.add(k);render()}})}
 function karta(j){var src=j.u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0];
  return '<article class="job"><div class="h"><div><h3>'+esc(j.t)+'</h3><div class="firm">'+esc(j.e)+'</div></div><div class="right">'+salHtml(j.sal)+'<a class="btn" href="'+esc(j.u)+'" target="_blank" rel="noopener">'+T.see+'</a></div></div>'
  +'<div class="meta"><span>'+flag(j.k)+esc((j.c?j.c+', ':'')+kraj(j.k))+'</span>'+(j.l?'<span class="lng" title="'+T.f.l+'">'+esc(j.l)+'</span>':'')+'<span class="mode '+j.m+'">'+T.mode[j.m]+'</span><span>'+svg('brief')+esc(tr(FN_EN,j.fn))+'</span><span class="muted">'+svg('lvl')+esc(tr(LV_EN,j.lv))+'</span></div>'
@@ -87,13 +89,13 @@ function render(){var L=J.filter(function(j){return pasuje(j)});
  $('count').innerHTML=L.length+' '+T.n(L.length)+' <small>· '+T.stan+' '+dd(D.stan)+'</small>';
  $('list').innerHTML=L.length?L.map(karta).join(''):'<div class="empty">'+T.empty+'</div>';
  var a=[];FACETS.concat(TOP).forEach(function(f){sel[f.id].forEach(function(v){a.push('<button class="pill" data-f="'+f.id+'" data-v="'+esc(v)+'">'+(f.id==='k'?esc(kraj(v)):esc(f.lab && f.id!=='l'?String(f.lab(v)).replace(/<[^>]+>/g,''):v))+' ×</button>')})});
- $('active').innerHTML=a.join('');$('active').querySelectorAll('.pill').forEach(function(p){p.onclick=function(){sel[p.dataset.f].delete(p.dataset.v);render()}});
+ if(tylkoS)a.push('<button class="pill" data-staz="1">'+T.staz+' ×</button>');$('active').innerHTML=a.join('');$('active').querySelectorAll('.pill').forEach(function(p){p.onclick=function(){if(p.dataset.staz)tylkoS=false;else sel[p.dataset.f].delete(p.dataset.v);render()}});
  renderTop();renderSectors();renderFacets()}
 $('fN').textContent=J.length;$('fE').textContent=new Set(J.map(function(j){return j.e})).size;$('fK').textContent=new Set(J.map(function(j){return j.k})).size;$('fS').textContent=J.filter(function(j){return j.sal}).length;$('fD').textContent=dd(D.stan);
 $('q').oninput=function(){q=this.value.trim().toLowerCase();render()};$('qbtn').onclick=function(){q=$('q').value.trim().toLowerCase();render()};
 (function(){var b=$('tylkoJ');if(b)b.onchange=function(){tylkoJ=this.checked;render()}})();
 ['sort','sortM'].forEach(function(id){$(id).onchange=function(){sort=this.value;$('sort').value=$('sortM').value=sort;render()}});
-$('reset').onclick=function(){FACETS.concat(TOP).forEach(function(f){sel[f.id].clear()});q='';$('q').value='';render()};
+$('reset').onclick=function(){FACETS.concat(TOP).forEach(function(f){sel[f.id].clear()});q='';tylkoS=false;$('q').value='';render()};
 $('openF').onclick=function(){$('panel').classList.add('open')};$('apply').onclick=function(){$('panel').classList.remove('open')};
 render();
 })();
