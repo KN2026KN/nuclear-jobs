@@ -21588,51 +21588,51 @@
  },
  "obszary": {
   "Inżynieria i projektowanie": {
-   "j": 396,
+   "j": 403,
    "w": 0
   },
   "Zarządzanie projektem": {
-   "j": 321,
+   "j": 333,
+   "w": 0
+  },
+  "Eksploatacja i utrzymanie ruchu": {
+   "j": 201,
    "w": 0
   },
   "Budowa i montaż": {
    "j": 195,
    "w": 0
   },
-  "Eksploatacja i utrzymanie ruchu": {
-   "j": 189,
-   "w": 0
-  },
   "Staże i praktyki": {
-   "j": 106,
-   "w": 24
+   "j": 102,
+   "w": 23
   },
   "Finanse i administracja": {
    "j": 5,
-   "w": 101
+   "w": 105
   },
   "Zakupy i łańcuch dostaw": {
-   "j": 10,
-   "w": 88
+   "j": 11,
+   "w": 90
+  },
+  "Inne": {
+   "j": 25,
+   "w": 68
   },
   "Jakość (QA/QC)": {
    "j": 92,
    "w": 0
   },
-  "Inne": {
-   "j": 24,
-   "w": 68
-  },
   "BHP i środowisko": {
-   "j": 78,
+   "j": 82,
    "w": 0
   },
   "IT i cyberbezpieczeństwo": {
    "j": 16,
-   "w": 61
+   "w": 62
   },
   "Bezpieczeństwo jądrowe i ochrona radiologiczna": {
-   "j": 52,
+   "j": 54,
    "w": 0
   },
   "HR i szkolenia": {
@@ -21640,7 +21640,7 @@
    "w": 29
   },
   "Badania i rozwój": {
-   "j": 22,
+   "j": 24,
    "w": 0
   },
   "Prawo i regulacje": {
@@ -21649,18 +21649,18 @@
   },
   "Ochrona fizyczna": {
    "j": 6,
-   "w": 12
+   "w": 13
   }
  },
  "klasy": {
-  "A": 1388,
-  "C": 405,
+  "A": 1435,
+  "C": 402,
   "B": 133
  },
  "pokrycie": {
   "PL": {
    "Bechtel": {
-    "n": 68,
+    "n": 69,
     "zrodla": [
      "bechtel",
      "pracuj"
@@ -21712,13 +21712,13 @@
   },
   "US": {
    "Westinghouse": {
-    "n": 615,
+    "n": 630,
     "zrodla": [
      "westinghouse"
     ]
    },
    "Bechtel": {
-    "n": 53,
+    "n": 47,
     "zrodla": [
      "bechtel"
     ]
@@ -21726,7 +21726,7 @@
   },
   "FR": {
    "Orano": {
-    "n": 207,
+    "n": 222,
     "zrodla": [
      "orano"
     ]
@@ -21750,7 +21750,7 @@
     ]
    },
    "Westinghouse": {
-    "n": 29,
+    "n": 27,
     "zrodla": [
      "westinghouse"
     ]
@@ -21764,7 +21764,7 @@
   },
   "GB": {
    "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": {
-    "n": 144,
+    "n": 151,
     "zrodla": [
      "hpc"
     ]
@@ -21776,19 +21776,25 @@
     ]
    },
    "Sizewell C": {
-    "n": 45,
+    "n": 46,
     "zrodla": [
      "szc"
     ]
    },
    "NDA group (Sellafield, NRS, NWS, NTS)": {
-    "n": 33,
+    "n": 34,
     "zrodla": [
      "pr_nda"
     ]
    },
+   "Westinghouse": {
+    "n": 19,
+    "zrodla": [
+     "westinghouse"
+    ]
+   },
    "Bechtel": {
-    "n": 12,
+    "n": 13,
     "zrodla": [
      "bechtel"
     ]
@@ -21803,12 +21809,6 @@
     "n": 9,
     "zrodla": [
      "edfuk"
-    ]
-   },
-   "Westinghouse": {
-    "n": 8,
-    "zrodla": [
-     "westinghouse"
     ]
    }
   },
@@ -21848,23 +21848,9 @@
   },
   "IT": {
    "Westinghouse": {
-    "n": 25,
+    "n": 26,
     "zrodla": [
      "westinghouse"
-    ]
-   }
-  },
-  "ES": {
-   "Westinghouse": {
-    "n": 20,
-    "zrodla": [
-     "westinghouse"
-    ]
-   },
-   "ANAV (Ascó, Vandellós)": {
-    "n": 2,
-    "zrodla": [
-     "pr_anav"
     ]
    }
   },
@@ -21884,9 +21870,23 @@
   },
   "AT": {
    "IAEA": {
-    "n": 19,
+    "n": 20,
     "zrodla": [
      "iaea"
+    ]
+   }
+  },
+  "ES": {
+   "Westinghouse": {
+    "n": 17,
+    "zrodla": [
+     "westinghouse"
+    ]
+   },
+   "ANAV (Ascó, Vandellós)": {
+    "n": 2,
+    "zrodla": [
+     "pr_anav"
     ]
    }
   },
@@ -21938,7 +21938,7 @@
     ]
    }
   },
-  "CA": {
+  "BE": {
    "Westinghouse": {
     "n": 7,
     "zrodla": [
@@ -21946,9 +21946,9 @@
     ]
    }
   },
-  "BE": {
+  "CA": {
    "Westinghouse": {
-    "n": 6,
+    "n": 7,
     "zrodla": [
      "westinghouse"
     ]
@@ -22004,7 +22004,7 @@
     6,
     6
    ],
-   "s": 29,
+   "s": 33,
    "blad": null
   },
   "pracuj": {
@@ -22012,7 +22012,7 @@
    "kraj": "PL",
    "ok": true,
    "n": 17,
-   "s": 35,
+   "s": 30,
    "blad": null
   },
   "ncbj": {
@@ -22020,16 +22020,19 @@
    "kraj": "PL",
    "ok": true,
    "n": 4,
-   "s": 11,
+   "s": 8,
    "blad": null
   },
   "kprm": {
    "nazwa": "Nabory KPRM (PAA, ministerstwa)",
    "kraj": "PL",
-   "ok": false,
-   "n": null,
-   "s": 114,
-   "blad": "KPRM: pusta lista"
+   "ok": true,
+   "n": [
+    0,
+    0
+   ],
+   "s": 118,
+   "blad": null
   },
   "clor": {
    "nazwa": "CLOR",
@@ -22047,7 +22050,7 @@
     10,
     0
    ],
-   "s": 2,
+   "s": 3,
    "blad": null
   },
   "snn": {
@@ -22058,7 +22061,7 @@
     61,
     0
    ],
-   "s": 15,
+   "s": 16,
    "blad": null
   },
   "szc": {
@@ -22066,8 +22069,8 @@
    "kraj": "GB",
    "ok": true,
    "n": [
-    14,
-    1
+    15,
+    2
    ],
    "s": 4,
    "blad": null
@@ -22077,10 +22080,10 @@
    "kraj": "GB",
    "ok": true,
    "n": [
-    205,
-    14
+    212,
+    23
    ],
-   "s": 39,
+   "s": 31,
    "blad": null
   },
   "iter": {
@@ -22099,8 +22102,8 @@
    "kraj": "AT",
    "ok": true,
    "n": [
-    21,
-    0
+    22,
+    1
    ],
    "s": 2,
    "blad": null
@@ -22110,10 +22113,10 @@
    "kraj": "GB",
    "ok": true,
    "n": [
-    27,
+    26,
     3
    ],
-   "s": 10,
+   "s": 6,
    "blad": null
   },
   "fortum": {
@@ -22121,10 +22124,10 @@
    "kraj": "FI",
    "ok": true,
    "n": [
-    8,
-    2
+    9,
+    3
    ],
-   "s": 7,
+   "s": 6,
    "blad": null
   },
   "orano": {
@@ -22132,10 +22135,10 @@
    "kraj": "FR",
    "ok": true,
    "n": [
-    396,
-    71
+    394,
+    137
    ],
-   "s": 356,
+   "s": 368,
    "blad": null
   },
   "pr_anav": {
@@ -22146,7 +22149,7 @@
     2,
     0
    ],
-   "s": 2,
+   "s": 9,
    "blad": null
   },
   "pr_gns": {
@@ -22179,7 +22182,7 @@
     188,
     3
    ],
-   "s": 29,
+   "s": 23,
    "blad": null
   },
   "pr_axpo": {
@@ -22190,7 +22193,7 @@
     78,
     7
    ],
-   "s": 48,
+   "s": 33,
    "blad": null
   },
   "pr_psi": {
@@ -22198,7 +22201,7 @@
    "kraj": "CH",
    "ok": true,
    "n": [
-    15,
+    14,
     0
    ],
    "s": 1,
@@ -22210,9 +22213,9 @@
    "ok": true,
    "n": [
     300,
-    37
+    49
    ],
-   "s": 106,
+   "s": 64,
    "blad": null
   },
   "pr_nda": {
@@ -22220,8 +22223,8 @@
    "kraj": "GB",
    "ok": true,
    "n": [
-    33,
-    1
+    34,
+    2
    ],
    "s": 11,
    "blad": null
@@ -22232,9 +22235,9 @@
    "ok": true,
    "n": [
     10,
-    1
+    4
    ],
-   "s": 5,
+   "s": 8,
    "blad": null
   },
   "bechtel": {
@@ -22242,11 +22245,11 @@
    "kraj": "świat",
    "ok": true,
    "n": [
-    1231,
-    127,
-    2
+    1119,
+    123,
+    5
    ],
-   "s": 192,
+   "s": 187,
    "blad": null
   },
   "wec": {
@@ -22254,10 +22257,10 @@
    "kraj": "świat",
    "ok": true,
    "n": [
-    1080,
-    0
+    1067,
+    32
    ],
-   "s": 62,
+   "s": 115,
    "blad": null
   },
   "opg": {
@@ -22265,7 +22268,7 @@
    "kraj": "CA",
    "ok": true,
    "n": [
-    18,
+    14,
     0
    ],
    "s": 2,
@@ -22346,26 +22349,26 @@
    "brak połączenia"
   ]
  ],
- "wygenerowano": "2026-12-01T05:15:50+00:00",
- "otwarte_razem": 2038,
+ "wygenerowano": "2026-12-01T13:22:18+00:00",
+ "otwarte_razem": 2082,
  "tylko_analiza_otwarte": 0,
  "otwarte": {
   "kraj": {
-   "US": 668,
-   "FR": 429,
-   "GB": 322,
-   "PL": 247,
+   "US": 677,
+   "FR": 442,
+   "GB": 343,
+   "PL": 248,
    "SE": 153,
    "RO": 61,
-   "IT": 25,
+   "IT": 26,
+   "AT": 22,
    "DE": 22,
-   "ES": 22,
-   "AT": 21,
+   "ES": 19,
    "CH": 16,
    "BG": 12,
    "CZ": 12,
+   "BE": 7,
    "CA": 7,
-   "BE": 6,
    "CN": 4,
    "FI": 4,
    "SK": 4,
@@ -22373,15 +22376,15 @@
    "AE": 1
   },
   "projekt": {
-   "-": 1455,
-   "Hinkley Point C": 139,
-   "Sizewell C": 119,
-   "AP1000 Lubiatowo-Kopalino": 85,
+   "-": 1490,
+   "Hinkley Point C": 142,
+   "Sizewell C": 124,
+   "AP1000 Lubiatowo-Kopalino": 86,
    "Cernavodă": 35,
-   "Sellafield": 34,
+   "Sellafield": 35,
    "ITER": 29,
-   "La Hague": 26,
-   "IAEA": 21,
+   "La Hague": 25,
+   "IAEA": 22,
    "Forsmark": 18,
    "Leibstadt": 12,
    "Ringhals": 12,
@@ -22389,14 +22392,14 @@
    "Oskarshamn": 10,
    "EPR2 Penly / Gravelines": 9,
    "Loviisa": 4,
-   "Ascó / Vandellós": 3,
    "Flamanville 3": 3,
-   "STEP West Burton": 3,
+   "Ascó / Vandellós": 2,
+   "Culham (UKAEA)": 2,
    "MARIA Świerk": 2,
+   "STEP West Burton": 2,
    "Barakah": 1,
    "Cernavodă 3-4": 1,
    "Chiny: Hualong One / CAP1000": 1,
-   "Culham (UKAEA)": 1,
    "Kozloduy 7-8": 1,
    "Pickering": 1,
    "Temelín": 1,
@@ -22404,31 +22407,31 @@
    "Wylfa / Rolls-Royce SMR": 1
   },
   "typ_obiektu": {
-   "-": 1455,
-   "bud": 358,
-   "eks": 108,
+   "-": 1490,
+   "bud": 367,
+   "eks": 107,
    "odp": 60,
    "fuz": 33,
-   "ins": 21,
+   "ins": 22,
    "bad": 2,
    "smr": 1
   },
   "pracodawca": {
-   "westinghouse": 815,
-   "Orano": 207,
-   "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": 144,
-   "bechtel": 127,
+   "westinghouse": 838,
+   "Orano": 222,
+   "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": 151,
+   "bechtel": 123,
    "Państwowa Agencja Atomistyki w Warszawie": 110,
    "Vattenfall": 103,
    "Altrad Endel": 92,
    "Hinkley Point C Jobs Service (EDF i partnerzy)": 61,
    "Nuclearelectrica (SNN)": 61,
-   "Sizewell C": 45,
+   "Sizewell C": 46,
    "CEA": 41,
+   "NDA group (Sellafield, NRS, NWS, NTS)": 34,
    "Egis": 33,
-   "NDA group (Sellafield, NRS, NWS, NTS)": 33,
    "ITER Organization": 27,
-   "IAEA": 21,
+   "IAEA": 22,
    "Blykalla": 20,
    "Fortum": 15,
    "Axpo (Beznau, Leibstadt)": 12,
@@ -22449,20 +22452,20 @@
    "GE Vernova": 1
   },
   "zrodlo": {
-   "westinghouse": 815,
-   "orano": 207,
-   "hpc": 205,
-   "bechtel": 127,
+   "westinghouse": 838,
+   "orano": 222,
+   "hpc": 212,
+   "bechtel": 123,
    "kprm": 110,
    "vattenfall": 103,
    "pr_endel": 92,
    "snn": 61,
-   "szc": 45,
+   "szc": 46,
    "cea": 41,
+   "pr_nda": 34,
    "pr_egis": 33,
-   "pr_nda": 33,
    "iter": 27,
-   "iaea": 21,
+   "iaea": 22,
    "pr_blykalla": 20,
    "fortum": 15,
    "pracuj": 15,
@@ -22480,39 +22483,39 @@
    "ncbj": 1
   },
   "funkcja": {
-   "Inżynieria i projektowanie": 484,
-   "Zarządzanie projektem": 322,
+   "Inżynieria i projektowanie": 491,
+   "Zarządzanie projektem": 334,
+   "Eksploatacja i utrzymanie ruchu": 201,
    "Budowa i montaż": 195,
-   "Eksploatacja i utrzymanie ruchu": 189,
-   "Staże i praktyki": 130,
-   "Finanse i administracja": 122,
+   "Finanse i administracja": 126,
+   "Staże i praktyki": 125,
+   "Zakupy i łańcuch dostaw": 101,
    "Jakość (QA/QC)": 98,
-   "Zakupy i łańcuch dostaw": 98,
-   "Inne": 93,
-   "BHP i środowisko": 78,
-   "IT i cyberbezpieczeństwo": 76,
-   "Bezpieczeństwo jądrowe i ochrona radiologiczna": 52,
+   "Inne": 94,
+   "BHP i środowisko": 82,
+   "IT i cyberbezpieczeństwo": 77,
+   "Bezpieczeństwo jądrowe i ochrona radiologiczna": 54,
    "HR i szkolenia": 40,
-   "Badania i rozwój": 23,
+   "Badania i rozwój": 25,
    "Prawo i regulacje": 20,
-   "Ochrona fizyczna": 18
+   "Ochrona fizyczna": 19
   },
   "poziom": {
-   "Specjalista": 1128,
-   "Senior lub ekspert": 348,
-   "Kierownik": 317,
-   "Junior / wykonawczy": 164,
-   "Praktyka lub staż": 81
+   "Specjalista": 1153,
+   "Senior lub ekspert": 357,
+   "Kierownik": 327,
+   "Junior / wykonawczy": 167,
+   "Praktyka lub staż": 78
   },
   "jezyk": {
-   "EN": 1527,
-   "FR": 186,
+   "EN": 1574,
+   "FR": 185,
    "PL": 134,
    "SV": 75,
    "RO": 61,
    "DE": 19,
    "BG": 10,
-   "ES": 10,
+   "ES": 8,
    "CS": 6,
    "NL": 6,
    "FI": 3,
@@ -22561,7 +22564,7 @@
   "2026-11-28": 147,
   "2026-11-29": 81,
   "2026-11-30": 282,
-  "2026-12-01": 43
+  "2026-12-01": 107
  },
  "zamkniete": {
   "2026-10-31": 307,
@@ -22576,7 +22579,7 @@
   "2026-11-14": 12,
   "2026-11-15": 12,
   "2026-11-16": 5,
-  "2026-11-17": 41,
+  "2026-11-17": 40,
   "2026-11-18": 39,
   "2026-11-19": 24,
   "2026-11-20": 27,
@@ -22584,13 +22587,13 @@
   "2026-11-22": 5,
   "2026-11-23": 9,
   "2026-11-24": 32,
-  "2026-11-25": 50,
+  "2026-11-25": 47,
   "2026-11-26": 41,
   "2026-11-27": 64,
-  "2026-11-28": 23,
-  "2026-11-29": 75,
+  "2026-11-28": 22,
+  "2026-11-29": 53,
   "2026-11-30": 8,
-  "2026-12-01": 141
+  "2026-12-01": 188
  },
  "nowe_tylko_analiza": {},
  "zamkniete_tylko_analiza": {},
@@ -22682,8 +22685,8 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 2,
-     "mediana": 30,
+     "n": 3,
+     "mediana": 25,
      "min": 23,
      "max": 37
     }
@@ -22700,7 +22703,7 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 17,
+     "n": 18,
      "mediana": 181550,
      "min": 124600,
      "max": 269550
@@ -22708,7 +22711,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 132,
+     "n": 133,
      "mediana": 97650,
      "min": 59176,
      "max": 258750
@@ -22716,7 +22719,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 20,
+     "n": 23,
      "mediana": 56000,
      "min": 41060,
      "max": 78000
@@ -22732,8 +22735,8 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 58,
-     "mediana": 50,
+     "n": 62,
+     "mediana": 51,
      "min": 18,
      "max": 80
     },
@@ -22798,8 +22801,8 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 22,
-     "mediana": 101212,
+     "n": 23,
+     "mediana": 101175,
      "min": 56046,
      "max": 208298
     },
@@ -22830,7 +22833,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 12,
+     "n": 13,
      "mediana": 30,
      "min": 20,
      "max": 77
@@ -22948,8 +22951,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 18,
-     "mediana": 64606,
+     "n": 19,
+     "mediana": 66363,
      "min": 37000,
      "max": 122285
     },
@@ -23040,8 +23043,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 25,
-     "mediana": 46058,
+     "n": 26,
+     "mediana": 50887,
      "min": 28462,
      "max": 87000
     },
@@ -23056,7 +23059,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 28,
+     "n": 30,
      "mediana": 24,
      "min": 15,
      "max": 54
@@ -23072,8 +23075,8 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 4,
-     "mediana": 59720,
+     "n": 5,
+     "mediana": 59439,
      "min": 59439,
      "max": 68788
     },
@@ -23122,8 +23125,8 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 6,
-     "mediana": 42500,
+     "n": 7,
+     "mediana": 34250,
      "min": 28500,
      "max": 58350
     }
@@ -23156,7 +23159,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 38,
+     "n": 39,
      "mediana": 35,
      "min": 13,
      "max": 85
@@ -23164,7 +23167,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 13,
+     "n": 15,
      "mediana": 42495,
      "min": 31918,
      "max": 84603
@@ -23214,7 +23217,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 57,
+     "n": 60,
      "mediana": 116100,
      "min": 60750,
      "max": 200000
@@ -23222,8 +23225,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 37,
-     "mediana": 63433,
+     "n": 38,
+     "mediana": 63847,
      "min": 39637,
      "max": 84603
     },
@@ -23238,7 +23241,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 76,
+     "n": 81,
      "mediana": 47,
      "min": 23,
      "max": 100
@@ -23336,7 +23339,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 28,
+     "n": 33,
      "mediana": 55,
      "min": 17,
      "max": 114
@@ -23370,7 +23373,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 64,
+     "n": 65,
      "mediana": 27,
      "min": 24,
      "max": 52
@@ -23442,7 +23445,7 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 83,
+     "n": 84,
      "mediana": 207800,
      "min": 100250,
      "max": 475200
@@ -23470,15 +23473,15 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 321,
-     "mediana": 101175,
+     "n": 326,
+     "mediana": 101250,
      "min": 50535,
      "max": 258750
     },
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 354,
+     "n": 374,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -23496,7 +23499,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 180,
+     "n": 188,
      "mediana": 56253,
      "min": 22630,
      "max": 122285
@@ -23530,7 +23533,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 27,
+     "n": 28,
      "mediana": 36950,
      "min": 33050,
      "max": 73250
@@ -23566,7 +23569,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 7,
+     "n": 8,
      "mediana": 59439,
      "min": 38382,
      "max": 68788
@@ -23684,7 +23687,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 298,
+     "n": 303,
      "mediana": 95850,
      "min": 50535,
      "max": 258750
@@ -23692,7 +23695,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 355,
+     "n": 375,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -23700,7 +23703,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 27,
+     "n": 28,
      "mediana": 36950,
      "min": 33050,
      "max": 73250
@@ -23726,7 +23729,7 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 83,
+     "n": 84,
      "mediana": 207800,
      "min": 100250,
      "max": 475200
@@ -23764,8 +23767,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 46,
-     "mediana": 54640,
+     "n": 49,
+     "mediana": 55684,
      "min": 22630,
      "max": 87000
     },
@@ -23808,8 +23811,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 31,
-     "mediana": 65433,
+     "n": 32,
+     "mediana": 64933,
      "min": 26050,
      "max": 87000
     }
@@ -23826,7 +23829,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 7,
+     "n": 8,
      "mediana": 59439,
      "min": 38382,
      "max": 68788
@@ -23898,7 +23901,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 49,
+     "n": 50,
      "mediana": 55716,
      "min": 30895,
      "max": 122285
@@ -23908,8 +23911,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 27,
-     "mediana": 58007,
+     "n": 30,
+     "mediana": 57562,
      "min": 29328,
      "max": 84603
     }
@@ -23946,7 +23949,7 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 83,
+     "n": 84,
      "mediana": 207800,
      "min": 100250,
      "max": 475200
@@ -23964,7 +23967,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 335,
+     "n": 340,
      "mediana": 101250,
      "min": 50535,
      "max": 258750
@@ -23972,7 +23975,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 27,
+     "n": 29,
      "mediana": 57117,
      "min": 29328,
      "max": 84603
@@ -23980,7 +23983,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 355,
+     "n": 375,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -23988,7 +23991,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 41,
+     "n": 42,
      "mediana": 34250,
      "min": 28000,
      "max": 73250
@@ -24030,8 +24033,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 33,
-     "mediana": 51000,
+     "n": 35,
+     "mediana": 54100,
      "min": 22630,
      "max": 85000
     },
@@ -24074,7 +24077,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 60,
+     "n": 62,
      "mediana": 65433,
      "min": 26050,
      "max": 87000
@@ -24108,7 +24111,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 7,
+     "n": 8,
      "mediana": 59439,
      "min": 38382,
      "max": 68788
@@ -24144,7 +24147,7 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 48,
+     "n": 49,
      "mediana": 55716,
      "min": 30895,
      "max": 122285
@@ -24174,9 +24177,9 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 1,
-     "mediana": 84603,
-     "min": 84603,
+     "n": 2,
+     "mediana": 60132,
+     "min": 35661,
      "max": 84603
     }
    ],
@@ -24204,14 +24207,14 @@
  },
  "wynagrodzenia_tylko_analiza": {},
  "czas_zycia_dni": {
-  "srednia": 228.1,
+  "srednia": 224.1,
   "mediana": 14,
-  "n": 1045
+  "n": 1065
  },
  "zrodla_ostatni_przebieg": [
   {
    "zrodlo": "bechtel",
-   "n": 127,
+   "n": 123,
    "tryb": "full"
   },
   {
@@ -24246,12 +24249,12 @@
   },
   {
    "zrodlo": "hpc",
-   "n": 205,
+   "n": 212,
    "tryb": "full"
   },
   {
    "zrodlo": "iaea",
-   "n": 21,
+   "n": 22,
    "tryb": "full"
   },
   {
@@ -24271,7 +24274,7 @@
   },
   {
    "zrodlo": "orano",
-   "n": 207,
+   "n": 222,
    "tryb": "full"
   },
   {
@@ -24306,7 +24309,7 @@
   },
   {
    "zrodlo": "pr_nda",
-   "n": 33,
+   "n": 34,
    "tryb": "full"
   },
   {
@@ -24326,12 +24329,12 @@
   },
   {
    "zrodlo": "szc",
-   "n": 14,
+   "n": 15,
    "tryb": "partial"
   },
   {
    "zrodlo": "westinghouse",
-   "n": 815,
+   "n": 838,
    "tryb": "full"
   }
  ]
