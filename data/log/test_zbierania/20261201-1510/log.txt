@@ -1,0 +1,2 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+pr_enec {'ok': True, 'n': (54, 54), 's': 84, 'od_startu': 84}

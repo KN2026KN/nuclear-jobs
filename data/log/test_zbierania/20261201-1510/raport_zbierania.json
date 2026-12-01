@@ -1,0 +1,18 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_enec": {
+  "ok": true,
+  "n": [
+   54,
+   54
+  ],
+  "s": 84,
+  "od_startu": 84
+ }
+}
