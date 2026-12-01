@@ -319,6 +319,37 @@ def osge(out, day):
     zapisz(out, day, 'osge', {'pracodawca': 'ORLEN Synthos Green Energy (OSGE)', 'kraj': 'PL', 'filtr': None, 'sektor': 'bud'}, lista, T)
     return len(lista), len(T)
 
+def f4e(out, day):
+    """01.12.2026: Fusion for Energy (Barcelona) - lista z publicznej strony e-rekrutacji f4e-jobs.gestmax.eu (GET, HTML).
+    Link = ogłoszenie na oficjalnej stronie F4E (#vacancy-f4e=<id>/1); treść = pola z listy (pełne ogłoszenie jest w PDF)."""
+    lista = []
+    for p in range(1, 6):
+        s = BeautifulSoup(get(f'https://f4e-jobs.gestmax.eu/search/{p}-job-list').text, 'html.parser')
+        items = s.select('.list-group-item')
+        for it in items:
+            h = it.select_one('h3'); tytul = re.sub(r'\(New window\)', '', h.get_text(' ', strip=True)).strip() if h else ''
+            pola = {}
+            for d in it.select('.listdiv-item'):
+                l = d.select_one('.listdiv-label'); v = d.select_one('.listdiv-value')
+                if l and v: pola[l.get_text(' ', strip=True).rstrip(' :').lower()] = v.get_text(' ', strip=True)
+            a = it.select_one('a[href*="/apply/"]'); m = re.search(r'/apply/(\d+)', a['href']) if a else None
+            if not (tytul and m): continue
+            pdf = it.select_one('a[href$=".pdf"]')
+            miejsce = pola.get('place of employment', 'Barcelona (Spain)')
+            dl = re.match(r'(\d{2})/(\d{2})/(\d{4})', pola.get('closing date for applications', ''))
+            tekst = '\n'.join([tytul] + [f'{k.capitalize()}: {v}' for k, v in pola.items() if v] +
+                              ['Fusion for Energy (F4E) - EU Joint Undertaking for ITER and the Development of Fusion Energy.'] +
+                              ([f'Vacancy notice: {urllib.parse.urljoin("https://f4e-jobs.gestmax.eu/", pdf["href"])}'] if pdf else []))
+            lista.append({'id': m.group(1), 'url': f'https://fusionforenergy.europa.eu/vacancies/#vacancy-f4e={m.group(1)}/1', 'tytul': tytul,
+                          'miasto': miejsce.split('(')[0].strip(), 'lokalizacja': re.sub(r'\s*\(\s*([^)]+)\)', r', \1', miejsce).strip(),
+                          'wazne_do': f'{dl.group(3)}-{dl.group(2)}-{dl.group(1)}' if dl else None, '_tekst': tekst})
+        if len(items) < 10: break
+    if not lista:
+        print('f4e: brak otwartych ogłoszeń - źródło działa', flush=True); return 0, 0
+    T = {x['id']: {'h1': x['tytul'], 'tekst': x.pop('_tekst')} for x in lista}
+    zapisz(out, day, 'f4e', {'pracodawca': 'Fusion for Energy (F4E)', 'kraj': 'ES', 'filtr': None, 'sektor': 'nau'}, lista, T)
+    return len(lista), len(T)
+
 # ---------------------------------------------------------------- pracodawcy z konfiguracji (11.11.2026): data/pracodawcy/podlaczone.json
 # typ „linki”: strona listy (opcjonalnie {p} = numer strony) + wzorzec linku oferty; „workday”: publiczna wyszukiwarka JSON (POST, tylko odczyt);
 # „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK. filtr „jadrowy” = tylko oferty z treścią jądrową.
@@ -380,6 +411,6 @@ def _z_konfiguracji(c):
     return f
 
 KOLEKTORY = {'kprm': kprm, 'clor': clor, 'hpc': hpc, 'szc': szc, 'edfuk': edfuk, 'orano': orano, 'cea': cea, 'kznpp': kznpp, 'snn': snn,
-             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge}
+             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge, 'f4e': f4e}
 for _c in _konfig():
     if _c.get('aktywny', True): KOLEKTORY['pr_' + _c['klucz']] = _z_konfiguracji(_c)

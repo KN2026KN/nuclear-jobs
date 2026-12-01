@@ -34,8 +34,8 @@ Sesje Claude w chmurze nie mają dostępu do stron kariery (proxy 403) - każdą
 | Źródło | Wynik sondy | Co dalej |
 |---|---|---|
 | ENEC (enec.gov.ae, careers.enec.gov.ae), Nawah (careers.nawah.ae) | brak połączenia z runnera GitHub (serwery w ZEA odrzucają) | Barakah: spróbować przez LinkedIn/agregator tylko do odkrywania albo przez inny runner - do decyzji |
-| F4E (fusionforenergy.europa.eu/vacancies) | lista ładowana skryptem z platformy e-rekrutacji | do zrobienia |
-| EDF FR (edf.fr/edf-recrute) | lista ładowana skryptem (Drupal), API nieznane | do rozpoznania |
+| F4E (fusionforenergy.europa.eu/vacancies) | 01.12.2026: podłączone (`f4e`, lista HTML z f4e-jobs.gestmax.eu, link do ogłoszenia na stronie F4E) | ✅ |
+| EDF FR (edf.fr/edf-recrute) | 01.12.2026 sprawdzone: lista tylko ze skryptu za ochroną antybotową, brak ofert w HTML i w sitemap; 1810 ofert, głównie niejądrowe | odłożone |
 | Framatome | 403 / brak połączenia | blokuje runner |
 | Sellafield Ltd (careers.sellafieldsite.co.uk/vacancies) | 01.12.2026: podłączone (`pr_sellafield`, lista w HTML, GET; bez praktyk szkolnych) | ✅ |
 | Slovenské elektrárne (profesia.sk) | lista ładowana skryptem | wyłączone |
