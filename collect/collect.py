@@ -197,7 +197,7 @@ if __name__ == '__main__':
     import swiat
     for k, f in swiat.KOLEKTORY.items(): globals()[k] = f
     # kolejność = priorytet przy limicie czasu: Polska, mała Europa, duża Europa, świat (Bechtel, Westinghouse, OPG)
-    which = sys.argv[2:] or ['pej', 'osge', 'pracuj', 'ncbj', 'zuop', 'kprm', 'clor', 'kznpp', 'snn', 'szc', 'hpc', 'iter', 'f4e', 'iaea', 'edfuk', 'fortum', 'cez', 'orano', 'cea', 'vattenfall'] + [k for k in swiat.KOLEKTORY if k.startswith('pr_')] + ['bechtel', 'wec', 'framatome_us', 'opg']
+    which = sys.argv[2:] or ['pej', 'osge', 'pracuj', 'ncbj', 'zuop', 'kprm', 'clor', 'kznpp', 'snn', 'szc', 'hpc', 'iter', 'f4e', 'iaea', 'edfuk', 'fortum', 'cez', 'orano', 'cea', 'vattenfall'] + [k for k in swiat.KOLEKTORY if k.startswith('pr_')] + ['bechtel', 'wec', 'opg']   # framatome_us: iCIMS zwraca runnerowi GitHub HTTP 405 (01.12.2026) - tylko ręcznie / z innego miejsca
     # 13.11.2026: źródła z zakazem automatycznego zbierania (data/zrodla/zakazy.json) - pomijane zawsze
     try: ZAKAZY = {k for k in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'zrodla', 'zakazy.json'), encoding='utf-8')) if not k.startswith('_')}
     except (FileNotFoundError, ValueError): ZAKAZY = set()
