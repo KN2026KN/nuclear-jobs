@@ -1,46 +1,51 @@
 pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
-pej {'ok': True, 'n': (6, 6), 's': 33, 'od_startu': 33}
-pracuj {'ok': True, 'n': 17, 's': 30, 'od_startu': 63}
-ncbj {'ok': True, 'n': 4, 's': 8, 'od_startu': 72}
+pej {'ok': True, 'n': (7, 7), 's': 36, 'od_startu': 36}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 38}
+pracuj {'ok': True, 'n': 19, 's': 40, 'od_startu': 78}
+ncbj {'ok': True, 'n': 4, 's': 9, 'od_startu': 87}
 kprm: 293 na liście, 0 w terminie
 kprm: brak otwartych naborów - źródło działa
-kprm {'ok': True, 'n': (0, 0), 's': 118, 'od_startu': 189}
-clor {'ok': True, 'n': 3, 's': 1, 'od_startu': 190}
-lista kznpp: 10 ofert, stron 2, 3 s, pełna: True
-kznpp {'ok': True, 'n': (10, 0), 's': 3, 'od_startu': 193}
+kprm {'ok': True, 'n': (0, 0), 's': 121, 'od_startu': 208}
+clor {'ok': True, 'n': 3, 's': 1, 'od_startu': 209}
+lista kznpp: 10 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (10, 0), 's': 2, 'od_startu': 212}
 lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
 lista snn: 61 ofert, stron 8, 16 s, pełna: True
-snn {'ok': True, 'n': (61, 0), 's': 16, 'od_startu': 208}
-szc {'ok': True, 'n': (15, 2), 's': 4, 'od_startu': 212}
-hpc {'ok': True, 'n': (212, 23), 's': 31, 'od_startu': 243}
-iter {'ok': True, 'n': (27, 0), 's': 4, 'od_startu': 247}
+snn {'ok': True, 'n': (61, 0), 's': 16, 'od_startu': 228}
+szc {'ok': True, 'n': (15, 2), 's': 3, 'od_startu': 230}
+hpc {'ok': True, 'n': (212, 23), 's': 19, 'od_startu': 250}
+iter {'ok': True, 'n': (27, 0), 's': 4, 'od_startu': 254}
 iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1385645", "contestNo": "2026/0518 (015161)", "column": ["Sample Coordination and Reporting Assistant (G5)", "[\"Austria-Lower Austria-Seibersdorf-IAEA Laboratories in Seibersdorf\"]", "2026-12-22, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 23}
-iaea {'ok': True, 'n': (22, 1), 's': 2, 'od_startu': 249}
-lista edfuk: 26 ofert, stron 4, 6 s, pełna: True
-edfuk {'ok': True, 'n': (26, 3), 's': 6, 'od_startu': 255}
-fortum {'ok': True, 'n': (9, 3), 's': 6, 'od_startu': 260}
-lista orano: 394 ofert, stron 67, 185 s, pełna: True
-orano {'ok': True, 'n': (394, 137), 's': 368, 'od_startu': 628}
-lista pr_anav: 2 ofert, stron 1, 9 s, pełna: True
-pr_anav {'ok': True, 'n': (2, 0), 's': 9, 'od_startu': 637}
+iaea {'ok': True, 'n': (22, 1), 's': 2, 'od_startu': 256}
+lista edfuk: 28 ofert, stron 4, 6 s, pełna: True
+edfuk {'ok': True, 'n': (28, 5), 's': 9, 'od_startu': 265}
+fortum {'ok': True, 'n': (10, 4), 's': 7, 'od_startu': 271}
+lista orano: 395 ofert, stron 67, 194 s, pełna: True
+orano {'ok': True, 'n': (395, 202), 's': 377, 'od_startu': 648}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 650}
 lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
-pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 638}
-lista pr_blykalla: 20 ofert, stron 1, 1 s, pełna: True
-pr_blykalla {'ok': True, 'n': (20, 0), 's': 1, 'od_startu': 639}
-lista pr_endel: 188 ofert, stron 11, 23 s, pełna: True
-pr_endel {'ok': True, 'n': (188, 3), 's': 23, 'od_startu': 661}
-lista pr_axpo: 78 ofert, stron 13, 33 s, pełna: True
-pr_axpo {'ok': True, 'n': (78, 7), 's': 33, 'od_startu': 695}
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 651}
+lista pr_blykalla: 20 ofert, stron 1, 2 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 2, 'od_startu': 652}
+lista pr_endel: 188 ofert, stron 11, 25 s, pełna: True
+pr_endel {'ok': True, 'n': (188, 3), 's': 25, 'od_startu': 677}
+lista pr_axpo: 78 ofert, stron 13, 31 s, pełna: True
+pr_axpo {'ok': True, 'n': (78, 7), 's': 31, 'od_startu': 708}
 lista pr_psi: 14 ofert, stron 1, 1 s, pełna: True
-pr_psi {'ok': True, 'n': (14, 0), 's': 1, 'od_startu': 696}
-lista pr_egis: 300 ofert, stron 26, 45 s, pełna: True
-pr_egis {'ok': True, 'n': (300, 49), 's': 64, 'od_startu': 759}
-lista pr_nda: 34 ofert, stron 6, 10 s, pełna: True
-pr_nda {'ok': True, 'n': (34, 2), 's': 11, 'od_startu': 770}
+pr_psi {'ok': True, 'n': (14, 0), 's': 1, 'od_startu': 709}
+lista pr_egis: 300 ofert, stron 26, 47 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 55), 's': 56, 'od_startu': 766}
+lista pr_nda: 34 ofert, stron 6, 12 s, pełna: True
+pr_nda {'ok': True, 'n': (34, 2), 's': 12, 'od_startu': 778}
 lista pr_ukaea: 10 ofert, stron 1, 3 s, pełna: True
-pr_ukaea {'ok': True, 'n': (10, 4), 's': 8, 'od_startu': 778}
-bechtel {'ok': True, 'n': (1119, 123, 5), 's': 187, 'od_startu': 965}
-wec {'ok': True, 'n': (1067, 32), 's': 115, 'od_startu': 1080}
+pr_ukaea {'ok': True, 'n': (10, 4), 's': 3, 'od_startu': 781}
+lista pr_sellafield: 6 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (6, 6), 's': 14, 'od_startu': 795}
+bechtel {'ok': True, 'n': (1112, 123, 7), 's': 195, 'od_startu': 990}
+wec {'ok': True, 'n': (1070, 52), 's': 91, 'od_startu': 1081}
 /home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:152: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -53,4 +58,4 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
-opg {'ok': True, 'n': (14, 0), 's': 2, 'od_startu': 1082}
+opg {'ok': True, 'n': (14, 0), 's': 2, 'od_startu': 1084}

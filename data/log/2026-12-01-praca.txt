@@ -1,8 +1,8 @@
-ofert na stronie: 1961 | kraje: {'US': 677, 'FR': 442, 'GB': 343, 'SE': 153, 'PL': 129, 'RO': 61, 'IT': 26, 'DE': 22, 'AT': 20, 'ES': 19, 'CH': 16, 'CZ': 12, 'BG': 12, 'BE': 7, 'CA': 7, 'SK': 4, 'FI': 4, 'CN': 4, 'JP': 2, 'AE': 1} | sektory: {'bud': 462, 'dos': 1110, 'odp': 67, 'eks': 217, 'nau': 85, 'doz': 20} | pracodawcy: 31 | pominięte: {'tylko_analiza': 0, 'po_terminie': 112, 'duplikat': 9}
-praca pl: strona 7194, zapisano 1961 ofert, status draft, zgodne po odczycie: True
-praca en: strona 7238, zapisano 1961 ofert, status draft, zgodne po odczycie: True
-panel: ofert w historii 3134 | otwartych 2076 | z wynagrodzeniem 1286
-statystyki: 2082 otwartych, 0 tylko do analizy, 39 okresów
-statystyki: strona 7240 status private bajtów 319101
-czas do statystyk: 1873 s
+ofert na stronie: 1994 | kraje: {'US': 687, 'FR': 453, 'GB': 350, 'PL': 149, 'SE': 89, 'RO': 61, 'DE': 51, 'IT': 26, 'ES': 22, 'AT': 20, 'NL': 19, 'CZ': 15, 'BG': 14, 'CA': 8, 'CH': 8, 'BE': 7, 'SK': 4, 'FI': 4, 'CN': 4, 'JP': 2, 'AE': 1} | sektory: {'bud': 465, 'dos': 1132, 'odp': 75, 'eks': 217, 'nau': 85, 'doz': 20} | pracodawcy: 32 | pominięte: {'tylko_analiza': 1, 'po_terminie': 112, 'duplikat': 9}
+praca pl: strona 7194, zapisano 1994 ofert, status draft, zgodne po odczycie: True
+praca en: strona 7238, zapisano 1994 ofert, status draft, zgodne po odczycie: True
+panel: ofert w historii 3175 | otwartych 2110 | z wynagrodzeniem 1306
+statystyki: 2115 otwartych, 1 tylko do analizy, 39 okresów
+statystyki: strona 7240 status private bajtów 320171
+czas do statystyk: 1992 s
 kursy: 2026-11-30 walut 49 | PPP krajów 206
