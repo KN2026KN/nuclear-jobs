@@ -6,7 +6,7 @@
 # Tylko GET. Bez formularzy, logowania, kont. Bez nazwisk rekruterów (treść czyszczona w kp_parse).
 import os, re, json, time, datetime, urllib.parse
 from bs4 import BeautifulSoup
-from siec import get, znane, zapisz_znane, czas_ok, START, poprzedni_dzien
+from siec import S, get, znane, zapisz_znane, czas_ok, START, poprzedni_dzien
 
 NOW = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
@@ -433,11 +433,41 @@ def edf_rss(out, day):
             miasto = kat[-1].strip().title() if kat else ''
             L[i] = {'id': i, 'url': link.split('?')[0], 'tytul': re.sub(r'^[\w-]+-\d+ - ', '', tytul), 'miasto': miasto,
                     'data': _iso(it.findtext('pubDate') or ''), '_tekst': re.sub(r'\s*\n\s*', '\n', opis).strip()[:30000]}
-    lista = list(L.values())
-    print(f'edf_rss: kanałów {len(kanaly)}, błędów {bledy}, ofert {len(lista)}', flush=True)
-    if not lista: raise RuntimeError('EDF RSS: pusta lista')
-    PELNA['edf_rss'] = False      # kanały pokazują tylko najnowsze oferty - nie zamykamy ofert, których dziś nie ma w kanałach
-    T = {x['id']: {'h1': x['tytul'], 'tekst': x.pop('_tekst')} for x in lista}
+    print(f'edf_rss: kanałów {len(kanaly)}, błędów {bledy}, ofert w kanałach {len(L)}', flush=True)
+    if not L: raise RuntimeError('EDF RSS: pusta lista')
+    # 01.12.2026: aktualność ofert. Kanał RSS pokazuje tylko najnowsze, a EDF nie podaje terminu. Oferty z poprzednich nocy
+    # trzymamy dalej i sprawdzamy, czy ogłoszenie wciąż istnieje na stronie Talentsoft (publiczna strona oferty; po wycofaniu
+    # przekierowuje na stronę główną z komunikatem „n'existe pas ou plus”). Martwe wypadają z listy -> baza je zamyka.
+    import glob as G, gzip as Z
+    prev = {}; T = {}
+    pliki = sorted(f for f in G.glob(os.path.join(os.path.dirname(out.rstrip('/')), '*', 'kp_sw_edf_rss_*.json.gz')) if os.path.dirname(f) != out.rstrip('/'))
+    if pliki:
+        try:
+            d = json.load(Z.open(pliki[-1], 'rt', encoding='utf-8')); T = dict(d.get('tresci') or {})
+            prev = {x['id']: x for x in d.get('lista') or []}
+        except Exception as e: print('edf_rss: poprzednia lista', str(e)[:100])
+    def zyje(i):
+        r = S.get(f'{baza}/offre-de-emploi/emploi-x_{i.split("-")[-1]}.aspx', timeout=40, allow_redirects=True)
+        if 'accueil.aspx' in r.url or re.search(r"n.existe pas ou plus", r.text): return False, ''
+        if r.status_code != 200: return None, ''
+        return True, BeautifulSoup(r.text, 'html.parser').get_text('\n')
+    for x in L.values():
+        x['sprawdzono'] = day
+        t = x.pop('_tekst')
+        if x['id'] not in T: T[x['id']] = {'h1': x['tytul'], 'tekst': t}
+    stare = sorted((v for k, v in prev.items() if k not in L), key=lambda v: v.get('sprawdzono') or '')
+    martwe = sprawdzone = 0; t1 = time.time()
+    for v in stare:
+        if time.time() - t1 < 360:
+            time.sleep(0.8)
+            try: ok, _ = zyje(v['id'])
+            except Exception: ok = None
+            if ok is False: martwe += 1; T.pop(v['id'], None); continue
+            if ok: v['sprawdzono'] = day; sprawdzone += 1
+        L[v['id']] = v
+    lista = list(L.values()); T = {k: T[k] for k in L if k in T}
+    print(f'edf_rss: z poprzednich nocy {len(stare)}, sprawdzone {sprawdzone}, wycofane {martwe}; razem {len(lista)}', flush=True)
+    PELNA['edf_rss'] = True       # lista = wszystkie oferty uznane za aktualne; brakujące baza zamyka
     zapisz(out, day, 'edf_rss', {'pracodawca': 'Groupe EDF', 'kraj': 'FR', 'filtr': 'jadrowy', 'sektor': 'eks'}, lista, T)
     return len(lista), len(T)
 

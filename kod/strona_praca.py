@@ -51,8 +51,6 @@ for key, firm, ext, url, title, city, posted, mode, smin, smax, per, emp, cat, l
         s = 'bud'; pr = pr or 'AP1000 Lubiatowo-Kopalino'; typ = typ or 'bud'
     if dl and re.match(r'\d{2}\.\d{2}\.\d{4}', dl): dl = f'{dl[6:10]}-{dl[3:5]}-{dl[0:2]}'
     if dl and re.match(r'\d{4}-\d{2}-\d{2}', dl) and dl < DZIEN: pominiete['po_terminie'] += 1; continue
-    # 01.12.2026: EDF (kanały RSS) nie podaje terminu, a kanał pokazuje tylko najnowsze oferty - ogłoszenie widoczne 60 dni od publikacji
-    if firm == 'edf_rss' and (posted or '') and str(posted)[:10] < (datetime.date.fromisoformat(DZIEN) - datetime.timedelta(days=60)).isoformat(): pominiete['po_terminie'] += 1; continue
     c = (city or '').strip()
     if c and re.search(r'Lubiatowo|Choczewo|Kopalino', c, re.I): c = 'Lubiatowo-Kopalino'
     c = miejsce(c, locs, pr, k)   # 01.12.2026: bez „OTHER” i kodów krajów, polskie nazwy, brak miasta -> lokalizacje oferty albo projekt
