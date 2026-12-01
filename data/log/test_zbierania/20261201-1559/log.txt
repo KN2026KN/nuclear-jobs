@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 1}
+framatome_us {'ok': False, 'err': 'https://careers-framatome.icims.com/jobs/search?pr=0&in_iframe=1: HTTP 405', 's': 24, 'od_startu': 26}

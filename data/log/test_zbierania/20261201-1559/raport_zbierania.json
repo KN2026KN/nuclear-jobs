@@ -1,0 +1,24 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "zuop": {
+  "ok": true,
+  "n": [
+   0,
+   0
+  ],
+  "s": 1,
+  "od_startu": 1
+ },
+ "framatome_us": {
+  "ok": false,
+  "err": "https://careers-framatome.icims.com/jobs/search?pr=0&in_iframe=1: HTTP 405",
+  "s": 24,
+  "od_startu": 26
+ }
+}
