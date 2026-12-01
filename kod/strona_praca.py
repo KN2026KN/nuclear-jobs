@@ -6,6 +6,8 @@
 # - strona „żywa”: pracodawca / kraj / projekt / sektor tylko przy >= 1 ofercie
 # - link do strony pracodawcy, gdy oferta tam jest; portal tylko gdy brak; kontrola eksportu nigdy na stronie; bez nazwisk rekruterów
 # - oferta po terminie ważności znika ze strony
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kp_miejsce import miejsce
 import base64, json, os, re, sqlite3, sys, unicodedata, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kp_db import func, lvl
@@ -51,7 +53,7 @@ for key, firm, ext, url, title, city, posted, mode, smin, smax, per, emp, cat, l
     if dl and re.match(r'\d{4}-\d{2}-\d{2}', dl) and dl < DZIEN: pominiete['po_terminie'] += 1; continue
     c = (city or '').strip()
     if c and re.search(r'Lubiatowo|Choczewo|Kopalino', c, re.I): c = 'Lubiatowo-Kopalino'
-    if c.lower() in ('unspecified', 'remote', ''): c = ''
+    c = miejsce(c, locs, pr, k)   # 01.12.2026: bez „OTHER” i kodów krajów, polskie nazwy, brak miasta -> lokalizacje oferty albo projekt
     sal = None
     if smin and per in ('mies', 'rok', 'godz', 'dzien'):
         sal = {'min': smin, 'max': smax or smin, 'per': per, 'cur': cur or 'PLN'}
