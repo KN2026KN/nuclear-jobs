@@ -434,6 +434,8 @@ def parse_swiat(path, pam=None):
         if not lok:   # 01.12.2026: lokalizacja tylko w treści („Location: Sellafield Site, West Cumbria”)
             _m = re.search(r'^\s*(?:Location|Lokalizacja|Miejsce pracy)\s*(?::\s*|\n\s*)(\S.{2,79})$', text, re.M | re.I)
             if _m: lok = _m.group(1).strip()
+            _m = None if lok else re.search(r'Job Locations?\s*\n?\s*([A-Z]{2})-([A-Z]{2,3})-([^\n|]+)', text)   # iCIMS: „US-VA-Lynchburg”
+            if _m: lok = f'{_m.group(3).strip()}, {_m.group(2)}, {_m.group(1)}'
         smin, smax, per, cur = placa(text)
         if zr == 'kprm':
             m = re.search(r'(\d[\d ]{3,})[,.]\d{2}\s*zł[^\n]{0,30}brutto', text)

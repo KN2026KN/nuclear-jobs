@@ -350,6 +350,52 @@ def f4e(out, day):
     zapisz(out, day, 'f4e', {'pracodawca': 'Fusion for Energy (F4E)', 'kraj': 'ES', 'filtr': None, 'sektor': 'nau'}, lista, T)
     return len(lista), len(T)
 
+def zuop(out, day):
+    """01.12.2026: ZUOP (Otwock-Świerk, Różan) - ogłoszenia na gov.pl/web/zuop/pracuj-w-zuop (GET, HTML; lista kafelków „art-prev”).
+    Strona o procesie rekrutacji to nie oferta. 0 ofert = brak naborów, nie błąd (ZUOP ogłasza też na pracuj.pl)."""
+    baza = 'https://www.gov.pl/web/zuop/pracuj-w-zuop'
+    s = BeautifulSoup(get(baza).text, 'html.parser'); lista = []; byly = set()
+    for a in s.select('article .art-prev .title a[href]'):
+        h = urllib.parse.urljoin(baza, a['href']); m = re.search(r'/web/zuop/([a-z0-9-]+)', h)
+        if not m or 'proces-rekrutacji' in h or m.group(1) in byly: continue
+        byly.add(m.group(1))
+        lista.append({'id': m.group(1), 'url': h, 'tytul': a.get_text(' ', strip=True), 'miasto': 'Otwock-Świerk', 'lokalizacja': 'Otwock-Świerk, Polska'})
+    if not lista:
+        print('zuop: brak otwartych ofert - źródło działa', flush=True); return 0, 0
+    T = tresci_nowych('zuop', lista, day, 60, sel='article', out=out)
+    zapisz(out, day, 'zuop', {'pracodawca': 'Zakład Unieszkodliwiania Odpadów Promieniotwórczych (ZUOP)', 'kraj': 'PL', 'filtr': None, 'sektor': 'odp'}, lista, T)
+    return len(lista), len(T)
+
+def framatome_us(out, day):
+    """01.12.2026: Framatome Inc. (USA, Kanada) - iCIMS careers-framatome.icims.com. Lista z widoku „in_iframe=1” (GET, HTML),
+    stronicowanie pr=0,1,…; link publiczny bez parametrów, treść z widoku in_iframe."""
+    baza = 'https://careers-framatome.icims.com'
+    L = {}; pelna = False
+    for p in range(0, 15):
+        h = get(f'{baza}/jobs/search?pr={p}&in_iframe=1').text
+        sp = BeautifulSoup(h, 'html.parser'); nowe = 0
+        for a in sp.find_all('a', href=True):
+            m = re.search(r'/jobs/(\d+)/([^/?]+)/job', a['href'])
+            if not m: continue
+            t = re.sub(r'\s+', ' ', a.get_text(' ', strip=True))
+            t = re.sub(r'^Title\s*', '', t)
+            if m.group(1) not in L: nowe += 1
+            if m.group(1) not in L or len(t) > len(L[m.group(1)]['tytul']):
+                L[m.group(1)] = {'id': m.group(1), 'url': f'{baza}/jobs/{m.group(1)}/{m.group(2)}/job', 'tytul': t}
+        if not nowe: pelna = True; break
+    PELNA['framatome_us'] = pelna
+    lista = list(L.values())
+    print(f'lista framatome_us: {len(lista)} ofert, pełna: {pelna}', flush=True)
+    if not lista: raise RuntimeError('Framatome US: pusta lista')
+    def pobierz(it):
+        h1, t = tekst_strony(get(it['url'] + '?in_iframe=1').text, '.iCIMS_JobContent, #iCIMS_Content, .iCIMS_MainWrapper')
+        m = re.search(r'Job Locations?\s*\n?\s*([A-Z]{2})-([A-Z]{2})-([^\n|]+)', t)
+        if m: it['lokalizacja'] = f"{m.group(3).strip()}, {m.group(2)}, {m.group(1)}"; it['miasto'] = m.group(3).strip()
+        return {'h1': h1, 'tekst': t}
+    T = tresci_nowych('framatome_us', lista, day, 120, pobierz=pobierz, out=out)
+    zapisz(out, day, 'framatome_us', {'pracodawca': 'Framatome', 'kraj': 'US', 'filtr': None, 'sektor': 'dos'}, lista, T)
+    return len(lista), len(T)
+
 # ---------------------------------------------------------------- pracodawcy z konfiguracji (11.11.2026): data/pracodawcy/podlaczone.json
 # typ „linki”: strona listy (opcjonalnie {p} = numer strony) + wzorzec linku oferty; „workday”: publiczna wyszukiwarka JSON (POST, tylko odczyt);
 # „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK. filtr „jadrowy” = tylko oferty z treścią jądrową.
@@ -411,6 +457,6 @@ def _z_konfiguracji(c):
     return f
 
 KOLEKTORY = {'kprm': kprm, 'clor': clor, 'hpc': hpc, 'szc': szc, 'edfuk': edfuk, 'orano': orano, 'cea': cea, 'kznpp': kznpp, 'snn': snn,
-             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge, 'f4e': f4e}
+             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge, 'f4e': f4e, 'zuop': zuop, 'framatome_us': framatome_us}
 for _c in _konfig():
     if _c.get('aktywny', True): KOLEKTORY['pr_' + _c['klucz']] = _z_konfiguracji(_c)
