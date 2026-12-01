@@ -120,6 +120,7 @@ def z_archiwow():
 
 def main():
     db = sqlite3.connect(sys.argv[1])
+    db.execute('CREATE INDEX IF NOT EXISTS ix_versions_key ON versions(job_key, seen, id)')   # 01.12.2026: baza ze starszej odbudowy
     rek = z_bazy(db) + z_archiwow()
     zaw = {k: {'pl': v[0], 'en': v[1]} for k, v in NAZWY.items()}
     json.dump({'wygenerowano': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'rekordy': rek, 'zawody': zaw, 'poziomy': POZIOMY, 'jawnosc': J,

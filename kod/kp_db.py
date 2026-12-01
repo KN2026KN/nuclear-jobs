@@ -13,6 +13,8 @@ CREATE TABLE IF NOT EXISTS versions(id INTEGER PRIMARY KEY, job_key TEXT, seen T
 CREATE TABLE IF NOT EXISTS observations(job_key TEXT, seen TEXT, source TEXT, PRIMARY KEY(job_key, seen, source));
 CREATE TABLE IF NOT EXISTS events(job_key TEXT, day TEXT, type TEXT, detail TEXT);
 CREATE TABLE IF NOT EXISTS runs(day TEXT, firm TEXT, source TEXT, n INT, note TEXT);
+-- 01.12.2026: bez indeksu każde „ostatnia wersja oferty” przeglądało całą tabelę versions (odbudowa ~16 min, kalkulator > 40 min)
+CREATE INDEX IF NOT EXISTS ix_versions_key ON versions(job_key, seen, id);
 '''
 
 def lvl(t):
