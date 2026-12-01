@@ -104,7 +104,8 @@ def kprm(out, day):
         return f'{m.group(3)}-{m.group(2)}-{m.group(1)}' if m else '9999'
     lista = [x for x in L.values() if termin(x.get('wazne_do')) >= dzis]     # 11.11.2026: po terminie - pomijamy (bez treści)
     print(f'kprm: {len(L)} na liście, {len(lista)} w terminie', flush=True)
-    if not lista: raise RuntimeError('KPRM: pusta lista')
+    if not lista:   # 01.12.2026: brak otwartych naborów (wszystkie „ARCHIWALNE”) to stan normalny, nie błąd źródła
+        print('kprm: brak otwartych naborów - źródło działa', flush=True); return 0, 0
     T = tresci_nowych('kprm', lista, day, 150, sel='.job-details, .content, main', out=out)
     zapisz(out, day, 'kprm', {'pracodawca': None, 'kraj': 'PL', 'filtr': 'kprm'}, lista, T)
     return len(lista), len(T)

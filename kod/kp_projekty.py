@@ -112,7 +112,7 @@ KRAJE = {
     'RO': r'Romania|România|Bucure[sș]ti|Bucharest|Cernavod|Pite[sș]ti|Constan[tț]a',
     'SI': r'Sloveni|Ljubljana|Kr[sš]ko', 'HR': r'Croatia|Hrvatska|Zagreb',
     'FR': r'France|Paris|Lyon|Marseille|Cherbourg|Flamanville|Cadarache|Saint-Paul-l[eè]s-Durance|Orsay|Courbevoie|Saclay|Grenoble|Penly|Gravelines|Le Creusot|Chalon|Pierrelatte|Tricastin|Marcoule|Bagnols|La Hague|Lyon|Villeurbanne|Montrouge|Ch[aâ]tillon|Saint-Denis|Valence|Bordeaux|Tours|Chinon|Dunkerque|Rouen|Nantes|Lille|Dijon|Toulouse|Marseille|Aix',
-    'GB': r'United Kingdom|\bUK\b|England|Scotland|Wales|London|Manchester|Warrington|Bristol|Gloucester|Derby|Sellafield|Whitehaven|Bridgwater|Hinkley|Sizewell|Leiston|Ipswich|Barnwood|Cumbria|Risley|Glasgow|Edinburgh|Hartlepool|Heysham|Torness|Anglesey|Wylfa|Harwell|Culham|Abingdon|Birmingham|Leeds|Sheffield|Cardiff|Plymouth|Barrow',
+    'GB': r'United Kingdom|Salwick|Preston|Springfields|Lancashire|\bUK\b|England|Scotland|Wales|London|Manchester|Warrington|Bristol|Gloucester|Derby|Sellafield|Whitehaven|Bridgwater|Hinkley|Sizewell|Leiston|Ipswich|Barnwood|Cumbria|Risley|Glasgow|Edinburgh|Hartlepool|Heysham|Torness|Anglesey|Wylfa|Harwell|Culham|Abingdon|Birmingham|Leeds|Sheffield|Cardiff|Plymouth|Barrow',
     'FI': r'Finland|Suomi|Helsin|Espoo|Eurajoki|Olkiluoto|Loviis|Rauma|Tampere|Turku',
     'SE': r'Sweden|Sverige|Stockholm|Solna|Forsmark|Ringhals|Varberg|Oskarshamn|Västerås|Göteborg|Gothenburg|Malmö|Östhammar|Uppsala|Luleå',
     'NL': r'Netherlands|Nederland|Amsterdam|Rotterdam|Petten|Borssele|Arnhem|Den Haag|The Hague|Almelo|Utrecht',
@@ -132,7 +132,8 @@ KRAJE = {
     'HU': r'Hungary|Magyarorsz|Budapest|Paks', 'RU': r'Russia|Россия|Москва|Moscow|Санкт|Нижний|Росатом', 'BY': r'Belarus|Беларусь|Минск|Островец',
     'SA': r'Saudi', 'QA': r'Qatar|Doha', 'AU': r'Australia|Sydney|Adelaide', 'MX': r'Mexico|México', 'SG': r'Singapore', 'VN': r'Vietnam|Viet Nam|Hanoi|Ho Chi Minh', 'PH': r'Philippines|Manila', 'PK': r'Pakistan|Islamabad|Karachi|Chashma', 'UZ': r'Uzbekistan|Tashkent|Ташкент', 'KZ': r'Kazakhstan|Astana|Almaty|Казахстан', 'NZ': r'New Zealand|Auckland',
 }
-_KR = [(k, re.compile(w, re.I)) for k, w in KRAJE.items()]
+# 01.12.2026: \b na początku - nazwa miasta nie może być końcówką innego słowa (Preston zawierał „Reston” → US)
+_KR = [(k, re.compile(r'\b(?:' + w + ')', re.I)) for k, w in KRAJE.items()]
 ISO_KOD = {'Poland': 'PL', 'Czech Republic': 'CZ', 'Czechia': 'CZ', 'Slovakia': 'SK', 'Bulgaria': 'BG', 'Romania': 'RO', 'Slovenia': 'SI', 'France': 'FR',
            'United Kingdom': 'GB', 'Finland': 'FI', 'Sweden': 'SE', 'Netherlands': 'NL', 'Belgium': 'BE', 'Spain': 'ES', 'Switzerland': 'CH', 'Germany': 'DE',
            'Italy': 'IT', 'Lithuania': 'LT', 'Estonia': 'EE', 'Austria': 'AT', 'Ukraine': 'UA', 'United Arab Emirates': 'AE', 'United States': 'US', 'Canada': 'CA',
