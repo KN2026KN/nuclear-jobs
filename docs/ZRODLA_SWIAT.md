@@ -35,7 +35,7 @@ Sesje Claude w chmurze nie mają dostępu do stron kariery (proxy 403) - każdą
 |---|---|---|
 | ENEC + Nawah (careers.enec.ae, SAP SuccessFactors) | 01.12.2026: podłączone (`pr_enec`), 54 oferty, Barakah; stare adresy enec.gov.ae / careers.nawah.ae nie odpowiadają nawet z Polski | ✅ |
 | F4E (fusionforenergy.europa.eu/vacancies) | 01.12.2026: podłączone (`f4e`, lista HTML z f4e-jobs.gestmax.eu, link do ogłoszenia na stronie F4E) | ✅ |
-| EDF FR (edf.fr/edf-recrute; system Talentsoft edf-recrute.talent-soft.com) | 01.12.2026: lista na edf.fr z JSON-API (AWS, klucz osadzony w stronie) - nieużyte bez decyzji właściciela; oficjalne kanały RSS Talentsoft (offerRss.ashx, po 20 najnowszych na kanał, m.in. specjalizacje jądrowe) - do podłączenia | do decyzji |
+| EDF FR + Framatome FR + Edvance (Talentsoft edf-recrute.talent-soft.com) | 01.12.2026: podłączone `edf_rss` - oficjalne kanały RSS (141 kanałów, 554 oferty, po filtrze jądrowym 184); oferta widoczna 60 dni od publikacji (brak terminu w kanale). JSON-API edf.fr NIE używane (regulamin EDF zakazuje ekstrakcji bez zgody) - wysłać prośbę o zgodę/pełny feed (list PDF 01.12.2026) | ✅ częściowo |
 | Framatome | 01.12.2026: USA/Kanada - iCIMS careers-framatome.icims.com, kolektor `framatome_us` gotowy, ale runner GitHub dostaje HTTP 405 (wyłączony z nocy); Francja - przez stronę EDF (Talentsoft) | czeka na decyzję o innym miejscu uruchamiania |
 | Sellafield Ltd (careers.sellafieldsite.co.uk/vacancies) | 01.12.2026: podłączone (`pr_sellafield`, lista w HTML, GET; bez praktyk szkolnych) | ✅ |
 | Slovenské elektrárne (profesia.sk) | lista ładowana skryptem | wyłączone |
