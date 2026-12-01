@@ -1,0 +1,18 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "edf_rss": {
+  "ok": true,
+  "n": [
+   552,
+   552
+  ],
+  "s": 257,
+  "od_startu": 257
+ }
+}

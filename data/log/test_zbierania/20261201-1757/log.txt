@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'pr_nagra']
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 552
+edf_rss: z poprzednich nocy 2, sprawdzone 0, wycofane 2; razem 552
+edf_rss {'ok': True, 'n': (552, 552), 's': 257, 'od_startu': 257}
