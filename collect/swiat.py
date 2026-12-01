@@ -396,6 +396,51 @@ def framatome_us(out, day):
     zapisz(out, day, 'framatome_us', {'pracodawca': 'Framatome', 'kraj': 'US', 'filtr': None, 'sektor': 'dos'}, lista, T)
     return len(lista), len(T)
 
+def edf_rss(out, day):
+    """01.12.2026: Grupa EDF (w tym Framatome, Edvance, DPN) - oficjalne kanały RSS systemu Talentsoft edf-recrute.talent-soft.com
+    (strona „Flux RSS et autres flux”, offerRss.ashx; każdy kanał = 20 najnowszych ofert). Suma kanałów (wszystkie, specjalizacje,
+    umowy, kraje, wykształcenie) daje coraz pełniejszy obraz z każdą nocą. Treść = opis z kanału; link = oferta na edf.fr.
+    Bez JSON-API strony edf.fr (klucz strony; regulamin EDF zakazuje ekstrakcji bez zgody - decyzja 01.12.2026)."""
+    import html as H, xml.etree.ElementTree as ET
+    baza = 'https://edf-recrute.talent-soft.com'
+    idx = BeautifulSoup(get(f'{baza}/offre-de-emploi/tous-les-flux-rss.aspx').text, 'html.parser')
+    kanaly = []
+    for a in idx.find_all('a', href=True):
+        h = urllib.parse.urljoin(baza, a['href'].replace('&amp;', '&'))
+        if 'offerRss.ashx' not in h: continue
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(h).query)
+        klucze = {k for k in q if k != 'LCID'}
+        if not klucze or klucze & {'Rss_Specialisation', 'Rss_Contract', 'Rss_JobCountry', 'Rss_DiplomaCode', 'Rss_CustomCodeTableItem'}:
+            if h not in kanaly: kanaly.append(h)
+    def _iso(d):
+        try: return datetime.datetime.strptime(d.strip().replace(' Z', ''), '%a, %d %b %Y %H:%M:%S').date().isoformat()
+        except Exception: return ''
+    L = {}; bledy = 0; t0 = time.time()
+    for h in kanaly:
+        if time.time() - t0 > 420: print('edf_rss: limit czasu kanałów', flush=True); break
+        time.sleep(0.8)
+        try: root = ET.fromstring(get(h).content)
+        except Exception as e:
+            bledy += 1; print('edf_rss', h[-60:], str(e)[:100]); continue
+        for it in root.iter('item'):
+            link = (it.findtext('link') or '').strip(); tytul = (it.findtext('title') or '').strip()
+            m = re.search(r'offre/detail/([\w-]+)', link) or re.match(r'([\w-]+-\d+) - ', tytul)
+            if not m: continue
+            i = m.group(1)
+            if i in L: continue
+            opis = BeautifulSoup(H.unescape(it.findtext('description') or ''), 'html.parser').get_text('\n')
+            kat = [c.text or '' for c in it.findall('category')]
+            miasto = kat[-1].strip().title() if kat else ''
+            L[i] = {'id': i, 'url': link.split('?')[0], 'tytul': re.sub(r'^[\w-]+-\d+ - ', '', tytul), 'miasto': miasto,
+                    'data': _iso(it.findtext('pubDate') or ''), '_tekst': re.sub(r'\s*\n\s*', '\n', opis).strip()[:30000]}
+    lista = list(L.values())
+    print(f'edf_rss: kanałów {len(kanaly)}, błędów {bledy}, ofert {len(lista)}', flush=True)
+    if not lista: raise RuntimeError('EDF RSS: pusta lista')
+    PELNA['edf_rss'] = False      # kanały pokazują tylko najnowsze oferty - nie zamykamy ofert, których dziś nie ma w kanałach
+    T = {x['id']: {'h1': x['tytul'], 'tekst': x.pop('_tekst')} for x in lista}
+    zapisz(out, day, 'edf_rss', {'pracodawca': 'Groupe EDF', 'kraj': 'FR', 'filtr': 'jadrowy', 'sektor': 'eks'}, lista, T)
+    return len(lista), len(T)
+
 # ---------------------------------------------------------------- pracodawcy z konfiguracji (11.11.2026): data/pracodawcy/podlaczone.json
 # typ „linki”: strona listy (opcjonalnie {p} = numer strony) + wzorzec linku oferty; „workday”: publiczna wyszukiwarka JSON (POST, tylko odczyt);
 # „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK. filtr „jadrowy” = tylko oferty z treścią jądrową.
@@ -457,6 +502,6 @@ def _z_konfiguracji(c):
     return f
 
 KOLEKTORY = {'kprm': kprm, 'clor': clor, 'hpc': hpc, 'szc': szc, 'edfuk': edfuk, 'orano': orano, 'cea': cea, 'kznpp': kznpp, 'snn': snn,
-             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge, 'f4e': f4e, 'zuop': zuop, 'framatome_us': framatome_us}
+             'cez': cez, 'vattenfall': vattenfall, 'iter': iter_, 'fortum': fortum, 'opg': opg, 'iaea': iaea, 'osge': osge, 'f4e': f4e, 'zuop': zuop, 'framatome_us': framatome_us, 'edf_rss': edf_rss}
 for _c in _konfig():
     if _c.get('aktywny', True): KOLEKTORY['pr_' + _c['klucz']] = _z_konfiguracji(_c)
