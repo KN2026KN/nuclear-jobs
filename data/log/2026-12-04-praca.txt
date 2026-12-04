@@ -1,0 +1,8 @@
+ofert na stronie: 1917 | kraje: {'FR': 612, 'US': 432, 'GB': 358, 'PL': 150, 'SE': 90, 'RO': 61, 'DE': 52, 'IT': 32, 'ES': 23, 'AT': 19, 'NL': 19, 'CZ': 15, 'BG': 14, 'CH': 9, 'CA': 8, 'BE': 7, 'FI': 5, 'SK': 4, 'CN': 4, 'JP': 2, 'AE': 1} | sektory: {'bud': 504, 'dos': 872, 'odp': 77, 'eks': 359, 'nau': 86, 'doz': 19} | pracodawcy: 34 | pominięte: {'tylko_analiza': 1, 'po_terminie': 111, 'duplikat': 10}
+praca pl: strona 7194, zapisano 1917 ofert, status draft, zgodne po odczycie: True
+praca en: strona 7238, zapisano 1917 ofert, status draft, zgodne po odczycie: True
+panel: ofert w historii 3442 | otwartych 2032 | z wynagrodzeniem 1375
+statystyki: 2038 otwartych, 1 tylko do analizy, 41 okresów
+statystyki: strona 7240 status private bajtów 322744
+czas do statystyk: 2612 s
+kursy: 2026-12-03 walut 49 | PPP krajów 206
