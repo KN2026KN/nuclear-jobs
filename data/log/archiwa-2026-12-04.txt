@@ -1,0 +1,1 @@
+archiwum: celów 220 | przerobionych lat 1 | statusy {'dno': 195, 'błąd archiwum': 10, 'w toku': 14, 'brak w archiwum': 1} | czas 19573 s
