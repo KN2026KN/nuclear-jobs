@@ -1,0 +1,240 @@
+{
+ "seas_sitemap": {
+  "url": "https://kariera.seas.sk/sitemap_index.xml",
+  "status": 200,
+  "final": "https://kariera.seas.sk/sitemap_index.xml",
+  "ct": "text/xml; charset=UTF-8",
+  "bytes": 1183,
+  "s": 1.3,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "seas_sm_poz": {
+  "url": "https://kariera.seas.sk/pozicie-sitemap.xml",
+  "status": 404,
+  "final": "https://kariera.seas.sk/pozicie-sitemap.xml",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 291895,
+  "s": 1.8,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "Stránka nebola nájdená - Kariéra",
+  "linki_ofert": 11,
+  "przyklady": [
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ]
+  ],
+  "json_api": []
+ },
+ "seas_sm_job": {
+  "url": "https://kariera.seas.sk/job-sitemap.xml",
+  "status": 404,
+  "final": "https://kariera.seas.sk/job-sitemap.xml",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 291891,
+  "s": 1.9,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "Stránka nebola nájdená - Kariéra",
+  "linki_ofert": 11,
+  "przyklady": [
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ]
+  ],
+  "json_api": [
+   "/job-sitemap.xml"
+  ]
+ },
+ "gen_sitemap": {
+  "url": "https://www.gen-energija.si/sitemap.xml",
+  "status": 200,
+  "final": "https://www.gen-energija.si/sitemap.xml",
+  "ct": "text/xml;charset=UTF-8",
+  "bytes": 410,
+  "s": 0.6,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ }
+}
