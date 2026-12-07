@@ -1,0 +1,5 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 6 | część - | tylko ['belaes_by', 'enec_ae', 'nppa_eg', 'paks2_hu', 'pej', 'pracuj_oferty_jadrowe']
+  enec_ae (AE): w toku | do roku 2023 | lat w tym przebiegu 4 | jądrowych razem 60 | 1056 s
+  nppa_eg: błąd archiwum (HTTP 503)
+  paks2_hu (HU): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 7 | 566 s
+archiwum: celów 260 | przerobionych lat 4 | ruszonych celów 3 | statusy {'dno': 186, 'w toku': 13, 'duplikat': 16, 'błąd archiwum': 8, 'brak w archiwum': 1} | czas 2341 s

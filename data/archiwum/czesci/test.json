@@ -1,0 +1,71 @@
+{
+ "enec_ae": {
+  "bledow": 0,
+  "firma": "ENEC (Barakah) - enec.ae",
+  "gleboko_do": "2023",
+  "jadrowych_razem": 60,
+  "kraj": "AE",
+  "lata": {
+   "2023": {
+    "adresow": 0,
+    "jadrowe": 0,
+    "pobrane": 0,
+    "szczegolow": 0
+   },
+   "2024": {
+    "adresow": 0,
+    "jadrowe": 0,
+    "pobrane": 0,
+    "szczegolow": 0
+   },
+   "2025": {
+    "adresow": 86,
+    "jadrowe": 12,
+    "pobrane": 12,
+    "szczegolow": 12
+   },
+   "2026": {
+    "adresow": 1351,
+    "jadrowe": 48,
+    "pobrane": 48,
+    "szczegolow": 48
+   }
+  },
+  "najstarszy": "20080909",
+  "nastepny_rok": 2022,
+  "ofert_razem": 60,
+  "ostatnio": "2026-12-07",
+  "status": "w toku",
+  "url": "enec.ae"
+ },
+ "nppa_eg": {
+  "blad": "HTTP 503",
+  "bledow": 1,
+  "firma": "NPPA Egypt (El Dabaa)",
+  "kraj": "EG",
+  "lata": {},
+  "ostatnio": "2026-12-07",
+  "status": "błąd archiwum",
+  "url": "nppa.gov.eg"
+ },
+ "paks2_hu": {
+  "bledow": 0,
+  "firma": "Paks II",
+  "gleboko_do": null,
+  "jadrowych_razem": 7,
+  "kraj": "HU",
+  "lata": {
+   "2026": {
+    "adresow": 12546,
+    "jadrowe": 7,
+    "pobrane": 7,
+    "szczegolow": 39
+   }
+  },
+  "najstarszy": "20200404",
+  "ofert_razem": 7,
+  "ostatnio": "2026-12-07",
+  "status": "w toku",
+  "url": "paks2.hu"
+ }
+}
