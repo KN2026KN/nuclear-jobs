@@ -2,7 +2,11 @@ name: Nocny robot - oferty pracy w sektorze jądrowym
 
 on:
   schedule:
-    - cron: '37 2 * * *'   # codziennie ok. 03:37/04:37 czasu polskiego
+    # 07.12.2026: harmonogram GitHub spóźnia się i gubi przebiegi (brak dnia 02.12.2026) - trzy próby dziennie;
+    # przebieg pomija się sam, gdy dzień (raw/RRRR-MM-DD) jest już zebrany
+    - cron: '37 2 * * *'    # ok. 03:37/04:37 czasu polskiego
+    - cron: '47 8 * * *'    # zapas
+    - cron: '57 14 * * *'   # zapas
   workflow_dispatch:
   # 11.2026: bez uruchamiania przy push (zmiany kodu testujemy w test_zbierania.yml, przebieg ręczny - workflow_dispatch)
 
@@ -14,7 +18,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  sprawdz:
+    runs-on: ubuntu-latest
+    outputs:
+      juz: ${{ steps.s.outputs.juz }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, filter: 'blob:none', sparse-checkout: README.md }
+      - id: s
+        run: |
+          D=raw/$(date -u +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && git ls-tree --name-only HEAD raw/ | grep -qx "$D"; then echo "juz=1" >> $GITHUB_OUTPUT; echo "dzień $D już zebrany - pomijam"; else echo "juz=0" >> $GITHUB_OUTPUT; fi
   noc:
+    needs: sprawdz
+    if: needs.sprawdz.outputs.juz != '1'
     runs-on: ubuntu-latest
     # 01.12.2026: repo publiczne - minuty bez limitu; 40 min obcinało przebieg od 23.11 (zbieranie ~22 min + baza ~16 min)
     timeout-minutes: 120
@@ -91,7 +108,7 @@ jobs:
   # 01.12.2026: kalkulator zarobków osobno - jego błąd lub długi czas nie zatrzymuje zbierania ofert i strony /praca
   zarobki:
     needs: noc
-    if: always()
+    if: always() && needs.noc.result != 'skipped'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

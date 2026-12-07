@@ -1,5 +1,18 @@
 {
  "_opis": "Źródła wyłączone z automatycznego zbierania, bo właściciel strony tego zabrania (robots.txt / regulamin). Decyzja właściciela 13.11.2026: przy zakazie nie zbieramy - na /praca najwyżej link do strony kariery. Wynik sprawdzenia: data/zrodla/robots.md.",
- "cez": {"powod": "robots.txt beta.jobs.cz - zakaz", "data": "2026-11-13", "dalej": "szukać ofert ČEZ na stronie samego ČEZ albo zapytać ČEZ o zgodę"},
- "pr_nagra": {"powod": "robots.txt nagra.ch - zakaz /jobs", "data": "2026-11-13", "dalej": "tylko link do strony kariery albo zapytać Nagra o zgodę"}
+ "cez": {
+  "powod": "robots.txt beta.jobs.cz - zakaz",
+  "data": "2026-11-13",
+  "dalej": "szukać ofert ČEZ na stronie samego ČEZ albo zapytać ČEZ o zgodę"
+ },
+ "pr_nagra": {
+  "powod": "robots.txt nagra.ch - zakaz /jobs",
+  "data": "2026-11-13",
+  "dalej": "tylko link do strony kariery albo zapytać Nagra o zgodę"
+ },
+ "hh": {
+  "powod": "hh.ru: robots.txt 'Disallow: *?*' (strony wyszukiwania), umowa użytkownika pkt 9.7 zakazuje skryptów i robotów do zbierania danych; API api.hh.ru zwraca 403 bez zarejestrowanej aplikacji",
+  "data": "2026-12-07",
+  "dalej": "jedyna zgodna droga: aplikacja zarejestrowana przez właściciela na dev.hh.ru (token API) - decyzja właściciela; do tego czasu bez hh.ru"
+ }
 }

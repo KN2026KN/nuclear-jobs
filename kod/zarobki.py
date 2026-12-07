@@ -10,6 +10,7 @@ from kp_zawody import zawod, NAZWY, poziom, POZIOMY
 from kp_obszar import obszar
 from kp_jadro import jadrowa
 from kp_parse import placa
+from kp_projekty import kraj as kraj_z_tekstu
 from kp_zawody_slownik import slownik, JEZYKI, JEZYK_WALUTA
 
 K = json.load(open('data/kursy.json', encoding='utf-8')) if os.path.exists('data/kursy.json') else {}
@@ -97,7 +98,10 @@ def tytul_z_tekstu(tx):
 def z_archiwow():
     G = json.load(open('data/archiwum/glebokosc.json', encoding='utf-8')) if os.path.exists('data/archiwum/glebokosc.json') else {}
     out = []; byly = set()
+    # 07.12.2026: pracodawcy międzynarodowi - kraj oferty z tytułu, adresu i początku treści (wcześniej kraj celu archiwum, np. cały Westinghouse jako SE)
+    GLOB = re.compile(r'westinghouse|atkins|bechtel|jacobs|fluor|amentum|aecom|ge_vernova|kiewit|sargent|assystem|egis|capgemini|siemens|mammoet|babcock|black_veatch|burns|hatch|sweco|tractebel|bwx|curtiss|framatome|orano|edf$|cgn|cnnc|khnp|kepco|doosan|hyundai|rosatom|ase_ec|titan|greenatom|aem_group|hh_')
     for cel, g in G.items():
+        if g.get('status') == 'duplikat': continue
         for plik in sorted(glob.glob(f'raw/archiwum/{cel}/*.json.gz')):
             rok = int(os.path.basename(plik)[:4])
             if rok >= ROK_TERAZ: continue                     # bieżący rok jest w bazie ofert
@@ -113,8 +117,9 @@ def z_archiwow():
                 if not jadrowa(g.get('firma', ''), (t + ' ' + sc).strip(), [('lok', sc), ('opis', tx)])[0]: continue
                 byly.add(u)
                 lo, hi, per, cur = placa(tx)
-                jaw(g.get('kraj'), g.get('firma'), rok, bool(lo and cur))
-                r = rekord(t, g.get('kraj'), cur, lo, hi, per, g.get('firma'), rok, 'a', u, tekst=tx, miejsce=sc) if t else None   # bez tytułu płaca nic nie mówi
+                kr = kraj_z_tekstu(t, sc, tx[:600], domyslny=g.get('kraj')) if GLOB.search(cel) else g.get('kraj')
+                jaw(kr, g.get('firma'), rok, bool(lo and cur))
+                r = rekord(t, kr, cur, lo, hi, per, g.get('firma'), rok, 'a', u, tekst=tx, miejsce=sc) if t else None   # bez tytułu płaca nic nie mówi
                 if r: out.append(r)
     return out
 

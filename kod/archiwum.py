@@ -3,7 +3,7 @@
 # Stan i statystyka głębokości: data/archiwum/glebokosc.json; oferty: raw/archiwum/<cel>/<rok>.json.gz
 # Cele: data/archiwum/cele.json (ręczne) + strony kariery z data/pracodawcy/sonda.json (automatycznie).
 # Użycie: python3 kod/archiwum.py [limit_sekund]
-import os, re, sys, json, gzip, time, datetime as dt
+import os, re, sys, json, gzip, time, zlib, datetime as dt
 from urllib.parse import urlparse
 import requests
 sys.path.insert(0, os.path.dirname(__file__))
@@ -42,6 +42,7 @@ def get(url, proby=3, timeout=60, **kw):
 def _cdx_raz(cel, par):
     """Jedno zapytanie CDX ze stronicowaniem przez resumeKey (paczki po 5000) - duże domeny nie przekraczają czasu."""
     p = {'url': cel['url'], 'matchType': cel.get('match', 'prefix'), 'output': 'json', 'fl': 'timestamp,original', 'filter': 'statuscode:200', 'collapse': 'urlkey'}
+    if cel.get('filtr'): p['filter'] = ['statuscode:200', 'original:' + cel['filtr']]   # 07.12.2026: duże portale (pracuj.pl) - tylko adresy pasujące do wzorca
     p.update(par)
     maks = int(p.pop('limit', 20000)); wynik = []; klucz = None
     while len(wynik) < maks:
@@ -74,6 +75,30 @@ def cdx(cel, **par):
     for ts, u in razem:
         if u not in seen: seen.add(u); out.append((ts, u))
     return out
+
+def _norm(url):
+    u = re.sub(r'^https?://', '', (url or '').lower()).rstrip('/')
+    return re.sub(r'^www\.', '', u)
+
+def _pokrywa(a, b):
+    """Czy cele a i b pobierają te same strony archiwum (07.12.2026: AtkinsRéalis x3, Westinghouse x2) - w którąkolwiek stronę."""
+    def obejmuje(x, y):
+        ux, uy = _norm(x['url']), _norm(y['url'])
+        if ux == uy: return True
+        if x.get('match') == 'domain' and '/' not in ux:
+            hy = uy.split('/')[0]; return hy == ux or hy.endswith('.' + ux)
+        return uy.startswith(ux + '/')
+    return obejmuje(a, b) or obejmuje(b, a)
+
+def duplikaty(C, G):
+    """{klucz_duplikatu: klucz_zostawiony}. Zostaje cel ręczny, potem ten z największą liczbą przerobionych lat."""
+    kol = sorted(C, key=lambda k: (C[k].get('zrodlo') != 'ręcznie', -len((G.get(k) or {}).get('lata', {})), k))
+    zost, dup = [], {}
+    for k in kol:
+        for z in zost:
+            if _pokrywa(C[z], C[k]): dup[k] = z; break
+        else: zost.append(k)
+    return dup
 
 def cele():
     C = {}
@@ -113,6 +138,7 @@ def czy_jadrowa(firma, o):
 def przelicz(G):
     """Liczba ofert jądrowych we wszystkich zapisanych latach wg bieżącej reguły kp_jadro (np. po zmianie z 12.11.2026)."""
     for k, g in G.items():
+        if g.get('status') == 'duplikat': continue   # 07.12.2026: liczby duplikatów zostają wyzerowane
         for rok, v in g.get('lata', {}).items():
             plik = f'raw/archiwum/{k}/{rok}.json.gz'
             if not os.path.exists(plik): continue
@@ -124,24 +150,47 @@ def przelicz(G):
 def main():
     G = wczytaj(GL, {})
     C = cele(); teraz = dt.date.today().year
+    # 07.12.2026: duplikaty (ten sam adres archiwum pod kilkoma nazwami) - pomijane, liczby zerowane w statystyce (pliki zostają)
+    DUP = duplikaty(C, G)
+    for k, z in DUP.items():
+        g = G.setdefault(k, {'firma': C[k]['firma'], 'kraj': C[k]['kraj'], 'url': C[k]['url'], 'lata': {}})
+        if g.get('status') != 'duplikat':
+            g['status_przed_duplikatem'] = g.get('status'); g['jadrowych_razem_przed_duplikatem'] = g.get('jadrowych_razem', 0)
+        g.update(status='duplikat', duplikat_z=z, jadrowych_razem=0, ofert_razem=0)
+    # 07.12.2026: części równoległe (ARCH_CZESC="i/N", runner GitHub w macierzy) i test wybranych celów (ARCH_TYLKO="a,b")
+    czesc = os.environ.get('ARCH_CZESC', '')
+    tylko = {x for x in os.environ.get('ARCH_TYLKO', '').replace(' ', ',').split(',') if x}
+    def moj(k):
+        if tylko: return k in tylko
+        if not czesc: return True
+        i, n = (int(x) for x in czesc.split('/'))
+        return zlib.crc32(k.encode()) % n == i
     # najpierw cele bez ustalonego dna, potem wg najmniej przerobionych
     # 13.11.2026: cele z błędem (do 3 nieudanych prób z rzędu) idą przed resztą, potem najdawniej ruszane
     def _k(k):
         g = G.get(k, {})
         return (g.get('status') in ('dno', 'brak w archiwum'), not (g.get('status') == 'błąd archiwum' and (g.get('bledow') or 0) < 3), g.get('ostatnio', ''))
-    kolej = sorted(C, key=_k)
-    zrobione = 0
+    kolej = sorted((k for k in C if k not in DUP and moj(k)), key=_k)
+    print(f'archiwum: start | celów {len(C)} | duplikatów {len(DUP)} | w tej części {len(kolej)} | część {czesc or "-"} | tylko {sorted(tylko) or "-"}', flush=True)
+    zrobione = 0; ruszone = []
     for k in kolej:
         if not czas_ok(): break
         c = C[k]; g = G.setdefault(k, {'firma': c['firma'], 'kraj': c['kraj'], 'url': c['url'], 'lata': {}, 'status': 'nowy'})
+        if g.get('url') and g['url'] != c['url']:   # 07.12.2026: zmieniony adres celu (np. PEJ) - od nowa, poprzednie lata zostają w historii
+            g['poprzedni_url'] = g['url']
+            for x in ('najstarszy', 'nastepny_rok', 'sprawdzone_do_roku', 'gleboko_do'): g.pop(x, None)
+            g['lata_poprzedni_url'] = g.get('lata', {}); g['lata'] = {}; g['status'] = 'nowy'
         g.update({'firma': c['firma'], 'kraj': c['kraj'], 'url': c['url']})
         if g['status'] in ('dno', 'brak w archiwum') and g.get('sprawdzone_do_roku') == teraz: continue
-        t_cel = time.time()
+        t_cel = time.time(); lat_przed = zrobione; ruszone.append(k)
         if 'najstarszy' not in g:
             w = cdx(c, limit=1)
             if w is None:
-                g.update(status='błąd archiwum', blad=OSTATNI_BLAD[0], bledow=g.get('bledow', 0) + 1, ostatnio=dt.date.today().isoformat()); continue
-            if not w: g.update(status='brak w archiwum', sprawdzone_do_roku=teraz, ostatnio=dt.date.today().isoformat()); continue
+                g.update(status='błąd archiwum', blad=OSTATNI_BLAD[0], bledow=g.get('bledow', 0) + 1, ostatnio=dt.date.today().isoformat())
+                print(f'  {k}: błąd archiwum ({OSTATNI_BLAD[0]})', flush=True); continue
+            if not w:
+                g.update(status='brak w archiwum', sprawdzone_do_roku=teraz, ostatnio=dt.date.today().isoformat())
+                print(f'  {k}: brak w archiwum', flush=True); continue
             g['najstarszy'] = w[0][0][:8]
         najst = int(g['najstarszy'][:4])
         rok = g.get('nastepny_rok', teraz)
@@ -176,11 +225,33 @@ def main():
         g['ofert_razem'] = sum(v['pobrane'] for v in g['lata'].values())
         g['jadrowych_razem'] = sum(v.get('jadrowe', 0) for v in g['lata'].values())
         g['ostatnio'] = dt.date.today().isoformat()
-        os.makedirs(os.path.dirname(GL), exist_ok=True)
-        json.dump(G, open(GL, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
-    przelicz(G)
+        print(f'  {k} ({c["kraj"]}): {g["status"]} | do roku {g.get("gleboko_do")} | lat w tym przebiegu {zrobione - lat_przed} | jądrowych razem {g["jadrowych_razem"]} | {int(time.time() - t_cel)} s'
+              + (f' | błąd {g.get("blad")}' if g.get('blad') else ''), flush=True)
+        zapisz_stan(G, ruszone if (czesc or tylko) else None)
+    zapisz_stan(G, ruszone if (czesc or tylko) else None)
+    if not (czesc or tylko): przelicz_gdy_zmiana(G)
     st = {}
     for g in G.values(): st[g['status']] = st.get(g['status'], 0) + 1
-    print('archiwum: celów', len(C), '| przerobionych lat', zrobione, '| statusy', st, '| czas', int(time.time() - START), 's')
+    print('archiwum: celów', len(C), '| przerobionych lat', zrobione, '| ruszonych celów', len(ruszone), '| statusy', st, '| czas', int(time.time() - START), 's', flush=True)
+
+def zapisz_stan(G, klucze=None):
+    """Bez części: cały plik stanu. W części macierzy: tylko ruszone cele do data/archiwum/czesci/<i>.json (scala kod/archiwum_scal.py)."""
+    if klucze is None:
+        os.makedirs(os.path.dirname(GL), exist_ok=True)
+        json.dump(G, open(GL, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True); return
+    nazwa = (os.environ.get('ARCH_CZESC') or 'test').replace('/', 'z')
+    os.makedirs('data/archiwum/czesci', exist_ok=True)
+    json.dump({k: G[k] for k in klucze}, open(f'data/archiwum/czesci/{nazwa}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+
+REGULA = 'data/archiwum/regula_jadrowa.txt'
+
+def przelicz_gdy_zmiana(G):
+    """07.12.2026: pełne przeliczenie (czytanie wszystkich plików archiwum) tylko po zmianie reguły kp_jadro.py - wcześniej co przebieg i zabierało końcówkę czasu."""
+    import hashlib
+    h = hashlib.sha256(open(os.path.join(os.path.dirname(__file__), 'kp_jadro.py'), 'rb').read()).hexdigest()[:16]
+    stary = open(REGULA).read().strip() if os.path.exists(REGULA) else ''
+    if h == stary: print('przeliczenie: reguła bez zmian - pomijam', flush=True); return
+    t = time.time(); przelicz(G); open(REGULA, 'w').write(h + '\n')
+    print(f'przeliczenie: reguła zmieniona ({stary or "brak"} -> {h}), {int(time.time() - t)} s', flush=True)
 
 if __name__ == '__main__': main()
