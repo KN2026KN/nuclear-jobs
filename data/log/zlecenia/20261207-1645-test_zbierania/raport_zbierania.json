@@ -1,0 +1,15 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_gsz_belaes,pr_gsz_us_belaes": {
+  "ok": false,
+  "err": "'pr_gsz_belaes,pr_gsz_us_belaes'",
+  "s": 0,
+  "od_startu": 0
+ }
+}

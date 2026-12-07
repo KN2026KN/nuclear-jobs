@@ -1,0 +1,2 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_gsz_belaes,pr_gsz_us_belaes {'ok': False, 'err': "'pr_gsz_belaes,pr_gsz_us_belaes'", 's': 0, 'od_startu': 0}
