@@ -252,5 +252,29 @@
   "id": "/pracovna-ponuka/([a-z0-9-]+)",
   "uwaga": "07.12.2026: lista z mapy strony XML (strona ofert ładowana skryptem)",
   "filtr": "jadrowy"
+ },
+ {
+  "klucz": "gsz_belaes",
+  "pracodawca": "ГП «Белорусская АЭС» (gsz.gov.by)",
+  "kraj": "BY",
+  "sektor": "eks",
+  "typ": "linki",
+  "url": "https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page={p}",
+  "strony": 5,
+  "wzorzec": "gsz\\.gov\\.by/registration/vacancy/[0-9a-f-]{36}/?$",
+  "id": "/vacancy/([0-9a-f-]{36})",
+  "uwaga": "07.12.2026: Государственная служба занятости РБ, robots разрешает /registration/vacancy*; tylko_analiza (BY)"
+ },
+ {
+  "klucz": "gsz_us_belaes",
+  "pracodawca": "Филиал «Управление строительством Белорусской АЭС» ГП «Белэнергострой» (gsz.gov.by)",
+  "kraj": "BY",
+  "sektor": "bud",
+  "typ": "linki",
+  "url": "https://gsz.gov.by/registration/vacancy-search/?business_entity=592874&paginate_by=100&page={p}",
+  "strony": 5,
+  "wzorzec": "gsz\\.gov\\.by/registration/vacancy/[0-9a-f-]{36}/?$",
+  "id": "/vacancy/([0-9a-f-]{36})",
+  "uwaga": "07.12.2026: Государственная служба занятости РБ, robots разрешает /registration/vacancy*; tylko_analiza (BY)"
  }
 ]
