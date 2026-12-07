@@ -1,1 +1,1 @@
-sonda_swiat lista12_gsz_autocomplete.json
+sonda_swiat lista13_gsz_ac2.json
