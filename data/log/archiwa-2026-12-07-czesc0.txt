@@ -1,0 +1,22 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 93 | część 0/3 | tylko -
+  rooppur_bd (BD): dno | do roku 2017 | lat w tym przebiegu 10 | jądrowych razem 3 | 418 s
+  kepco_enc (KR): dno | do roku 2010 | lat w tym przebiegu 17 | jądrowych razem 0 | 703 s
+  paks2_hu (HU): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 38 | 371 s
+  mvm_paks: błąd archiwum (HTTP 503)
+  belaes_by (BY): dno | do roku 2015 | lat w tym przebiegu 12 | jądrowych razem 0 | 1556 s
+  kazatomprom (KZ): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 326 s
+  kaes_kz (KZ): dno | do roku 2019 | lat w tym przebiegu 8 | jądrowych razem 0 | 309 s
+  fennovoima (FI): w toku | do roku 2020 | lat w tym przebiegu 7 | jądrowych razem 5 | 1567 s
+  nasa_ar (AR): błąd archiwum | do roku 2013 | lat w tym przebiegu 14 | jądrowych razem 0 | 1315 s | błąd HTTP 504
+  hinkley_jobs (GB): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 223 | 1503 s
+  sizewellc_careers (GB): dno | do roku 2021 | lat w tym przebiegu 6 | jądrowych razem 0 | 223 s
+  pracuj_bechtel: brak w archiwum
+  nextera_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 904 | 1529 s
+  westinghouse_electric_sweden (US): w toku | do roku 2012 | lat w tym przebiegu 3 | jądrowych razem 15245 | 1580 s
+  amentum (GB): w toku | do roku 2024 | lat w tym przebiegu 1 | jądrowych razem 684 | 845 s
+  enbw_kernkraft (DE): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 311 | 1556 s
+  dominion_energy (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 4679 | 1526 s
+  ge_vernova_hitachi_nuclear_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 16069 | 1504 s
+  fluor (US): w toku | do roku 2009 | lat w tym przebiegu 0 | jądrowych razem 714 | 303 s
+  pej (PL): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 34 s
+archiwum: celów 260 | przerobionych lat 78 | ruszonych celów 20 | statusy {'dno': 190, 'w toku': 16, 'duplikat': 16, 'błąd archiwum': 9, 'brak w archiwum': 2} | czas 17949 s

@@ -1,0 +1,2 @@
+przeliczenie: reguła zmieniona (brak -> f33e3943a1aece71), 1155 s
+scalenie: części 4, celów z części 53, celów razem 255, statusy {'dno': 192, 'w toku': 29, 'duplikat': 16, 'błąd archiwum': 14, 'brak w archiwum': 4}
