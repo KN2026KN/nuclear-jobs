@@ -1,1 +1,1 @@
-sonda_swiat lista11_gsz_belaes.json
+sonda_swiat lista12_gsz_autocomplete.json
