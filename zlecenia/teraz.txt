@@ -1,1 +1,1 @@
-test_zbierania pr_gsz_belaes,pr_gsz_us_belaes
+test_zbierania pr_gsz_belaes pr_gsz_us_belaes
