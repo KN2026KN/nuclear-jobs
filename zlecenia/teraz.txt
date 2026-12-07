@@ -1,1 +1,1 @@
-test_zbierania pr_jaea
+sonda_swiat lista9_seas.json
