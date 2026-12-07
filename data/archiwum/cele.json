@@ -9,9 +9,11 @@
  "pej": {
   "firma": "Polskie Elektrownie Jądrowe (PEJ)",
   "kraj": "PL",
-  "url": "pej.pl/o-nas/kariera",
-  "match": "prefix",
-  "zrodlo": "ręcznie"
+  "url": "pej.pl",
+  "match": "domain",
+  "zrodlo": "ręcznie",
+  "filtr": ".*(kariera|praca|rekrutac|career|oferty-pracy).*",
+  "uwaga": "07.12.2026: pej.pl/o-nas/kariera - 0 kopii w Internet Archive, teraz cała domena z filtrem adresów kariery"
  },
  "pgeej1": {
   "firma": "PGE EJ 1 (poprzednik PEJ)",

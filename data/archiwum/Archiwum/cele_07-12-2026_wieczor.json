@@ -1,0 +1,381 @@
+{
+ "westinghouse": {
+  "firma": "Westinghouse Electric Company",
+  "kraj": "US",
+  "url": "careers.westinghousenuclear.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "pej": {
+  "firma": "Polskie Elektrownie Jądrowe (PEJ)",
+  "kraj": "PL",
+  "url": "pej.pl/o-nas/kariera",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "pgeej1": {
+  "firma": "PGE EJ 1 (poprzednik PEJ)",
+  "kraj": "PL",
+  "url": "pgeej1.pl",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "southern_vogtle": {
+  "firma": "Southern Company (Vogtle 3-4)",
+  "kraj": "US",
+  "url": "southerncompany.jobs",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "edf_energy": {
+  "firma": "EDF Energy (Hinkley Point C)",
+  "kraj": "GB",
+  "url": "edfenergy.com/careers",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "enec": {
+  "firma": "ENEC (Barakah)",
+  "kraj": "AE",
+  "url": "enec.gov.ae/careers",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "bechtel": {
+  "firma": "Bechtel",
+  "kraj": "US",
+  "url": "jobs.bechtel.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "atomstroyexport": {
+  "firma": "Atomstroyexport (Bushehr, Kudankulam)",
+  "kraj": "RU",
+  "url": "atomstroyexport.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "niaep": {
+  "firma": "NIAEP / ASE",
+  "kraj": "RU",
+  "url": "niaep.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "akkuyu": {
+  "firma": "Akkuyu Nuclear",
+  "kraj": "TR",
+  "url": "akkuyu.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "teollisuuden_olkiluoto": {
+  "firma": "TVO (Olkiluoto 3)",
+  "kraj": "FI",
+  "url": "tvo.fi",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "areva_flamanville": {
+  "firma": "Areva (Flamanville 3, Olkiluoto 3)",
+  "kraj": "FR",
+  "url": "areva.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "westinghouse_electric_sweden": {
+  "firma": "Westinghouse Electric Company (cała domena westinghousenuclear.com)",
+  "kraj": "US",
+  "url": "westinghousenuclear.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "tecnatom": {
+  "firma": "Tecnatom",
+  "kraj": "ES",
+  "url": "tecnatom.es",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "enec_careers": {
+  "firma": "ENEC (Barakah) - careers.enec.ae",
+  "kraj": "AE",
+  "url": "careers.enec.ae",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "enec_ae": {
+  "firma": "ENEC (Barakah) - enec.ae",
+  "kraj": "AE",
+  "url": "enec.ae",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "nawah": {
+  "firma": "Nawah Energy (Barakah)",
+  "kraj": "AE",
+  "url": "nawah.ae",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "nppa_eg": {
+  "firma": "NPPA Egypt (El Dabaa)",
+  "kraj": "EG",
+  "url": "nppa.gov.eg",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "npcbl_bd": {
+  "firma": "NPCBL (Rooppur)",
+  "kraj": "BD",
+  "url": "npcbl.gov.bd",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "rooppur_bd": {
+  "firma": "Rooppur NPP",
+  "kraj": "BD",
+  "url": "rooppurnpp.gov.bd",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "npcil_careers": {
+  "firma": "NPCIL (Kudankulam i inne) - npcilcareers",
+  "kraj": "IN",
+  "url": "npcilcareers.co.in",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "cgn_cn": {
+  "firma": "CGN",
+  "kraj": "CN",
+  "url": "cgnpc.com.cn",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "snpi_cn": {
+  "firma": "SPIC / SNPTC",
+  "kraj": "CN",
+  "url": "spic.com.cn",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "khnp_kr": {
+  "firma": "KHNP",
+  "kraj": "KR",
+  "url": "khnp.co.kr",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "kepco_enc": {
+  "firma": "KEPCO E&C",
+  "kraj": "KR",
+  "url": "kepco-enc.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "doosan_enerbility": {
+  "firma": "Doosan Enerbility",
+  "kraj": "KR",
+  "url": "doosanenerbility.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "cez_kariera": {
+  "firma": "ČEZ kariera",
+  "kraj": "CZ",
+  "url": "kariera.cez.cz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "edu2_cz": {
+  "firma": "Elektrárna Dukovany II",
+  "kraj": "CZ",
+  "url": "edu2.cz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "ujv_cz": {
+  "firma": "ÚJV Řež",
+  "kraj": "CZ",
+  "url": "ujv.cz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "seas_sk": {
+  "firma": "Slovenské elektrárne (Mochovce)",
+  "kraj": "SK",
+  "url": "seas.sk",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "paks2_hu": {
+  "firma": "Paks II",
+  "kraj": "HU",
+  "url": "paks2.hu",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "mvm_paks": {
+  "firma": "MVM Paksi Atomerőmű",
+  "kraj": "HU",
+  "url": "atomeromu.hu",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "belaes_by": {
+  "firma": "Białoruska EJ (Ostrowiec)",
+  "kraj": "BY",
+  "url": "belaes.by",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "rosatom_ru": {
+  "firma": "Rosatom",
+  "kraj": "RU",
+  "url": "rosatom.ru/career",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "rosenergoatom": {
+  "firma": "Rosenergoatom",
+  "kraj": "RU",
+  "url": "rosenergoatom.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "ase_ec": {
+  "firma": "ASE (Atomstroyexport, El Dabaa, Rooppur, Akkuyu, Paks II)",
+  "kraj": "RU",
+  "url": "ase-ec.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "titan2": {
+  "firma": "Titan-2 (Paks II, Hanhikivi)",
+  "kraj": "RU",
+  "url": "titan2.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "greenatom": {
+  "firma": "Greenatom",
+  "kraj": "RU",
+  "url": "greenatom.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "aem_group": {
+  "firma": "Atomenergomash",
+  "kraj": "RU",
+  "url": "aem-group.ru",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "uzatom": {
+  "firma": "Uzatom (EJ Uzbekistan)",
+  "kraj": "UZ",
+  "url": "uzatom.uz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "kazatomprom": {
+  "firma": "Kazatomprom",
+  "kraj": "KZ",
+  "url": "kazatomprom.kz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "kaes_kz": {
+  "firma": "Kazakh NPP (KAES)",
+  "kraj": "KZ",
+  "url": "kaes.kz",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "fennovoima": {
+  "firma": "Fennovoima (Hanhikivi)",
+  "kraj": "FI",
+  "url": "fennovoima.fi",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "jaea_jp": {
+  "firma": "JAEA",
+  "kraj": "JP",
+  "url": "jaea.go.jp",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "nasa_ar": {
+  "firma": "Nucleoeléctrica Argentina",
+  "kraj": "AR",
+  "url": "na-sa.com.ar",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "hinkley_jobs": {
+  "firma": "EDF HPC Jobs Service",
+  "kraj": "GB",
+  "url": "hpcjobsservice.edfenergy.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "edf_careers_uk": {
+  "firma": "EDF Energy careers",
+  "kraj": "GB",
+  "url": "careers.edfenergy.com",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "sizewellc_careers": {
+  "firma": "Sizewell C careers",
+  "kraj": "GB",
+  "url": "sizewellc.co.uk",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "pracuj_pej": {
+  "firma": "pracuj.pl - profil PEJ",
+  "kraj": "PL",
+  "url": "pracodawcy.pracuj.pl/company/20082566",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "pracuj_bechtel": {
+  "firma": "pracuj.pl - profil Bechtel Polska",
+  "kraj": "PL",
+  "url": "pracodawcy.pracuj.pl/company/20010577",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "ncbj_praca": {
+  "firma": "NCBJ praca",
+  "kraj": "PL",
+  "url": "ncbj.gov.pl/praca",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "paa_kariera": {
+  "firma": "PAA kariera (gov.pl)",
+  "kraj": "PL",
+  "url": "gov.pl/web/paa/kariera",
+  "match": "prefix",
+  "zrodlo": "ręcznie"
+ },
+ "kprm_nabory_paa": {
+  "firma": "Nabory KPRM",
+  "kraj": "PL",
+  "url": "nabory.kprm.gov.pl",
+  "match": "domain",
+  "zrodlo": "ręcznie"
+ },
+ "pracuj_oferty_jadrowe": {
+  "firma": "pracuj.pl - oferty z jądrowym słowem w adresie",
+  "kraj": "PL",
+  "url": "pracuj.pl/praca/",
+  "match": "prefix",
+  "zrodlo": "ręcznie",
+  "filtr": ".*(jadrow|nuclear|atomow|atomistyk|elektrowni-jadr|lubiatowo|choczewo|kopalino|ap1000|radiolog|dozymetr|reaktor).*"
+ }
+}
