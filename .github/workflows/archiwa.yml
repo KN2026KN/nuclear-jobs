@@ -85,5 +85,8 @@ jobs:
           git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
           git add raw/archiwum data/archiwum data/log
           git reset -q data/archiwum/czesci 2>/dev/null || true
+          git status --short | head -40
           git commit -qm "Archiwa $(date -u +%F) (3 części)" || echo "brak zmian"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done
+          # 07.12.2026: pierwszy przebieg macierzy nie zapisał wyniku (brak commita, job zielony) - teraz autostash i błąd, gdy push się nie uda
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep 15; done
+          [ $ok = 1 ] || { echo "PUSH NIEUDANY"; exit 1; }

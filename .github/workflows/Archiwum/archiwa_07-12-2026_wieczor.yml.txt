@@ -1,0 +1,89 @@
+name: Archiwa - stare oferty z Internet Archive (stopniowo, do dna)
+# 07.12.2026: 3 części równolegle (macierz, osobne runnery i adresy IP, to samo tempo zapytań na runner), potem scalenie stanu.
+# Poprzednia wersja (jeden przebieg 5 h 40 min, 1 rok na przebieg): .github/workflows/Archiwum/archiwa_07-12-2026.yml.txt
+on:
+  schedule:
+    - cron: '17 3,9,15,21 * * *'   # co 6 h (repo publiczne - minuty bez limitu); kolejka przez concurrency
+  push:
+    paths: ['zlecenia/archiwa.txt']   # 07.12.2026: uruchomienie bez tokenu (commit tego pliku)
+  workflow_dispatch:
+    inputs:
+      limit: { description: 'Limit sekund pracy jednej części', default: '18000' }
+permissions:
+  contents: write
+concurrency:
+  group: archiwa
+  cancel-in-progress: false
+jobs:
+  czesc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Odszyfrowanie treści ofert (sekret RAW_KEY)
+        env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
+        run: pip install --quiet cryptography && python3 kod/szyfr.py odszyfruj > /dev/null
+      - run: pip install --quiet requests beautifulsoup4
+      - name: Archiwa - część ${{ matrix.i }}/3
+        env:
+          ARCH_CZESC: '${{ matrix.i }}/3'
+          ARCH_NA_CEL: '1500'
+        run: |
+          mkdir -p data/log data/archiwum/czesci
+          touch /tmp/znacznik; sleep 1
+          L=${{ inputs.limit || '18000' }}
+          timeout $(( L + 900 )) python3 -u kod/archiwum.py $L 2>&1 | tee /tmp/log.txt || true
+          tail -300 /tmp/log.txt > data/log/archiwa-$(date -u +%F)-czesc${{ matrix.i }}.txt
+      - name: Szyfrowanie zmienionych plików
+        if: always()
+        env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
+        run: |
+          python3 kod/szyfr.py szyfruj > /dev/null
+          mkdir -p /tmp/wynik
+          # tylko pliki zmienione w tym przebiegu (szyfrogram deterministyczny - niezmienione pliki dają ten sam .enc)
+          find raw/archiwum -name '*.enc' -newer /tmp/znacznik -print0 | xargs -0 -r cp --parents -t /tmp/wynik
+          cp --parents data/archiwum/czesci/*.json data/log/archiwa-*-czesc${{ matrix.i }}.txt -t /tmp/wynik 2>/dev/null || true
+          find /tmp/wynik -type f | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: archiwa-czesc-${{ matrix.i }}
+          path: /tmp/wynik
+          retention-days: 2
+          if-no-files-found: ignore
+  scal:
+    needs: czesc
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet cryptography requests beautifulsoup4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: archiwa-czesc-*
+          path: /tmp/czesci
+      - name: Scalenie
+        env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
+        run: |
+          for d in /tmp/czesci/*/; do cp -r "$d". . ; done
+          python3 kod/szyfr.py odszyfruj > /dev/null
+          python3 -u kod/archiwum_scal.py 2>&1 | tee -a data/log/archiwa-$(date -u +%F)-scalenie.txt
+          python3 kod/szyfr.py szyfruj > /dev/null
+      - name: Zapis
+        run: |
+          git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
+          git add raw/archiwum data/archiwum data/log
+          git reset -q data/archiwum/czesci 2>/dev/null || true
+          git commit -qm "Archiwa $(date -u +%F) (3 części)" || echo "brak zmian"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done

@@ -1,0 +1,48 @@
+name: Archiwa - ponowne scalenie części z wcześniejszego przebiegu
+# 07.12.2026: uruchomienie bez tokenu - commit pliku zlecenia/scal.txt z numerem przebiegu (run id) archiwa.yml.
+# Pobiera artefakty archiwa-czesc-* tego przebiegu (ważne 2 dni) i robi to samo co job "scal".
+on:
+  push:
+    paths: ['zlecenia/scal.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: archiwa
+  cancel-in-progress: false
+jobs:
+  scal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: echo "id=$(tr -dc 0-9 < zlecenia/scal.txt)" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet cryptography requests beautifulsoup4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: archiwa-czesc-*
+          path: /tmp/czesci
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+      - name: Scalenie
+        env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
+        run: |
+          find /tmp/czesci -maxdepth 3 | head -30
+          for d in /tmp/czesci/*/; do cp -r "$d". . ; done
+          ls data/archiwum/czesci data/log | grep -E 'json|czesc' || true
+          python3 kod/szyfr.py odszyfruj > /dev/null
+          python3 -u kod/archiwum_scal.py 2>&1 | tee -a data/log/archiwa-$(date -u +%F)-scalenie.txt
+          python3 kod/szyfr.py szyfruj > /dev/null
+      - name: Zapis
+        run: |
+          git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
+          git add raw/archiwum data/archiwum data/log
+          git reset -q data/archiwum/czesci 2>/dev/null || true
+          git status --short | head -40
+          git commit -qm "Archiwa - scalenie przebiegu ${{ steps.run.outputs.id }}" || echo "brak zmian"
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep 15; done
+          [ $ok = 1 ] || { echo "PUSH NIEUDANY"; exit 1; }
