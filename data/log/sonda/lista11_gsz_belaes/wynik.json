@@ -1,0 +1,450 @@
+{
+ "gsz_emp_belaes": {
+  "url": "https://gsz.gov.by/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F",
+  "status": 200,
+  "final": "https://gsz.gov.by/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 149745,
+  "s": 1.4,
+  "platformy": [],
+  "title": "ГСЗ | Работа в Беларуси | Поиск вакансий",
+  "linki_ofert": 17,
+  "przyklady": [
+   [
+    "https://gsz.gov.by/registration/job-seeker/menu/",
+    "Соискателю"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/future-vacancy/future-works/",
+    "Перспективные рабочие места"
+   ],
+   [
+    "https://e-vacancy.by/",
+    "Электронная ярмарка вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Сбросить фильтр"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/0e1f4ad7-183b-4cb5-afb0-09a7b396025d/",
+    "Загрузчик-выгрузчик сырья и топлива"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/fb5a9b64-ebec-4858-8261-bc2e2fa2a22c/",
+    "Контролер на контрольно-пропускном пункте"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/7206a7a7-f80e-46b2-aaa5-2499674d88e1/",
+    "Контролер на контрольно-пропускном пункте"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/d85d4627-05e6-407f-a75d-c74bd0c2cd0c/",
+    "Фельдшер выездной бригады скорой медицинской помощи (фельдшер выездной бригады скорой меди"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/11060699-74bc-4eed-816b-073c5675ea60/",
+    "Фельдшер выездной бригады скорой медицинской помощи (фельдшер выездной бригады скорой меди"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/886a1415-9e9c-426f-b16e-0d5b859e3017/",
+    "Маркетолог"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/fc46e247-9cfa-4d42-9a03-6032bf4960af/",
+    "Водитель автомобиля"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/23650c07-2f91-4c9a-9808-bc564e9ecb96/",
+    "Приготовитель растворов и масс"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/21e78bcb-fc6b-4771-86d1-de7d713ed35b/",
+    "Начальник"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/subscription/list/",
+    "Подписка на вакансии"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/resume/list/",
+    "Мои резюме"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/registration/",
+    "Мои обращения в ГСЗ"
+   ],
+   [
+    "https://gsz.gov.by/registration/employer/vacancy/list/published/",
+    "Мои вакансии"
+   ]
+  ],
+  "json_api": [
+   "/directory/k_okz_professionsandposts-search-autocomplete/",
+   "/registration/job-seeker/menu/",
+   "/registration/job-seeker/registration/",
+   "/registration/job-seeker/resume/list/",
+   "/registration/job-seeker/subscription/list/",
+   "/registration/resume-search/",
+   "/registration/vacancy-search/",
+   "/registration/vacancy-search/?",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F+%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F+%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&amp;page=2",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F+%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F+%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&amp;page=3",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F+%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F+%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&amp;page=8153",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F+%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F+%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&amp;page=8154",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F+%D0%B0%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F+%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&amp;page=8155"
+  ]
+ },
+ "gsz_emp_belaes2": {
+  "url": "https://gsz.gov.by/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1",
+  "status": 200,
+  "final": "https://gsz.gov.by/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 148639,
+  "s": 0.6,
+  "platformy": [],
+  "title": "ГСЗ | Работа в Беларуси | Поиск вакансий",
+  "linki_ofert": 17,
+  "przyklady": [
+   [
+    "https://gsz.gov.by/registration/job-seeker/menu/",
+    "Соискателю"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/future-vacancy/future-works/",
+    "Перспективные рабочие места"
+   ],
+   [
+    "https://e-vacancy.by/",
+    "Электронная ярмарка вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Сбросить фильтр"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/0e1f4ad7-183b-4cb5-afb0-09a7b396025d/",
+    "Загрузчик-выгрузчик сырья и топлива"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/fb5a9b64-ebec-4858-8261-bc2e2fa2a22c/",
+    "Контролер на контрольно-пропускном пункте"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/7206a7a7-f80e-46b2-aaa5-2499674d88e1/",
+    "Контролер на контрольно-пропускном пункте"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/d85d4627-05e6-407f-a75d-c74bd0c2cd0c/",
+    "Фельдшер выездной бригады скорой медицинской помощи (фельдшер выездной бригады скорой меди"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/11060699-74bc-4eed-816b-073c5675ea60/",
+    "Фельдшер выездной бригады скорой медицинской помощи (фельдшер выездной бригады скорой меди"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/886a1415-9e9c-426f-b16e-0d5b859e3017/",
+    "Маркетолог"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/fc46e247-9cfa-4d42-9a03-6032bf4960af/",
+    "Водитель автомобиля"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/23650c07-2f91-4c9a-9808-bc564e9ecb96/",
+    "Приготовитель растворов и масс"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/21e78bcb-fc6b-4771-86d1-de7d713ed35b/",
+    "Начальник"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/subscription/list/",
+    "Подписка на вакансии"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/resume/list/",
+    "Мои резюме"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/registration/",
+    "Мои обращения в ГСЗ"
+   ],
+   [
+    "https://gsz.gov.by/registration/employer/vacancy/list/published/",
+    "Мои вакансии"
+   ]
+  ],
+  "json_api": [
+   "/directory/k_okz_professionsandposts-search-autocomplete/",
+   "/registration/job-seeker/menu/",
+   "/registration/job-seeker/registration/",
+   "/registration/job-seeker/resume/list/",
+   "/registration/job-seeker/subscription/list/",
+   "/registration/resume-search/",
+   "/registration/vacancy-search/",
+   "/registration/vacancy-search/?",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1&amp;page=2",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1&amp;page=3",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1&amp;page=8153",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1&amp;page=8154",
+   "/registration/vacancy-search/?employer=%D0%91%D0%B5%D0%BB%D0%90%D0%AD%D0%A1&amp;page=8155"
+  ]
+ },
+ "gsz_prof_aes": {
+  "url": "https://gsz.gov.by/registration/vacancy-search/?profession=%D0%90%D0%AD%D0%A1&region=&paginate_by=100",
+  "status": 200,
+  "final": "https://gsz.gov.by/registration/vacancy-search/?profession=%D0%90%D0%AD%D0%A1&region=&paginate_by=100",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 303866,
+  "s": 0.9,
+  "platformy": [],
+  "title": "ГСЗ | Работа в Беларуси | Поиск вакансий",
+  "linki_ofert": 55,
+  "przyklady": [
+   [
+    "https://gsz.gov.by/registration/job-seeker/menu/",
+    "Соискателю"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/future-vacancy/future-works/",
+    "Перспективные рабочие места"
+   ],
+   [
+    "https://e-vacancy.by/",
+    "Электронная ярмарка вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Сбросить фильтр"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/12d135d6-7745-4a5b-b45f-1b6caa8fb858/",
+    "Начальник смены блока АЭС"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/d688ee62-0b1d-4711-9477-8dcf5fb41584/",
+    "Инструктор по подготовке персонала АЭС"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/798b2afb-d3be-4e2d-8161-974a6bfd9849/",
+    "Начальник службы безопасности АЭС  (заместитель)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/bd423a3c-f5e1-4929-b5cb-433525bd73f8/",
+    "Начальник цеха АЭС  (заместитель)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/9550f1d3-37a0-4dcb-b4c9-a4f27955cc63/",
+    "Инспектор службы безопасности АЭС"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/35426a46-ebba-4997-8888-06fa80059bb4/",
+    "Инженер по обращению с радиоактивными отходами"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/96084d9d-bf39-420b-9b51-b1eb05104404/",
+    "Инженер  (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/cc090122-76e5-4fde-80f8-806f9105be06/",
+    "Главный инженер атомной электростанции  (заместитель)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/47f6957c-7da4-41ad-92b1-9cfd002c2ee5/",
+    "Электрослесарь по ремонту электрических машин"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/df6b1048-979d-481b-8204-e65f333751b7/",
+    "Электромонтер по обслуживанию электрооборудования электростанций"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/6dc25fb8-6f08-4528-bc56-dfcd520cb424/",
+    "Слесарь-ремонтник"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/fc2d9b97-4488-407a-a174-5feee7ff4399/",
+    "Электрослесарь по ремонту оборудования распределительных устройств"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/655ef154-c8ba-4780-9293-5cef78236f34/",
+    "Дозиметрист"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/932a4fbd-71dc-4bf6-957a-3ba699fa3142/",
+    "Инженер-электроник"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/8510486b-3124-44ca-a475-5d310c85573e/",
+    "Машинист двигателей внутреннего сгорания"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/32b590f3-28df-4091-ae5f-4485d4706af7/",
+    "Инженер-электроник"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/b7b22f86-7ac4-4f34-9714-109f3e7acbbf/",
+    "Инженер-технолог"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/f78d3b34-021f-46b8-b893-34d21f02a4c3/",
+    "Инженер по анализу безопасности  (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/b9aa6510-5aff-48db-8f11-46a4005741bf/",
+    "Электромеханик по лифтам"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/5c83c7b0-b5e5-4ee1-9589-fbe2d228fcf0/",
+    "Аппаратчик очистки сточных вод"
+   ]
+  ],
+  "json_api": [
+   "/directory/k_okz_professionsandposts-search-autocomplete/",
+   "/registration/job-seeker/menu/",
+   "/registration/job-seeker/registration/",
+   "/registration/job-seeker/resume/list/",
+   "/registration/job-seeker/subscription/list/",
+   "/registration/resume-search/",
+   "/registration/vacancy-search/",
+   "/registration/vacancy-search/?"
+  ]
+ },
+ "gsz_ostrovets": {
+  "url": "https://gsz.gov.by/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86",
+  "status": 200,
+  "final": "https://gsz.gov.by/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 147218,
+  "s": 0.6,
+  "platformy": [],
+  "title": "ГСЗ | Работа в Беларуси | Поиск вакансий",
+  "linki_ofert": 17,
+  "przyklady": [
+   [
+    "https://gsz.gov.by/registration/job-seeker/menu/",
+    "Соискателю"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/future-vacancy/future-works/",
+    "Перспективные рабочие места"
+   ],
+   [
+    "https://e-vacancy.by/",
+    "Электронная ярмарка вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Сбросить фильтр"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/423b4262-ded2-402e-ac35-ebc056a93dc6/",
+    "Инженер  (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/4f2a0cab-4fc8-4949-adb8-7687cd391316/",
+    "Инженер-технолог"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/dcef5652-8b61-4c36-846c-900302a1ba6b/",
+    "Главный инженер проекта"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/1795f91e-7e8d-4a30-b123-4351a9d0b3fd/",
+    "Инженер-энергетик"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/73afe7cd-6134-489e-86d8-11344f464179/",
+    "Инженер-энергетик"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/06902e39-2e5f-4c52-b639-534c325aca23/",
+    "Инженер по техническому надзору  (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/652eb77a-a504-4e15-ad6d-47d542041527/",
+    "Инженер-технолог"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/371d2648-907c-4a80-badb-969fa55b41c2/",
+    "Инженер-конструктор"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/29352975-c6d2-4e62-8dbe-3cdce92236f9/",
+    "Инженер-электроник  (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/subscription/list/",
+    "Подписка на вакансии"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/resume/list/",
+    "Мои резюме"
+   ],
+   [
+    "https://gsz.gov.by/registration/job-seeker/registration/",
+    "Мои обращения в ГСЗ"
+   ],
+   [
+    "https://gsz.gov.by/registration/employer/vacancy/list/published/",
+    "Мои вакансии"
+   ]
+  ],
+  "json_api": [
+   "/directory/k_okz_professionsandposts-search-autocomplete/",
+   "/registration/job-seeker/menu/",
+   "/registration/job-seeker/registration/",
+   "/registration/job-seeker/resume/list/",
+   "/registration/job-seeker/subscription/list/",
+   "/registration/resume-search/",
+   "/registration/vacancy-search/",
+   "/registration/vacancy-search/?",
+   "/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&amp;search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86&amp;page=2",
+   "/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&amp;search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86&amp;page=3",
+   "/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&amp;search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86&amp;page=575",
+   "/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&amp;search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86&amp;page=576",
+   "/registration/vacancy-search/?profession=%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80&amp;search_text=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%86&amp;page=577"
+  ]
+ },
+ "gsz_sitemap": {
+  "url": "https://gsz.gov.by/sitemap.xml",
+  "status": 200,
+  "final": "https://gsz.gov.by/sitemap.xml",
+  "ct": "application/xml",
+  "bytes": 55087,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ }
+}
