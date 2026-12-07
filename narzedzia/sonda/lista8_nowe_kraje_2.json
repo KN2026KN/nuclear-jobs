@@ -1,0 +1,13 @@
+{
+ "seas_volne": "https://kariera.seas.sk/volne-pozicie/",
+ "gen_kariera": "https://www.gen-energija.si/gen/kariera-zaposlitev/",
+ "paks2_lista": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/Index",
+ "paks2_api": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/GetJobAdvertisements",
+ "jaea_saiyou": "https://www.jaea.go.jp/saiyou/",
+ "r_seas": "https://kariera.seas.sk/robots.txt",
+ "r_gen": "https://www.gen-energija.si/robots.txt",
+ "r_jaea": "https://www.jaea.go.jp/robots.txt",
+ "akkuyu_en2": "https://akkuyu.com/en/career/vacancies",
+ "nek_kariera": "https://www.nek.si/sl/zaposlitev",
+ "r_nek": "https://www.nek.si/robots.txt"
+}

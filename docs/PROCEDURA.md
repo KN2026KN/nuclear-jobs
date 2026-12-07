@@ -71,3 +71,27 @@ Nieudane strony ofert - do 3 prób w kolejne noce. Liczba ofert jądrowych przel
 - Decyzja właściciela (wariant 2): /praca - oferty z Polski na górze, potem Europa, potem świat; w każdej grupie wybrane sortowanie (wynagrodzenie / najnowsze / kończące się). `strona/praca/skrypt.js`, funkcja `grupa`.
 - Źródła: OPG - lista z kanału RSS (wyszukiwarka ładowana JavaScriptem, pusta od 13.11); NDA - stronicowanie `?pg=` i linki do stron spółek (NRS, Dounreay, NTS, Tribepad); SNN - do 15 stron listy.
 - Druga próba po 90 s dla źródeł z pustą listą albo HTTP 403 (pracuj.pl, SNN, UKAEA - nocne blokady przejściowe; w dzień te same strony działały). Test 19.11 wieczorem: OPG 18, NDA 25, UKAEA 10, SNN 60, pracuj 12 ofert.
+
+## 07.12.2026 - archiwa, nowe kraje, nocny robot, zlecenia (audyt właściciela: „robimy wszystko, wszystkie kraje i projekty, tylko dla siebie”)
+- Archiwa (`.github/workflows/archiwa.yml`): 3 części równolegle (macierz `ARCH_CZESC=i/3`, podział celów wg crc32 klucza), każda do 5 h, potem job „scal”
+  (`kod/archiwum_scal.py`) łączy stan części w `data/archiwum/glebokosc.json`. Poprzednio 1 przebieg 5 h 40 min przerabiał ok. 1 rok jednego celu, a log był pusty
+  (wynik drukowany dopiero na końcu, przebieg ucinany). Teraz linia logu po każdym celu: `data/log/archiwa-RRRR-MM-DD-czescN.txt`, scalenie: `...-scalenie.txt`.
+- Pełne przeliczenie ofert jądrowych w archiwum tylko po zmianie `kod/kp_jadro.py` (skrót w `data/archiwum/regula_jadrowa.txt`).
+- Duplikaty celów (ten sam adres archiwum pod kilkoma nazwami): status `duplikat`, `duplikat_z`, liczby wyzerowane (stare w `*_przed_duplikatem`), pliki zostają.
+  Wykryte 07.12.2026: AtkinsRéalis x3 (GB, CA, „Jacobs Polska / AtkinsRéalis Polska” - 12 419 ofert jądrowych przypisanych Polsce było całym koncernem),
+  Westinghouse x3 (careers., Westinghouse Sweden, Mangiarotti - cała domena westinghousenuclear.com), Urenco x3, BWXT x2, Assystem x2, Southern x2, TVO x2, ÚJV x2, SNN/FCN, NCBJ, CGN, SE.
+  Zostaje cel ręczny, potem ten z największą liczbą przerobionych lat. Cel `westinghouse_electric_sweden` = cała domena Westinghouse (kraj US).
+- Kalkulator zarobków (`kod/zarobki.py`): dla pracodawców międzynarodowych kraj oferty z archiwum z tytułu, adresu i początku treści (wcześniej kraj celu).
+- Zmiana adresu celu = start od nowa (stare lata w `lata_poprzedni_url`). PEJ: `pej.pl/o-nas/kariera` (stary `pej.pl/kariera` nie miał ofert).
+- Filtr adresów CDX (`filtr` w celu): pracuj.pl tylko adresy z jądrowym słowem w ścieżce (`pracuj_oferty_jadrowe`).
+- Nowe cele archiwum (`data/archiwum/cele.json`, 07.12.2026): ZEA (ENEC careers, Nawah), Egipt (NPPA - El Dabaa), Bangladesz (NPCBL, Rooppur), Indie (NPCIL careers),
+  Chiny (CGN, SPIC), Korea (KHNP, KEPCO E&C, Doosan Enerbility), Czechy (ČEZ kariera, EDU II, ÚJV), Słowacja (SE), Węgry (Paks II, MVM Paks), Białoruś (BelAES),
+  Rosja (Rosatom, Rosenergoatom, ASE, Titan-2, Greenatom, Atomenergomash), Uzbekistan, Kazachstan, Finlandia (Fennovoima), Japonia (JAEA), Argentyna (NA-SA),
+  Wielka Brytania (HPC Jobs Service, EDF careers, Sizewell C), Polska (NCBJ, PAA, nabory KPRM, profile PEJ i Bechtel na pracuj.pl, pracuj.pl z filtrem).
+  Rosja, Białoruś, Węgry, Rosatom - jak dotąd: w bazie tak, na stronie nigdy (`tylko_analiza`).
+- hh.ru - NIE zbieramy (`data/zrodla/zakazy.json`, sonda 07.12.2026: robots.txt `Disallow: *?*`, umowa użytkownika pkt 9.7 zakazuje robotów, API 403 bez aplikacji).
+  Droga zgodna z zasadami: aplikacja właściciela na dev.hh.ru i token API.
+- Nocny robot (`zbieranie.yml`): trzy uruchomienia dziennie (02:37, 08:47, 14:57 UTC); job „sprawdz” pomija przebieg z harmonogramu, gdy `raw/<dzień>` już jest
+  (harmonogram GitHub zgubił dzień 02.12.2026).
+- Zlecenia bez tokenu (`.github/workflows/zlecenie.yml`): commit pliku `zlecenia/teraz.txt` z jedną linią `<zadanie> [argumenty]` uruchamia zadanie z białej listy:
+  `sonda_hh`, `sonda_cdx <lista>`, `sonda_swiat <lista>`, `test_zbierania <źródła>`, `archiwa_test <cele>`. Wynik: `data/log/zlecenia/`, `data/log/sonda/`.

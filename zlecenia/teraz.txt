@@ -1,1 +1,1 @@
-sonda_swiat lista7_nowe_kraje.json
+sonda_swiat lista8_nowe_kraje_2.json
