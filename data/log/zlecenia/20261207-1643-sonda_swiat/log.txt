@@ -1,0 +1,5 @@
+gsz_ac_atomn 200 1787 [] 0 
+gsz_ac_belaes 200 1787 [] 0 
+gsz_ac_aes 200 7133 [] 0 
+gsz_ac_ostr 200 6119 [] 0 
+gsz_robots 200 1627 [] 0 
