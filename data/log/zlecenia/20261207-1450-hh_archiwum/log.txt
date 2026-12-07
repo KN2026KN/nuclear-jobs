@@ -1,0 +1,25 @@
+akkuyu_nuclear: kopii w archiwum 10, pobrane nowe 10, ofert unikalnych 1 (z kwotą 0), lata {'2021': 4, '2022': 1, '2023': 4, '2026': 1}
+inzh_divizion_ase: kopii w archiwum 71, pobrane nowe 71, ofert unikalnych 72 (z kwotą 69), lata {'2008': 2, '2009': 9, '2010': 2, '2012': 8, '2013': 10, '2014': 2, '2015': 17, '2016': 5, '2019': 6, '2020': 1, '2021': 4, '2022': 2, '2024': 3}
+atomenergoproekt: kopii w archiwum 28, pobrane nowe 28, ofert unikalnych 31 (z kwotą 16), lata {'2009': 4, '2010': 3, '2011': 5, '2013': 7, '2014': 2, '2015': 3, '2020': 2, '2021': 1, '2025': 1}
+rosatom_service: kopii w archiwum 11, pobrane nowe 11, ofert unikalnych 3 (z kwotą 0), lata {'2015': 3, '2020': 1, '2021': 1, '2023': 1, '2025': 4, '2026': 1}
+titan2_sus CDX błąd
+goskorporaciya_rosatom: kopii w archiwum 117, pobrane nowe 117, ofert unikalnych 89 (z kwotą 8), lata {'2009': 3, '2010': 2, '2011': 6, '2012': 10, '2013': 13, '2014': 7, '2015': 18, '2016': 3, '2017': 3, '2018': 1, '2019': 6, '2020': 16, '2021': 14, '2022': 3, '2023': 2, '2024': 7, '2026': 3}
+akkuyu_nuclear_wyszukiwanie: kopii w archiwum 1, pobrane nowe 1, ofert unikalnych 20 (z kwotą 17), lata {'2023': 1}
+inzh_divizion_ase_wyszukiwanie: kopii w archiwum 10, pobrane nowe 10, ofert unikalnych 101 (z kwotą 28), lata {'2021': 3, '2022': 7}
+atomenergoproekt_wyszukiwanie: kopii w archiwum 10, pobrane nowe 10, ofert unikalnych 101 (z kwotą 28), lata {'2021': 3, '2022': 7}
+rosatom_service_wyszukiwanie: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+titan2_sus_wyszukiwanie: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+goskorporaciya_rosatom_wyszukiwanie: kopii w archiwum 10, pobrane nowe 10, ofert unikalnych 101 (z kwotą 28), lata {'2021': 3, '2022': 7}
+projekt_аккую: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_эль_дабаа: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_руппур: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_бушер CDX błąd
+projekt_белорусская_аэс: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_пакш: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_куданкулам: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_тяньвань: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_сюйдапу: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_египет_аэс: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_турция_аэс: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+projekt_бангладеш_аэс: kopii w archiwum 0, pobrane nowe 0, ofert unikalnych 0 (z kwotą 0), lata {}
+hh archiwum: czas 3706 s
