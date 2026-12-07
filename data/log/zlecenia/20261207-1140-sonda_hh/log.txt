@@ -1,0 +1,20 @@
+{"robots": {"status": 200, "s": 0.8, "bytes": 12849, "dla_wszystkich": ["Allow: *?u*", "Allow: *?currencyCode*", "Allow: *?vacancyId*", "Disallow: /auth/*", "Disallow: /login", "Disallow: /account/*", "Disallow: /area_switcher*", "Disallow: /rss/*", "Disallow: /admin/*", "Disallow: /away", "Disallow: /vrsurvey/survey_thank_you_page", "Disallow: /chat", "Disallow: /article/22266", "Disallow: *?*", "Disallow: /mentors/profile", "Disallow: /resume$", "Disallow: /resume?*"], "search_vacancy_zakaz": ["Allow: *?vacancyId*"]}, "umowa": "...", "umowa_konto": "...", "api_regulamin": "...", "api": "...", "www": "...", "wayback": "..."}
+API Аккую 403 None
+API Эль-Дабаа 403 None
+API Руппур 403 None
+API АЭС Бангладеш 403 None
+API Пакш 403 None
+API Белорусская АЭС 403 None
+API Куданкулам 403 None
+API Тяньвань 403 None
+API Сюйдапу 403 None
+API Бушер 403 None
+API АЭС Узбекистан 403 None
+API АЭС Казахстан 403 None
+API Ленинградская АЭС-2 403 None
+API Курская АЭС-2 403 None
+API Росатом инженер по качеству 403 None
+WWW Аккую 200 22 True
+WWW Эль-Дабаа 200 20 True
+WWW Руппур 200 20 True
+WWW АЭС Бангладеш 200 20 True

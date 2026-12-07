@@ -1,0 +1,178 @@
+User-agent: Yandex
+Disallow: /auth/*
+Disallow: /login
+Disallow: /account/*
+Disallow: /area_switcher*
+Disallow: /rss/*
+Disallow: /admin/*
+Disallow: /away
+Disallow: /vrsurvey/survey_thank_you_page
+Disallow: /chat
+Disallow: /article/22266
+Disallow: /mentors/profile
+Disallow: /resume$
+Disallow: /resume?*
+Clean-param: *x_tr_sl&*x_tr_tl&+Premium&8&BANNER_ID&D&DOMAIN&L_disable_clusters_narrowing&L_is_autosearch&L_lenient&L_neighbours&L_priority_sort&L_profession_id&L_save_area&L_site&OFFER_ID&PLATFORM_ID&PUBLISHER_ID&Python&TAGID&TRAFFIC_TYPE&__rr&_cn_direct&_cn_profile&_cn_task&_x_tr_hl&a&abt_att&accept_temporary&action&actionRowId&active&activeTab&actual-format&ad-session-id&adays&add_certificates&added&adfox-version&admitad_uid&adname&adposition&adrclid&advert&advertising_id&advice&af_ad_format
+Clean-param: af_ad_tran_id&af_adset_id&af_c_idaf_click_lookback&af_deeplink&af_dp&af_inactivity_window&af_js_web&af_prt&af_reengagement_window&af_ref&af_sig&af_siteid&af_ss_ui&af_ss_ver&af_sub1&af_sub2&af_sub5&after_logi&age&ageFrom&ageTo&age_from&age_to&agreementId&aiCriterionPartiallySuitable&aiCriterionSuitable&ai_search_dialogue_chat_id&allVacancies&amp;hhtmFrom&amp;loginkey&anchor&android_id&apc&ape&applicant&applicant_youth_vacancies_main&approval_prompt&archived&area&areaId&areas&artem
+Clean-param: articleId&asset-click&assist_payment_ss&at&authMethod&automation&autoplay&autotarget_response&autotarget_tresponse&b&b24form_user&backUrl&back_redirect&backurl&banner-id&banner-sizes&banner-test-tags&bannerId&baobab_event_id&behaviour&billId&bill_id&billnumber&block&bottom_left_lat&bottom_left_lng&brid&browse_mode&business_trip_readiness&bx_sender_conversion_id&c&ca&cache_ttl_sec&callDirection&callId&calltouch_tm&campaign&campaign-id&campaignid&candidateId&candidateTopicId&cartId
+Clean-param: category&categoryId&categoryIds&channel&chatId&chat_alias&chat_id&chatik&cid&citizenship&city&city_id&clckid&click-time&clickType&clickedSuggestId&clickid&clid&client_id&client_type&clubId&cluster&clusters&cn&code&code_card&code_challenge&code_challenge_method&collapsed&collection&collectionFilter&collectionId&companyId&companyName&company_name&company_name_ids&compensationCurrencyCode&constructor-rendered-assets&contactType&contactsOpened&context_predicted_vacancy_id
+Clean-param: context_vacancy_id&control_flag&cr_id&creative¤cy&ctime&currency_code&currentRegionId&current_employer_id&custom&customDomain&datasetName&date&date_from&date_published_from&date_to&debug_2&deep_link_value&default&default_area&desireableCompensation&device&device_id&deviceid&disableBrowserCache&disableGlobalInfoCollect&display&distance&district&divisionId&dl_command&doPreview&domain&domainAreaId&dpt&draftId&driverLicenseType&driver_license_types&duid&e&edit&education&education_level
+Clean-param: education_levels&emailVerification&email_hash&embedded&employer&employer*&employer-name&employerEmailConfirmation&employerId&employerManagerId&employerState&employer_id&employer_name&employer_profile_menu&employer_type&employment&employment_form&empty&enableFilterLinks&enable_experiment&enable_sn&enable_snippets&endDate&entrypoint&erid&erir&error&etext&event_group_id&event_id&examId&excludeArchived&excludeClosed&exclude_archived&exclude_closed&exclude_suitable_hidden&excluded_text
+Clean-param: exists&exp&exp_company_size&exp_industry&exp_period&experience&ext-uniq-id&fail&fbclid&feature_disable&feature_employer_analytics_conversion&feature_enable_dark_theme&feedbackSent&field&fieldName&filter&filterText&filter_by&filter_exp_industry&filter_exp_period&fingerprintIteration2&fingerprintSp&firstName&first_name&flnk&fmode&folder&forceFiltersSaving&forceQuickResponse&forceResumeCreation&force_excluded_resume&force_login&force_role&fresh&from&fromArticle&fromBlock&fromDraftId
+Clean-param: fromNotification&fromOauth&fromPage&fromResponsePage&fromResponsesPage&fromRoundLogoNotification&fromSearch&fromSearchLine&fromService&from_api&from_delete&from_employer&from_label&funnelId&funnelStageId&gad_campaignid&gad_source&gaid&gamble&gbraid&gcmes&gcmlg&gender&geocode_type&google_aid&gr_param&groupId&grouping&grp&grpos&h&hasVacanciesLink&has_epgu_auth_try&hash&hashtag&header&height&hhAgentResume&hhAgentScroll&hhAuto&hh_boost_now&hh_boost_reason&hhmobile_user_agent
+Clean-param: hhmobile_uuid&hht&hhtm&hhtmFr&hhtmFro&hhtmFrom&hhtmFromLabel&hhtmSource&hhtmSourceLabel&hhtmfrom&hidden_filters&hideBinding&hide_title&hit-log-id&hl&hmtmFromLabel&host&htmFromLabel&httmFrom&icookie&id&idfa&idx&ignoreRegionToken&ignoreStepRestore&imp&include_all_folders&inclusiveness_types&industry&initialValue&interest-autotarget&interviewedTopicId&isApp&isDefaultArea&isEmployerLogin&isFromOauth&isGift&isMap&isMultiAccount&isNewResume&isResponse&isShowMCP&is_error
+Clean-param: is_part_time_clusters_enabled&is_retargeting&itemsOnPage&itemsPerPage&items_on_page&j2mtags&job_search_status&job_search_status_changed_by_user&key&key_skills&keyno&keyword&kind&l&l10n&la&label&lang&language&language_level&langv&lastArea&lastName&last_name&last_used_timestamp&letter&level&levelId&level_id&li_id&linkId&locale&locality&location&logic&login&loginAs&loginkey&logout&lr&m-message-click-id&m-message-key-id&main&makeVacancyVisible&managerId&managerType&mango&mark&maxPrice
+Clean-param: media-test-tag&media_author_id&media_id&media_source&melonFashionTab&mentorId&mentorServiceId&message&messageId&meta&metro&mhh_redirect&mid&mime&minPrice&mobileApp&moderation_mail&msgCode&muid&nationality&needShortRoleExtensions&need_sec_link&neighbours&netoupsell&network&new_structure&newsId&noAccountFoundError&noRedirect&no_default_area&no_magic&no_redirect&no_search_magic&nocookies&nojs&nonce&noredirect&oaid&oauth&obnov&obnovresume&oid&only_with_salary&only_with_vacancies
+Clean-param: openStartTestModal&open_filters&openedInsideChatik&opened_from&order&order-id&orderBy&orderCode&order_by&ordered&ordernumber&ored_clusters&originalVacancyId&originalurl&overRideDomainAreaId&p&p1&p2&p5&package&page&pages&part_time&partnerHash&path&payMethod&payerdenial&paymentState&pcode-active-testids&pcodever&per_page&period&pf&phone&pid&pl&pl_id&place&plim&plus_sdk_client_app_version&plus_sdk_inapp_country_code&plus_sdk_is_native_payment_available&plus_sdk_service_name
+Clean-param: plus_sdk_version&pm_block&pm_position&polygon&pos&position&postponed&pr&precision&preparedTemplateId&print&profArea&profRoleId&profRoles&profession_experience&professiona&professional&professionalArea&professionalAreaId&professionalRole&professional_area&professional_role&promoCode&promocode&prompt_text&ptl&publicationId&publicationRubrikId&publicationid&publishe&published&publisher_id&puid1&puid53&puid54&puid60&puid61&puid62&purpose&purposeId&push_animated&q&query&qvZqUab&r&rand
+Clean-param: rank&ranking_info_token&rating_year&rb_clickid&reason&recommended&recommended_by_uid&redirectFailUrl&redirectTo&redirect_uri&ref&referrer®ion&regionid&regions&relocate&relocation&remote_work&rendered-direct-assets&report&reportType&reqId&requestId&residence_polygon&response&response-tresponse&response_type&responsesCount&responsesRequired&result&resume&resumeBuilderUrl&resumeFrom&resumeHash&resumeId&resumeTitle&resumeUrl&resume_hash&reviewId&roistat&roistat_param1&roistat_param2
+Clean-param: roistat_param3&roistat_param4&roistat_param5&roistat_pos&roistat_referrer&roistat_visit&role&rowId&rqs&rs&rsv_result&rte&runAction&s&salary&salary_frequency&salary_from&salary_mode&salary_to&sap-language&saved_search_id&schedule&schedule[]&scid&scope&screen_name&scroll_target&sear&searc&search&searchPeriod&searchRid&searchSessionId&searchText&search_debug&search_domain&search_field&search_period&search_session_id&search_source&search_synonym&searcyah_period&sec_link_scene&section
+Clean-param: selectPublicationType&selectedApprovalStatus&selectedArchivationType&selectedAreaId&selectedManagerId&selectedVacancyPublicationFormat&selectedVacancyVisibility&send_resumes_step&sent_date&serviceType&service_type&session_language&set_job_search_status&shareVacancy&shem&show&showAntifraudModal&showClusters&showNotification&showOnlyNew&showOnlyNewResponses&showOnlyRelevantTopics&showOnlyWithVehicle&showReports&show_conditions&show_gifted_resume_contacts&show_loading&sid&sidebarTab
+Clean-param: simhash&site&site_id&size&sj&skill&skillId&skill_id&skipSwitcher&skip_choose_account&social_site_code&sortBy&sort_by&sort_point_lat&sort_point_lng&source&source_reply_media_id&sozdannewresume&specialization&specializationId&spm&src_pof&srch&ssp&st&startDate&startedWithQuestion&stat-id&state&statid&status&step&stepName&stl&strict_area&sub&sub2&sub3&sub4&successScheduled&suggestId&suggestedRegionId&surveyProfession&surveyType&swnt&t&t_usr&tab&tab-VACANCIES&tag&tag_id&tagid&target
+Clean-param: targetUrl&tclick&tech_source&telegram_id&template&templateId&templateType&template_name&template_saved&test-tag&testGuid&text&text_logic&tfc_charact:5098531[471265435]&tfc_div&tgWebAppData&tgWebAppPlatform&tgWebAppThemeParams&tgWebAppVersion&tgclid&theme&tld&tm&to&toAnother&token&toolsVisible&top_right_lat&top_right_lng&topicId&topic_id&topic_state&totalSearchesInLetter&totalVacancies&total_searches_in_letter&total_vacancies_in_letter&tresponse&trk&type&u&uc&undefined&university
+Clean-param: untrustedEmployer&url&useKama&use_autologin&use_external_browser&use_recommendations&userId&userType&user_id&user_type&utm&utm*&utm-source&utm_area&utm_campaign&utm_client&utm_content&utm_department&utm_exp_group&utm_fk&utm_id&utm_keyword&utm_local_campaign&utm_match_type&utm_matched_keyword&utm_mcp_vid&utm_medium&utm_mid&utm_name&utm_oid&utm_reader&utm_redirect_vacancy_id&utm_referrer&utm_region_id&utm_segmentation&utm_sitelink_id&utm_source&utm_source_domain&utm_source_service
+Clean-param: utm_sourse&utm_specialization&utm_subsource_type&utm_term&utm_vacancy&utm_vacancy_id&utmb&v&vacanciesFilter&vacanciesNotRequired&vacanciesRequired&vacancy&vacancyId&vacancyName&vacancyNameField&vacancy_id&vacancy_response&vacancy_search_list&verificationId&verified_languages&verified_skills&version&view&viewer&visible&volgograd&vrResponseHash&vss&webview_progress_bar&wid&widget&width&withBacklink&withTopFilterCatalog&with_salary&work_format&work_schedule_by_days&work_ticket
+Clean-param: working_hours&ya-device-id&yandex-source&yandexuid&ybaip&yclid&ym&yprqee&yqrid&yuclid
+
+User-agent: YandexDirect
+Allow: *?*
+Disallow: /login
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: Googlebot
+Allow: *?u*
+Allow: *?currencyCode*
+Allow: *?vacancyId*
+Allow: /account/signup*
+Disallow: /auth/*
+Disallow: /login
+Disallow: /account/*
+Disallow: /area_switcher*
+Disallow: /rss/*
+Disallow: /admin/*
+Disallow: /away
+Disallow: /vrsurvey/survey_thank_you_page
+Disallow: /chat
+Disallow: /article/22266
+Disallow: *?*
+Disallow: /mentors/profile
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: AdsBot-Google
+Allow: /account/signup*
+Disallow: /login
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: AdsBot-Google-Mobile
+Allow: /account/signup*
+Disallow: /login
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: LCC
+Disallow: /
+
+User-agent: ltx71 - (http://ltx71.com/)
+Disallow: /
+
+User-agent: bingbot
+Crawl-delay: 60
+Allow: *?u*
+Allow: *?currencyCode*
+Allow: *?vacancyId*
+Disallow: /auth/*
+Disallow: /login
+Disallow: /account/*
+Disallow: /area_switcher*
+Disallow: /rss/*
+Disallow: /admin/*
+Disallow: /away
+Disallow: /vrsurvey/survey_thank_you_page
+Disallow: /chat
+Disallow: /article/22266
+Disallow: *?*
+Disallow: /mentors/profile
+Disallow: /resume$
+Disallow: /resume?*
+
+
+User-agent: GPTBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: Claude-Web
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: ClaudeBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: ChatGPT-User
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: Google-Extended
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: FacebookBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: OAI-SearchBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: OAI-Fetcher
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: Anthropic-ai
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: CCBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+User-agent: PerplexityBot
+Disallow: /vacancy/*
+Disallow: /resume$
+Disallow: /resume?*
+
+
+User-agent: *
+Allow: *?u*
+Allow: *?currencyCode*
+Allow: *?vacancyId*
+Disallow: /auth/*
+Disallow: /login
+Disallow: /account/*
+Disallow: /area_switcher*
+Disallow: /rss/*
+Disallow: /admin/*
+Disallow: /away
+Disallow: /vrsurvey/survey_thank_you_page
+Disallow: /chat
+Disallow: /article/22266
+Disallow: *?*
+Disallow: /mentors/profile
+Disallow: /resume$
+Disallow: /resume?*
+
+Host: https://hh.ru
+Sitemap: https://hh.ru/sitemap/main.xml
