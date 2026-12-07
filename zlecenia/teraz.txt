@@ -1,1 +1,1 @@
-sonda_swiat lista8_nowe_kraje_2.json
+test_zbierania pr_jaea
