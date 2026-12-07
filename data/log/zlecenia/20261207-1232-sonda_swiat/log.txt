@@ -1,0 +1,11 @@
+seas_volne 200 369926 ['elementor/wp'] 14 
+gen_kariera 200 18153 [] 1 
+paks2_lista 200 15872 [] 0 
+paks2_api 200 15947 [] 1 
+jaea_saiyou 200 25466 [] 5 
+r_seas 200 173 [] 0 
+r_gen 200 2708 [] 0 
+r_jaea 404 8391 [] 0 
+akkuyu_en2 200 3415 [] 0 
+nek_kariera 404 24653 [] 0 
+r_nek 200 2708 [] 0 

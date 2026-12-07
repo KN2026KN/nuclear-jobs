@@ -1,0 +1,291 @@
+{
+ "seas_volne": {
+  "url": "https://kariera.seas.sk/volne-pozicie/",
+  "status": 200,
+  "final": "https://kariera.seas.sk/volne-pozicie/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 369926,
+  "s": 1.4,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "Voľné pozície - Kariéra",
+  "linki_ofert": 14,
+  "przyklady": [
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/benefity/",
+    "Poslať životopis"
+   ],
+   [
+    "https://kariera.seas.sk/benefity/",
+    "Spoznajte všetky benefity"
+   ],
+   [
+    "https://kariera.seas.sk/benefity/",
+    "Spoznajte benefity"
+   ]
+  ],
+  "json_api": []
+ },
+ "gen_kariera": {
+  "url": "https://www.gen-energija.si/gen/kariera-zaposlitev/",
+  "status": 200,
+  "final": "https://www.gen-energija.si/gen/kariera-zaposlitev/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 18153,
+  "s": 0.4,
+  "platformy": [],
+  "title": "Kariera / zaposlitev | GEN energija",
+  "linki_ofert": 1,
+  "przyklady": [
+   [
+    "https://www.gen-energija.si/gen/kariera-zaposlitev/",
+    "Kariera / zaposlitev"
+   ]
+  ],
+  "json_api": []
+ },
+ "paks2_lista": {
+  "url": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/Index",
+  "status": 200,
+  "final": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/Index",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 15872,
+  "s": 1.2,
+  "platformy": [],
+  "title": "Nyitott pozíciók",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "paks2_api": {
+  "url": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/GetJobAdvertisements",
+  "status": 200,
+  "final": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/GetJobAdvertisements",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 15947,
+  "s": 0.6,
+  "platformy": [],
+  "title": "Nyitott pozíciók",
+  "linki_ofert": 1,
+  "przyklady": [
+   [
+    "https://karrier.paks2.hu/DataCenter/Registration/Register/0?RegSite=GetJobAdvertisements",
+    "Regisztráció"
+   ],
+   [
+    "https://karrier.paks2.hu/DataCenter/Registration/Register/0?RegSite=GetJobAdvertisements",
+    "Regisztráció"
+   ],
+   [
+    "https://karrier.paks2.hu/DataCenter/Registration/Register/0?RegSite=GetJobAdvertisements",
+    "Regisztráció"
+   ]
+  ],
+  "json_api": []
+ },
+ "jaea_saiyou": {
+  "url": "https://www.jaea.go.jp/saiyou/",
+  "status": 200,
+  "final": "https://www.jaea.go.jp/saiyou/",
+  "ct": "text/html",
+  "bytes": 25466,
+  "s": 0.5,
+  "platformy": [],
+  "title": "æ¡ç¨æ å ±ï½å½ç«ç ç©¶éçºæ³äººæ¥æ¬åå­åç ç©¶éçºæ©æ§",
+  "linki_ofert": 5,
+  "przyklady": [
+   [
+    "https://www.jaea.go.jp/saiyou/career/501/",
+    "2026.11.19ãå¯ä¸»ä»»ç ç©¶å¡ï¼ç ç©¶ç³»è·å¡ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ï¼ ç©è³"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/500/",
+    "2026.11.13ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ ç ç©¶éçºæ¨é²é"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/499/",
+    "2026.11.05ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ J-PARCã»ã³ã¿ã¼ï¼"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/498/",
+    "2026.11.05ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ J-PARCã»ã³ã¿ã¼ï¼"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/494/",
+    "2026.09.17ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ é«æ¸©ã¬ã¹çãã"
+   ]
+  ],
+  "json_api": []
+ },
+ "r_seas": {
+  "url": "https://kariera.seas.sk/robots.txt",
+  "status": 200,
+  "final": "https://kariera.seas.sk/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 173,
+  "s": 0.8,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_gen": {
+  "url": "https://www.gen-energija.si/robots.txt",
+  "status": 200,
+  "final": "https://www.gen-energija.si/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 2708,
+  "s": 0.0,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_jaea": {
+  "url": "https://www.jaea.go.jp/robots.txt",
+  "status": 404,
+  "final": "https://www.jaea.go.jp/robots.txt",
+  "ct": "text/html",
+  "bytes": 8391,
+  "s": 0.2,
+  "platformy": [],
+  "title": "ãæ¢ãã®ãã¼ã¸ã¯è¦ã¤ããã¾ãã (404 Not Found)ï½å½ç«ç ç©¶éçºæ³äººæ¥æ¬åå­åç ç©¶éçºæ©æ§",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/for_researchers/"
+  ]
+ },
+ "akkuyu_en2": {
+  "url": "https://akkuyu.com/en/career/vacancies",
+  "status": 200,
+  "final": "https://akkuyu.com/en/career/vacancies",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 3415,
+  "s": 1.3,
+  "platformy": [],
+  "title": "Vacancies | AKKUYU NÜKLEER A.Ş.",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "nek_kariera": {
+  "url": "https://www.nek.si/sl/zaposlitev",
+  "status": 404,
+  "final": "https://www.nek.si/sl/zaposlitev",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 24653,
+  "s": 0.6,
+  "platformy": [],
+  "title": "Zahtevana spletna stran ne obstaja",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/images/sprite.126.svg#search"
+  ]
+ },
+ "r_nek": {
+  "url": "https://www.nek.si/robots.txt",
+  "status": 200,
+  "final": "https://www.nek.si/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 2708,
+  "s": 0.0,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ }
+}
