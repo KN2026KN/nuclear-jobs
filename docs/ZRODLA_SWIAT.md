@@ -100,3 +100,21 @@ Sprawdzone, NIE podłączone (sonda `narzedzia/sonda/lista7..9`):
 | Tecnatom, TVO, Kazatomprom | 404 pod zgadywanym adresem | do ustalenia adresu |
 
 Internet Archive - nowe cele: `data/archiwum/cele.json` (opis w docs/PROCEDURA.md, 07.12.2026). Test 07.12.2026: ENEC (Barakah) 60 ofert jądrowych (2023 - 2026), Paks II 7.
+
+## 07.12.2026 (wieczór) - projekty Rosatomu za granicą: wynik
+
+Wszystko poniżej: tylko_analiza (w bazie, nigdy na stronie).
+
+| Projekt | Archiwum hh.ru (Internet Archive) | Bieżące oferty | Uwagi |
+| --- | --- | --- | --- |
+| Akkuyu (TR) | strona pracodawcy: 10 kopii, 1 oferta; wyszukiwanie 2023: 20 ofert, 17 z kwotą | brak (kariyer.net 403, hh zakaz) | |
+| El Dabaa (EG) | wyszukiwania po nazwie projektu: 0 kopii | brak (wuzzuf, forasna 403) | ogłoszenia Ministerstwa Pracy Egiptu - ręcznie |
+| Rooppur (BD) | 0 kopii | brak (strony niedostępne z GitHub) | |
+| Bushehr (IR) | błąd CDX | brak | |
+| BelAES (BY) | 0 kopii wyszukiwań | gsz.gov.by, business_entity=203499: 86 ofert (test 07.12.2026) - podłączone `pr_gsz_belaes` | US BelAES (592874): 0 ofert, wyłączone |
+| Paks II (HU) | 0 kopii | brak (profession.hu daje szum) | |
+| Kudankulam (IN) | 0 kopii | brak (NPCIL bez ofert w HTML) | |
+| Tianwan / Xudapu (CN) | 0 kopii | brak | |
+
+Pracodawcy Rosatomu w archiwum hh.ru (strony pracodawcy): ASE / Dywizja Inżynieryjna 72 oferty (69 z kwotą, 2008 - 2024), Atomenergoprojekt 31 (16), Goskorporacja Rosatom 89 (8), Rosatom Serwis 3 (0), Titan-2 błąd CDX.
+Wyszukiwania z employer_id: ASE, Atomenergoprojekt i Goskorporacja to te same 10 kopii (jedno wyszukiwanie z kilkoma employer_id) - 101 ofert, 28 z kwotą; liczyć raz.

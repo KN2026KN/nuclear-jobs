@@ -275,6 +275,7 @@
   "strony": 5,
   "wzorzec": "gsz\\.gov\\.by/registration/vacancy/[0-9a-f-]{36}/?$",
   "id": "/vacancy/([0-9a-f-]{36})",
-  "uwaga": "07.12.2026: Государственная служба занятости РБ, robots разрешает /registration/vacancy*; tylko_analiza (BY)"
+  "uwaga": "07.12.2026: Государственная служба занятости РБ, robots разрешает /registration/vacancy*; tylko_analiza (BY); 07.12.2026 test: 0 вакансий на ГСЗ - wyłączone, sprawdzać ręcznie raz na kwartał",
+  "aktywny": false
  }
 ]
