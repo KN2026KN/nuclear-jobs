@@ -19,7 +19,7 @@ jobs:
         with: { fetch-depth: 0 }
       - id: run
         run: |
-          id=$(tr -dc 0-9 < zlecenia/scal.txt); echo "id=$id" >> $GITHUB_OUTPUT
+          id=$(head -1 zlecenia/scal.txt | tr -dc 0-9); echo "id=$id" >> $GITHUB_OUTPUT
           # jednorazowo: gdy ten przebieg jest już scalony, nic nie robić
           if git log --format=%s | grep -q "scalenie przebiegu $id"; then echo "juz=1" >> $GITHUB_OUTPUT; echo "już scalony"; fi
       - if: steps.run.outputs.juz != '1'
