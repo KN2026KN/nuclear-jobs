@@ -1,0 +1,2 @@
+akkuyu_nuclear {'hh.ru_employer': 4, 'rabota.by_employer': 0, 'hh.kz_employer': 0, 'hh.uz_employer': 0, 'hh.ru_search_employer_id': 1, 'cc_hh.ru_employer': None}
+inzh_divizion_ase {'hh.ru_employer': 3, 'rabota.by_employer': 0, 'hh.kz_employer': 2, 'hh.uz_employer': 0, 'hh.ru_search_employer_id': 10, 'cc_hh.ru_employer': None}

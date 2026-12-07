@@ -1,0 +1,352 @@
+{
+ "cc_indeksy": [
+  "CC-MAIN-2026-47",
+  "CC-MAIN-2026-43",
+  "CC-MAIN-2026-39",
+  "CC-MAIN-2026-34",
+  "CC-MAIN-2026-30",
+  "CC-MAIN-2026-25",
+  "CC-MAIN-2026-21",
+  "CC-MAIN-2025-38",
+  "CC-MAIN-2025-05",
+  "CC-MAIN-2024-22",
+  "CC-MAIN-2022-49",
+  "CC-MAIN-2021-39"
+ ],
+ "hh": {
+  "akkuyu_nuclear": {
+   "hh.ru_employer": {
+    "n": 4,
+    "lata": {
+     "2021": 1,
+     "2023": 2,
+     "2025": 1
+    },
+    "przyklady": [
+     [
+      "20210414054923",
+      "https://hh.ru/employer/885567",
+      "200"
+     ],
+     [
+      "20250520132618",
+      "https://hh.ru/employer/885567%0A",
+      "404"
+     ],
+     [
+      "20231012213525",
+      "https://hh.ru/employer/885567?hhtmFrom=vacancy",
+      "200"
+     ],
+     [
+      "20230623202405",
+      "https://hh.ru/employer/885567?hhtmFrom=vacancy_search_list",
+      "200"
+     ]
+    ],
+    "ostatnie": [
+     [
+      "20210414054923",
+      "https://hh.ru/employer/885567",
+      "200"
+     ],
+     [
+      "20250520132618",
+      "https://hh.ru/employer/885567%0A",
+      "404"
+     ],
+     [
+      "20231012213525",
+      "https://hh.ru/employer/885567?hhtmFrom=vacancy",
+      "200"
+     ],
+     [
+      "20230623202405",
+      "https://hh.ru/employer/885567?hhtmFrom=vacancy_search_list",
+      "200"
+     ]
+    ]
+   },
+   "rabota.by_employer": {
+    "n": 0,
+    "lata": {},
+    "przyklady": [],
+    "ostatnie": []
+   },
+   "hh.kz_employer": {
+    "n": 0,
+    "lata": {},
+    "przyklady": [],
+    "ostatnie": []
+   },
+   "hh.uz_employer": {
+    "n": 0,
+    "lata": {},
+    "przyklady": [],
+    "ostatnie": []
+   },
+   "hh.ru_search_employer_id": {
+    "n": 1,
+    "lata": {
+     "2023": 1
+    },
+    "przyklady": [
+     [
+      "20231012212804",
+      "https://hh.ru/search/vacancy?from=employerPage&employer_id=885567&hhtmFrom=employer",
+      "200"
+     ]
+    ],
+    "ostatnie": [
+     [
+      "20231012212804",
+      "https://hh.ru/search/vacancy?from=employerPage&employer_id=885567&hhtmFrom=employer",
+      "200"
+     ]
+    ]
+   },
+   "cc_hh.ru_employer": {
+    "CC-MAIN-2026-47": "blad",
+    "CC-MAIN-2026-43": "blad",
+    "CC-MAIN-2026-39": "blad",
+    "CC-MAIN-2026-34": 0,
+    "CC-MAIN-2026-30": 0,
+    "CC-MAIN-2026-25": 0,
+    "CC-MAIN-2026-21": 0,
+    "CC-MAIN-2025-38": "blad",
+    "CC-MAIN-2025-05": "blad",
+    "CC-MAIN-2024-22": "blad",
+    "CC-MAIN-2022-49": 0,
+    "CC-MAIN-2021-39": "blad"
+   },
+   "hh.ru_employer_zawartosc_stary": {
+    "bajtow": 241133,
+    "linki_ofert": 0,
+    "kwoty": 0,
+    "tytuly": []
+   },
+   "hh.ru_employer_zawartosc_nowy": {
+    "bajtow": 856631,
+    "linki_ofert": 0,
+    "kwoty": 3,
+    "tytuly": []
+   },
+   "hh.ru_search_employer_id_zawartosc_stary": {
+    "bajtow": 1075060,
+    "linki_ofert": 50,
+    "kwoty": 31,
+    "tytuly": []
+   },
+   "hh.ru_search_employer_id_zawartosc_nowy": {
+    "bajtow": 1075060,
+    "linki_ofert": 50,
+    "kwoty": 31,
+    "tytuly": []
+   }
+  },
+  "inzh_divizion_ase": {
+   "hh.ru_employer": {
+    "n": 3,
+    "lata": {
+     "2008": 1,
+     "2024": 2
+    },
+    "przyklady": [
+     [
+      "20080916223724",
+      "http://hh.ru:80/employer/107434",
+      "200"
+     ],
+     [
+      "20240607012557",
+      "https://hh.ru/employer/107434?hhtmFrom=main",
+      "200"
+     ],
+     [
+      "20241211044124",
+      "https://hh.ru/employer/107434?hhtmFrom=vacancy",
+      "200"
+     ]
+    ],
+    "ostatnie": [
+     [
+      "20080916223724",
+      "http://hh.ru:80/employer/107434",
+      "200"
+     ],
+     [
+      "20240607012557",
+      "https://hh.ru/employer/107434?hhtmFrom=main",
+      "200"
+     ],
+     [
+      "20241211044124",
+      "https://hh.ru/employer/107434?hhtmFrom=vacancy",
+      "200"
+     ]
+    ]
+   },
+   "rabota.by_employer": {
+    "n": 0,
+    "lata": {},
+    "przyklady": [],
+    "ostatnie": []
+   },
+   "hh.kz_employer": {
+    "n": 2,
+    "lata": {
+     "2015": 1,
+     "2019": 1
+    },
+    "przyklady": [
+     [
+      "20150615201425",
+      "http://hh.kz/employer/107434",
+      "200"
+     ],
+     [
+      "20191214063609",
+      "https://hh.kz/employer/1074345",
+      "200"
+     ]
+    ],
+    "ostatnie": [
+     [
+      "20150615201425",
+      "http://hh.kz/employer/107434",
+      "200"
+     ],
+     [
+      "20191214063609",
+      "https://hh.kz/employer/1074345",
+      "200"
+     ]
+    ]
+   },
+   "hh.uz_employer": {
+    "n": 0,
+    "lata": {},
+    "przyklady": [],
+    "ostatnie": []
+   },
+   "hh.ru_search_employer_id": {
+    "n": 10,
+    "lata": {
+     "2021": 3,
+     "2022": 7
+    },
+    "przyklady": [
+     [
+      "20220103133140",
+      "https://hh.ru/search/vacancy?clusters=true&employer_id=665467&employer_id=577743&employer_id=107434&employer_id=3037695&employer_id=1305791&employer_id=546968&employer_id=634994&employer_id=537034&employer_id=624167&employer_id=1021382&employer_id=728570&employer_id=894361&employer_id=125632&employer_id=571706&employer_id=171875&employer_id=29138&employer_id=801783&employer_id=546968&employer_id=27294&employer_id=728570&employer_id=65665&employer_id=211570&employer_id=1021382&employer_id=849666&employer_id=16612&employer_id=155569&employer_id=2224733&employer_id=638342&employer_id=1124336&employer_id=699868&employer_id=2211644&employer_id=4671182&employer_id=5124731&employer_id=673212&employer_id=4616168&enable_snippets=true&specialization=1&showClusters=true",
+      "200"
+     ],
+     [
+      "20220101153542",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.110&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20211229013559",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.117&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20220113221025",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.211&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20211229013601",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.221&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20220101153538",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.270&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ]
+    ],
+    "ostatnie": [
+     [
+      "20220113213249",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.272&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20220113213253",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.273&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20211229013557",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.295&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ],
+     [
+      "20220101153540",
+      "https://hh.ru/search/vacancy?clusters=true&enable_snippets=true&text=&employer_id=5124731&employer_id=4671182&employer_id=4616168&employer_id=3037695&employer_id=2224733&employer_id=2211644&employer_id=1305791&employer_id=1124336&employer_id=1021382&employer_id=894361&employer_id=849666&employer_id=801783&employer_id=728570&employer_id=699868&employer_id=673212&employer_id=665467&employer_id=638342&employer_id=634994&employer_id=624167&employer_id=577743&employer_id=571706&employer_id=546968&employer_id=537034&employer_id=211570&employer_id=171875&employer_id=155569&employer_id=125632&employer_id=107434&employer_id=65665&employer_id=29138&employer_id=27294&employer_id=16612&specialization=1.327&search_field=description&search_field=company_name&search_field=name",
+      "200"
+     ]
+    ]
+   },
+   "cc_hh.ru_employer": {
+    "CC-MAIN-2026-47": 0,
+    "CC-MAIN-2026-43": "blad",
+    "CC-MAIN-2026-39": "blad",
+    "CC-MAIN-2026-34": "blad",
+    "CC-MAIN-2026-30": "blad",
+    "CC-MAIN-2026-25": "blad",
+    "CC-MAIN-2026-21": "blad",
+    "CC-MAIN-2025-38": "blad",
+    "CC-MAIN-2025-05": "blad",
+    "CC-MAIN-2024-22": "blad",
+    "CC-MAIN-2022-49": "blad",
+    "CC-MAIN-2021-39": "blad"
+   },
+   "hh.ru_employer_zawartosc_stary": {
+    "bajtow": 30016,
+    "linki_ofert": 12,
+    "kwoty": 12,
+    "tytuly": []
+   },
+   "hh.ru_employer_zawartosc_nowy": {
+    "bajtow": 466490,
+    "linki_ofert": 0,
+    "kwoty": 4,
+    "tytuly": []
+   },
+   "hh.ru_search_employer_id_zawartosc_stary": {
+    "bajtow": 813377,
+    "linki_ofert": 51,
+    "kwoty": 14,
+    "tytuly": [
+     "Главный специалист Проектного офиса &quot;Росатом 2.0&quot;",
+     "Эксперт по информационной безопасности",
+     "Архитектор/SOLUTION ARCHITECT",
+     "Главный специалист по информационным технологиям",
+     "Графический дизайнер",
+     "Менеджер проекта",
+     "Старший инженер технической поддержки",
+     "Бизнес-аналитик / AI account manager"
+    ]
+   },
+   "hh.ru_search_employer_id_zawartosc_nowy": {
+    "bajtow": 715911,
+    "linki_ofert": 35,
+    "kwoty": 9,
+    "tytuly": [
+     "Главный специалист Проектного офиса &quot;Росатом 2.0&quot;",
+     "Менеджер проекта",
+     "Руководитель по работе с ключевыми заказчиками",
+     "Аналитик ЦФТ",
+     "Менеджер ИТ-проектов (направление роботизации-RPA)",
+     "Аналитик (Проект: Корпоративный портал)",
+     "Аналитик-программист",
+     "Аналитик ЦФТ"
+    ]
+   }
+  }
+ },
+ "strony": {}
+}
