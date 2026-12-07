@@ -1,0 +1,3 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista pr_jaea: 5 ofert, stron 1, 0 s, pełna: True
+pr_jaea {'ok': True, 'n': (5, 5), 's': 7, 'od_startu': 7}
