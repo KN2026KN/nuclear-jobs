@@ -8,7 +8,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: archiwa
+  group: archiwa-scal   # 07.12.2026: osobna grupa - nie czeka 5 h za trwającym przebiegiem archiwa.yml
   cancel-in-progress: false
 jobs:
   scal:
@@ -16,19 +16,27 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - id: run
-        run: echo "id=$(tr -dc 0-9 < zlecenia/scal.txt)" >> $GITHUB_OUTPUT
-      - uses: actions/setup-python@v5
+        run: |
+          id=$(tr -dc 0-9 < zlecenia/scal.txt); echo "id=$id" >> $GITHUB_OUTPUT
+          # jednorazowo: gdy ten przebieg jest już scalony, nic nie robić
+          if git log --format=%s | grep -q "scalenie przebiegu $id"; then echo "juz=1" >> $GITHUB_OUTPUT; echo "już scalony"; fi
+      - if: steps.run.outputs.juz != '1'
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install --quiet cryptography requests beautifulsoup4
-      - uses: actions/download-artifact@v4
+      - if: steps.run.outputs.juz != '1'
+        run: pip install --quiet cryptography requests beautifulsoup4
+      - if: steps.run.outputs.juz != '1'
+        uses: actions/download-artifact@v4
         with:
           pattern: archiwa-czesc-*
           path: /tmp/czesci
           run-id: ${{ steps.run.outputs.id }}
           github-token: ${{ github.token }}
-      - name: Scalenie
+      - if: steps.run.outputs.juz != '1'
+        name: Scalenie
         env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
         run: |
           find /tmp/czesci -maxdepth 3 | head -30
@@ -37,7 +45,8 @@ jobs:
           python3 kod/szyfr.py odszyfruj > /dev/null
           python3 -u kod/archiwum_scal.py 2>&1 | tee -a data/log/archiwa-$(date -u +%F)-scalenie.txt
           python3 kod/szyfr.py szyfruj > /dev/null
-      - name: Zapis
+      - if: steps.run.outputs.juz != '1'
+        name: Zapis
         run: |
           git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
           git add raw/archiwum data/archiwum data/log
