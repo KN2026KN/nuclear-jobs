@@ -1,7 +1,7 @@
 name: Zlecenie (uruchamiane zapisem pliku zlecenia/teraz.txt)
 # 07.12.2026: sesje Claude nie mają tokenu do workflow_dispatch - zlecenie = commit pliku zlecenia/teraz.txt
 # z jedną linią: <zadanie> [argumenty]. Dozwolone zadania (biała lista): sonda_hh, sonda_cdx <lista>, test_zbierania <źródła>,
-# archiwa_test <cele>, publikacja (baza z raw, strona /praca, statystyki - bez zbierania).
+# sonda_swiat <lista>, archiwa_test <cele>, publikacja (baza z raw, strona /praca, statystyki - bez zbierania).
 on:
   push:
     paths: ['zlecenia/teraz.txt']
@@ -30,6 +30,7 @@ jobs:
           T=$(date -u +%Y%m%d-%H%M); D=data/log/zlecenia/$T-$ZAD; mkdir -p $D; echo "D=$D" >> $GITHUB_ENV
           case "$ZAD" in
             sonda_hh)       timeout 1500 python3 -u narzedzia/sonda_hh.py data/log/sonda/hh > $D/log.txt 2>&1 ;;
+            sonda_swiat)    timeout 1500 python3 -u narzedzia/sonda_swiat.py narzedzia/sonda/$ARGS data/log/sonda/$(basename $ARGS .json) > $D/log.txt 2>&1 ;;
             sonda_cdx)      timeout 6000 python3 -u narzedzia/sonda_cdx.py narzedzia/sonda/$ARGS data/log/sonda/cdx_$(basename $ARGS .json) > $D/log.txt 2>&1 ;;
             # wyniki testu zawierają treści ofert - w repo publicznym zostaje tylko log (pliki kp_* nie są zapisywane)
             test_zbierania) python3 kod/szyfr.py odszyfruj > /dev/null; KP_LIMIT_NOCY=900 timeout 1500 python3 -u collect/collect.py $D $ARGS > $D/log.txt 2>&1; rm -f $D/kp_* ;;

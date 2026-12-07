@@ -1,1 +1,1 @@
-archiwa_test pej,enec_ae,nppa_eg,belaes_by,paks2_hu,pracuj_oferty_jadrowe
+sonda_swiat lista7_nowe_kraje.json
