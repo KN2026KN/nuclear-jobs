@@ -1,0 +1,9 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 86 ofert, stron 2, 3 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (86, 25), 's': 43, 'od_startu': 43}
+lista pr_gsz_us_belaes: 0 ofert, stron 1, 2 s, pełna: True
+pr_gsz_us_belaes {'ok': False, 'err': 'Филиал «Управление строительством Белорусской АЭС» ГП «Белэнергострой» (gsz.gov.by): pusta lista', 's': 2, 'od_startu': 44}
+druga próba po 90 s: ['pr_gsz_us_belaes']
+lista pr_gsz_us_belaes: 0 ofert, stron 1, 1 s, pełna: True
+pr_gsz_us_belaes {'ok': False, 'err': 'Филиал «Управление строительством Белорусской АЭС» ГП «Белэнергострой» (gsz.gov.by): pusta lista', 'druga_proba': True, 's': 1, 'od_startu': 135}
