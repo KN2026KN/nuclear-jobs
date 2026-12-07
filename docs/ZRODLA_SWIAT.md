@@ -79,3 +79,24 @@ Dodanie pracodawcy = wpis w pliku (klucz, nazwa, kraj, sektor, typ: linki / sf /
 Test: workflow „Test zbierania” ze źródłem `pr_<klucz>`. Nieudane zostają w pliku z `aktywny: false` i powodem.
 Aktywne od 11.11.2026: ANAV, GNS, Nagra, Blykalla, Altrad Endel (filtr), Axpo (filtr), PSI (filtr), Egis (filtr), NDA group, UKAEA.
 Wyłączone: Kernkraftwerk Gösgen, Engie Electrabel (SuccessFactors - nowy układ), Seibersdorf, Urenco, Slovenské elektrárne (skrypt), Studsvik, GRS (brak linków), AWE (Workday 422), IFJ PAN.
+
+## 07.12.2026 - nowe kraje i projekty („wszystkie kraje i projekty, tylko dla siebie”)
+Bieżące zbieranie (podłączone):
+| Źródło | Kraj | Sposób | Wynik testu 07.12.2026 |
+|---|---|---|---|
+| JAEA (`pr_jaea`) | JP | linki `jaea.go.jp/saiyou/career/<nr>/`, klasa A | 5 ofert |
+| Slovenské elektrárne (`pr_seas`, Mochovce, Bohunice) | SK | mapa strony `pracovna-ponuka-sitemap.xml` (nowa obsługa `<loc>` w `linki()`), filtr jądrowy | 53 oferty, 17 jądrowych |
+
+Sprawdzone, NIE podłączone (sonda `narzedzia/sonda/lista7..9`):
+| Źródło | Wynik | Uwagi |
+|---|---|---|
+| hh.ru | robots.txt `Disallow: *?*`, umowa pkt 9.7 - zakaz robotów, API 403 | `data/zrodla/zakazy.json`. API wymaga aplikacji dla pracodawców (API dla kandydatów wyłączone 15.12.2025), warunki API pkt 3.11 nakazują usuwać oferty przeniesione do archiwum - sprzeczne z historią. Decyzja: nie zbieramy |
+| Rosatom, Rosenergoatom, ASE (ase-ec.ru), rosatom-career.ru | brak połączenia z runnera GitHub (blokada adresów zagranicznych) | tylko Internet Archive |
+| Akkuyu (akkuyu.com/kariyer, /en/career) | strona bez listy ofert w HTML (3 KB) | tylko Internet Archive |
+| Paks II (karrier.paks2.hu, DataCenter) | lista ładowana skryptem | Internet Archive; ewentualnie rozpoznanie API |
+| Titan-2, BelAES, MVM Paks, KHNP, KEPCO E&C, CGN, Eletronuclear | strona główna bez listy ofert | Internet Archive |
+| NPCBL (Rooppur), NPPA (El Dabaa), NPCIL careers, FANR, Nawah, NA-SA, Kozloduy NPP-NB, Uzatom, ČEZ kariera | brak połączenia z runnera | Internet Archive |
+| EDU II (njzedu.cz) | oferty na kdejinde.jobs.cz | jobs.cz - zakaz w robots.txt (jak ČEZ) |
+| Tecnatom, TVO, Kazatomprom | 404 pod zgadywanym adresem | do ustalenia adresu |
+
+Internet Archive - nowe cele: `data/archiwum/cele.json` (opis w docs/PROCEDURA.md, 07.12.2026). Test 07.12.2026: ENEC (Barakah) 60 ofert jądrowych (2023 - 2026), Paks II 7.
