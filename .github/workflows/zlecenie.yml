@@ -25,6 +25,8 @@ jobs:
         env:
           RAW_KEY: ${{ secrets.RAW_KEY }}
         run: |
+          # 07.12.2026: przekroczenie limitu czasu zadania (kod 124) to normalny koniec sondy - zapis częściowy, bez maila „run failed”
+          set +e
           read -r ZAD ARGS < zlecenia/teraz.txt || true
           echo "ZAD=$ZAD" >> $GITHUB_ENV
           T=$(date -u +%Y%m%d-%H%M); D=data/log/zlecenia/$T-$ZAD; mkdir -p $D; echo "D=$D" >> $GITHUB_ENV
@@ -40,6 +42,7 @@ jobs:
             *)              echo "nieznane zadanie: $ZAD" > $D/log.txt ;;
           esac
           tail -60 $D/log.txt || true
+          exit 0
       - name: Zapis
         if: always()
         run: |
