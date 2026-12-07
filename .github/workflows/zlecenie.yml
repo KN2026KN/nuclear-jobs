@@ -32,6 +32,7 @@ jobs:
             sonda_hh)       timeout 1500 python3 -u narzedzia/sonda_hh.py data/log/sonda/hh > $D/log.txt 2>&1 ;;
             sonda_swiat)    timeout 1500 python3 -u narzedzia/sonda_swiat.py narzedzia/sonda/$ARGS data/log/sonda/$(basename $ARGS .json) > $D/log.txt 2>&1 ;;
             sonda_hh_archiwum) timeout 6600 python3 -u narzedzia/sonda_hh_archiwum.py data/log/sonda/hh_archiwum > $D/log.txt 2>&1 ;;
+            hh_archiwum)    python3 kod/szyfr.py odszyfruj > /dev/null; timeout 6000 python3 -u narzedzia/hh_archiwum_zbierz.py 5400 > $D/log.txt 2>&1 ;;
             sonda_cdx)      timeout 6000 python3 -u narzedzia/sonda_cdx.py narzedzia/sonda/$ARGS data/log/sonda/cdx_$(basename $ARGS .json) > $D/log.txt 2>&1 ;;
             # wyniki testu zawierają treści ofert - w repo publicznym zostaje tylko log (pliki kp_* nie są zapisywane)
             test_zbierania) python3 kod/szyfr.py odszyfruj > /dev/null; KP_LIMIT_NOCY=900 timeout 1500 python3 -u collect/collect.py $D $ARGS > $D/log.txt 2>&1; rm -f $D/kp_* ;;
@@ -43,7 +44,7 @@ jobs:
         if: always()
         run: |
           git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
-          if [ "$ZAD" = "archiwa_test" ]; then python3 kod/szyfr.py szyfruj > /dev/null; git add raw/archiwum data/archiwum; fi
+          if [ "$ZAD" = "archiwa_test" ] || [ "$ZAD" = "hh_archiwum" ]; then python3 kod/szyfr.py szyfruj > /dev/null; git add raw/archiwum data/archiwum; fi
           git checkout -- data/cache 2>/dev/null || true
           git add data/log/zlecenia data/log/sonda
           git commit -qm "Zlecenie $ZAD" || echo "brak zmian"
