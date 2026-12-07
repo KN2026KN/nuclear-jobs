@@ -1,0 +1,580 @@
+{
+ "akkuyu": {
+  "url": "https://www.akkuyu.com/kariyer",
+  "status": 200,
+  "final": "https://akkuyu.com/kariyer",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 3164,
+  "s": 2.9,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "akkuyu_en": {
+  "url": "https://www.akkuyu.com/en/career",
+  "status": 200,
+  "final": "https://akkuyu.com/en/career",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 3401,
+  "s": 1.6,
+  "platformy": [],
+  "title": "Сareer | AKKUYU NÜKLEER A.Ş.",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "ase": {
+  "url": "https://www.ase-ec.ru/career/",
+  "err": "HTTPSConnectionPool(host='www.ase-ec.ru', port=443): Max retries exceeded with url: /career/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.ase-ec.ru', port=443): Failed to resolve 'www.ase"
+ },
+ "rosatom": {
+  "url": "https://rosatom.ru/career/vacancies/",
+  "err": "HTTPSConnectionPool(host='rosatom.ru', port=443): Max retries exceeded with url: /career/vacancies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom.ru', port=443) at 0x76b4656e0230>, 'Co"
+ },
+ "rosatom_career": {
+  "url": "https://rosatom-career.ru/",
+  "err": "HTTPSConnectionPool(host='rosatom-career.ru', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom-career.ru', port=443) at 0x76b4656e0bf0>, 'Conne"
+ },
+ "rosenergoatom": {
+  "url": "https://www.rosenergoatom.ru/career/",
+  "err": "HTTPSConnectionPool(host='www.rosenergoatom.ru', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rosenergoatom.ru', port=443) at 0x76b4656e"
+ },
+ "titan2": {
+  "url": "https://titan2.ru/career/",
+  "status": 200,
+  "final": "https://titan2.ru/index.html",
+  "ct": "text/html",
+  "bytes": 1744,
+  "s": 1.0,
+  "platformy": [],
+  "title": "ÐÑÐ¾Ð²Ð¾Ð´ÑÑÑÑ ÑÐµÑÐ²Ð¸ÑÐ½ÑÐµ ÑÐ°Ð±Ð¾ÑÑ",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "belaes": {
+  "url": "https://www.belaes.by/",
+  "status": 200,
+  "final": "https://www.belaes.by/ru/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 71587,
+  "s": 1.3,
+  "platformy": [],
+  "title": "РУП «Белорусская атомная электростанция» - Главная",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/components/com_k2/images/search.png",
+   "/ru/component/k2/itemlist/search.html?Itemid=455"
+  ]
+ },
+ "paks2": {
+  "url": "https://paks2.hu/karrier",
+  "status": 200,
+  "final": "https://karrier.paks2.hu/DataCenter/Registration/JobAdvertisements/allasok",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 20375,
+  "s": 3.3,
+  "platformy": [],
+  "title": "Nyitott pozíciók",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "mvm_paks": {
+  "url": "https://www.atomeromu.hu/hu/karrier",
+  "status": 200,
+  "final": "https://atomeromu.mvm.hu",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 71611,
+  "s": 2.4,
+  "platformy": [],
+  "title": "MVM Paksi Atomerőmű Zrt.",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/assets/img/search-icon.svg",
+   "/assets/js/search.js"
+  ]
+ },
+ "npcbl": {
+  "url": "https://www.npcbl.gov.bd/",
+  "err": "HTTPSConnectionPool(host='www.npcbl.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: se"
+ },
+ "nppa": {
+  "url": "http://nppa.gov.eg/",
+  "err": "HTTPSConnectionPool(host='nppa.gov.eg', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable "
+ },
+ "npcil_careers": {
+  "url": "https://npcilcareers.co.in/",
+  "err": "HTTPSConnectionPool(host='npcilcareers.co.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='npcilcareers.co.in', port=443) at 0x76b4656e0b30>, 'Con"
+ },
+ "khnp": {
+  "url": "https://www.khnp.co.kr/",
+  "status": 200,
+  "final": "https://www.khnp.co.kr/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 321,
+  "s": 1.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "kepco_enc": {
+  "url": "https://www.kepco-enc.com/",
+  "status": 200,
+  "final": "https://www.kepco-enc.com/",
+  "ct": "text/html;charset=UTF-8",
+  "bytes": 97770,
+  "s": 2.0,
+  "platformy": [],
+  "title": "한국전력기술",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "edu2": {
+  "url": "https://www.edu2.cz/kariera",
+  "status": 200,
+  "final": "https://www.njzedu.cz/kariera",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 73459,
+  "s": 2.5,
+  "platformy": [],
+  "title": "Kariéra | Elektrárna Dukovany II",
+  "linki_ofert": 1,
+  "przyklady": [
+   [
+    "https://kdejinde.jobs.cz/volne-pozice?custom_spolecnost=cat-45&amp;custom_current=custom_spolecnost",
+    "Hledáme nové kolegy"
+   ],
+   [
+    "https://kdejinde.jobs.cz/volne-pozice?custom_spolecnost=cat-45&amp;custom_current=custom_spolecnost",
+    "Chci nastartovat kariéru"
+   ]
+  ],
+  "json_api": [
+   "/ver/21780473617000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/57.svg&amp;width=256",
+   "/ver/21780473617000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/58.svg&amp;width=256",
+   "/ver/21780473618000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/60.svg&amp;width=256",
+   "/ver/21780473619000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/75.svg&amp;width=256",
+   "/ver/21780473629000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/154.svg&amp;width=256",
+   "/ver/21780473629000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/156.svg&amp;width=256",
+   "/ver/21780473629000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/158.svg&amp;width=256",
+   "/ver/21780475440000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/facebook.svg&amp;width=128",
+   "/ver/21780475440000/api/stages/files?variant=next-fe&amp;file=/njzedu/piktogramy/linkedin.svg&amp;width=128",
+   "/ver/21781076954000/api/stages/files?variant=next-fe&amp;file=/njzedu/vizualy/hp_kariera.jpg&amp;width=3840",
+   "/ver/21782992445000/api/stages/files?variant=next-fe&amp;file=/2026/07/foto_web_kariera-ilustracni.jpg&amp;width=3840"
+  ]
+ },
+ "cez_kariera": {
+  "url": "https://kariera.cez.cz/",
+  "err": "HTTPSConnectionPool(host='kariera.cez.cz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kariera.cez.cz', port=443): Failed to resolve 'kariera.cez."
+ },
+ "gen_energija": {
+  "url": "https://www.gen-energija.si/",
+  "status": 200,
+  "final": "https://www.gen-energija.si/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 25362,
+  "s": 0.7,
+  "platformy": [],
+  "title": "GEN energija",
+  "linki_ofert": 1,
+  "przyklady": [
+   [
+    "https://www.gen-energija.si/gen/kariera-zaposlitev/",
+    "Kariera / zaposlitev"
+   ]
+  ],
+  "json_api": []
+ },
+ "uzatom": {
+  "url": "https://uzatom.uz/",
+  "err": "HTTPSConnectionPool(host='uzatom.uz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='uzatom.uz', port=443): Failed to resolve 'uzatom.uz' ([Errno -5]"
+ },
+ "kazatomprom": {
+  "url": "https://www.kazatomprom.kz/en/page/career",
+  "status": 404,
+  "final": "https://www.kazatomprom.kz/en/page/career",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 1625,
+  "s": 2.0,
+  "platformy": [],
+  "title": "Казатомпром",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "cgn": {
+  "url": "http://www.cgnpc.com.cn/",
+  "status": 200,
+  "final": "http://www.cgnpc.com.cn/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 110328,
+  "s": 0.9,
+  "platformy": [],
+  "title": "中国广核集团有限公司",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/usoso/search.do"
+  ]
+ },
+ "fanr": {
+  "url": "https://www.fanr.gov.ae/en/careers",
+  "err": "HTTPSConnectionPool(host='www.fanr.gov.ae', port=443): Max retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fanr.gov.ae', port=443) at 0x76b4656e30e0>, "
+ },
+ "nawah": {
+  "url": "https://www.nawah.ae/",
+  "err": "HTTPSConnectionPool(host='www.nawah.ae', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostna"
+ },
+ "eletronuclear": {
+  "url": "https://www.eletronuclear.gov.br/",
+  "status": 200,
+  "final": "https://www.eletronuclear.gov.br/Paginas/default.aspx",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 158707,
+  "s": 2.2,
+  "platformy": [],
+  "title": "Eletrobras Eletronuclear",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/Acesso-a-Informacao/Paginas/Transpar%C3%AAncia-e-Prestacao-de-Contas.aspx",
+   "/Acesso-a-Informacao/Paginas/transparencia-e-prestacao-de-contas.aspx",
+   "/Paginas/Galerias.aspx?galeria=Angra@Capital@da@energia@nuclear",
+   "/_layouts/15/osssearchresults.aspx?k=Eletronuclear"
+  ]
+ },
+ "nasa_ar": {
+  "url": "https://www.na-sa.com.ar/",
+  "err": "HTTPSConnectionPool(host='www.na-sa.com.ar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.na-sa.com.ar', port=443) at 0x76b4656e2690>, 'Connect"
+ },
+ "jaea": {
+  "url": "https://www.jaea.go.jp/saiyou/",
+  "status": 200,
+  "final": "https://www.jaea.go.jp/saiyou/",
+  "ct": "text/html",
+  "bytes": 25466,
+  "s": 1.1,
+  "platformy": [],
+  "title": "æ¡ç¨æ å ±ï½å½ç«ç ç©¶éçºæ³äººæ¥æ¬åå­åç ç©¶éçºæ©æ§",
+  "linki_ofert": 5,
+  "przyklady": [
+   [
+    "https://www.jaea.go.jp/saiyou/career/501/",
+    "2026.11.19ãå¯ä¸»ä»»ç ç©¶å¡ï¼ç ç©¶ç³»è·å¡ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ï¼ ç©è³"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/500/",
+    "2026.11.13ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ ç ç©¶éçºæ¨é²é"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/499/",
+    "2026.11.05ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ J-PARCã»ã³ã¿ã¼ï¼"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/498/",
+    "2026.11.05ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ J-PARCã»ã³ã¿ã¼ï¼"
+   ],
+   [
+    "https://www.jaea.go.jp/saiyou/career/494/",
+    "2026.09.17ãæè¡ç³»è·å¡ï¼ã­ã£ãªã¢æ¡ç¨ï¼åéè¦é ãâ é«æ¸©ã¬ã¹çãã"
+   ]
+  ],
+  "json_api": []
+ },
+ "tvo": {
+  "url": "https://www.tvo.fi/en/careers.html",
+  "status": 404,
+  "final": "https://www.tvo.fi/en/careers.html",
+  "ct": "text/html;charset=utf-8",
+  "bytes": 7,
+  "s": 0.9,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "kznpp_nm": {
+  "url": "https://www.kznpp-nm.bg/",
+  "err": "HTTPSConnectionPool(host='www.kznpp-nm.bg', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.kznpp-nm.bg', port=443): Failed to resolve 'www.kznpp-"
+ },
+ "ujv": {
+  "url": "https://www.ujv.cz/cs/kariera",
+  "status": 200,
+  "final": "https://ujv.jobs.cz/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 45448,
+  "s": 1.9,
+  "platformy": [],
+  "title": "Úvod | ÚJV Řež, a. s.",
+  "linki_ofert": 5,
+  "przyklady": [
+   [
+    "https://www.almacareer.com/cz/hrmarketing",
+    "Alma Career"
+   ],
+   [
+    "mailto:pomuzeme@teamio.com?subject=Ozn%C3%A1men%C3%AD%20o%C2%A0nez%C3%A1konn%C3%A9m%20obsahu&body=CareerPages.Footer.ReportBody",
+    "Nahlásit nezákonný obsah"
+   ],
+   [
+    "https://www.almacareer.com/cz/narizeni-o-digitalnich-sluzbach",
+    "Transparentnost"
+   ],
+   [
+    "https://www.almacareer.com/cz/narizeni-o-digitalnich-sluzbach",
+    "Reklama na portálech Alma Career"
+   ],
+   [
+    "https://www.almacareer.com/gdpr",
+    "Zásady ochrany soukromí"
+   ],
+   [
+    "https://www.almacareer.com/legal/cz/podminky-pouzivani",
+    "Podmínky používání"
+   ]
+  ],
+  "json_api": []
+ },
+ "seas": {
+  "url": "https://www.seas.sk/kariera",
+  "status": 200,
+  "final": "https://kariera.seas.sk/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 458626,
+  "s": 5.0,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "Domov - Kariéra",
+  "linki_ofert": 14,
+  "przyklady": [
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/oblubene-pozicie",
+    "Obľúbené inzeráty"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/pre-studentov/",
+    "Pre študentov"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/",
+    "Vysoká škola"
+   ],
+   [
+    "https://kariera.seas.sk/vysoka-skola/konzultacia-prac/",
+    "Konzultácia prác"
+   ],
+   [
+    "https://kariera.seas.sk/cena-aurela-stodolu/",
+    "Cena Aurela Stodolu"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/",
+    "Stredná škola"
+   ],
+   [
+    "https://kariera.seas.sk/dualne-vzdelavanie/",
+    "Duálne vzdelávanie"
+   ],
+   [
+    "https://kariera.seas.sk/stredna-skola/prakticky-vycvik/",
+    "Praktický výcvik"
+   ],
+   [
+    "https://kariera.seas.sk/zakladna-skola/",
+    "Základná škola"
+   ],
+   [
+    "https://kariera.seas.sk/podujatia/",
+    "Podujatia a akcie"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Voľné pozície"
+   ],
+   [
+    "https://kariera.seas.sk/benefity/",
+    "Spoznajte benefity"
+   ],
+   [
+    "https://kariera.seas.sk/volne-pozicie/",
+    "Všetky voľné pozície"
+   ]
+  ],
+  "json_api": []
+ },
+ "tecnatom": {
+  "url": "https://www.tecnatom.es/en/work-with-us/",
+  "status": 404,
+  "final": "https://tecnatom.es/en/work-with-us/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 123305,
+  "s": 3.1,
+  "platformy": [
+   "elementor/wp"
+  ],
+  "title": "Page Not Found | tecnatom.es",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_akkuyu": {
+  "url": "https://www.akkuyu.com/robots.txt",
+  "status": 200,
+  "final": "https://akkuyu.com/robots.txt",
+  "ct": "text/plain",
+  "bytes": 865,
+  "s": 1.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_ase": {
+  "url": "https://www.ase-ec.ru/robots.txt",
+  "err": "HTTPSConnectionPool(host='www.ase-ec.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.ase-ec.ru', port=443): Failed to resolve 'www."
+ },
+ "r_rosatom": {
+  "url": "https://rosatom.ru/robots.txt",
+  "err": "HTTPSConnectionPool(host='rosatom.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom.ru', port=443) at 0x76b465507c50>, 'Connectio"
+ },
+ "r_rosenergoatom": {
+  "url": "https://www.rosenergoatom.ru/robots.txt",
+  "err": "HTTPSConnectionPool(host='www.rosenergoatom.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rosenergoatom.ru', port=443) at 0x76b46"
+ },
+ "r_paks2": {
+  "url": "https://paks2.hu/robots.txt",
+  "status": 200,
+  "final": "https://paks2.hu/robots.txt",
+  "ct": "text/plain;charset=UTF-8",
+  "bytes": 23,
+  "s": 0.5,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_npcil": {
+  "url": "https://npcilcareers.co.in/robots.txt",
+  "err": "HTTPSConnectionPool(host='npcilcareers.co.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='npcilcareers.co.in', port=443) at 0x76b465504"
+ },
+ "r_edu2": {
+  "url": "https://www.edu2.cz/robots.txt",
+  "status": 200,
+  "final": "https://www.njzedu.cz/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 134,
+  "s": 1.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_cez": {
+  "url": "https://kariera.cez.cz/robots.txt",
+  "err": "HTTPSConnectionPool(host='kariera.cez.cz', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='kariera.cez.cz', port=443): Failed to resolve 'ka"
+ },
+ "r_fanr": {
+  "url": "https://www.fanr.gov.ae/robots.txt",
+  "err": "HTTPSConnectionPool(host='www.fanr.gov.ae', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fanr.gov.ae', port=443) at 0x76b465506690>, "
+ },
+ "r_tvo": {
+  "url": "https://www.tvo.fi/robots.txt",
+  "status": 404,
+  "final": "https://www.tvo.fi/robots.txt",
+  "ct": "text/html; charset=iso-8859-1",
+  "bytes": 716,
+  "s": 0.8,
+  "platformy": [],
+  "title": "404 Not Found",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_khnp": {
+  "url": "https://www.khnp.co.kr/robots.txt",
+  "status": 200,
+  "final": "https://www.khnp.co.kr/robots.txt",
+  "ct": "text/plain",
+  "bytes": 426,
+  "s": 0.6,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_titan2": {
+  "url": "https://titan2.ru/robots.txt",
+  "status": 200,
+  "final": "https://titan2.ru/index.html",
+  "ct": "text/html",
+  "bytes": 1744,
+  "s": 0.8,
+  "platformy": [],
+  "title": "ÐÑÐ¾Ð²Ð¾Ð´ÑÑÑÑ ÑÐµÑÐ²Ð¸ÑÐ½ÑÐµ ÑÐ°Ð±Ð¾ÑÑ",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ }
+}

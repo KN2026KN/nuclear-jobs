@@ -1,0 +1,43 @@
+akkuyu 200 3164 [] 0 
+akkuyu_en 200 3401 [] 0 
+ase None None None None HTTPSConnectionPool(host='www.ase-ec.ru', port=443): Max retries exceeded with url: /career/ (Caused by NameResolutionError("HTTPSConnection(host='www.ase-ec.ru', port=443): Failed to resolve 'www.ase
+rosatom None None None None HTTPSConnectionPool(host='rosatom.ru', port=443): Max retries exceeded with url: /career/vacancies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom.ru', port=443) at 0x76b4656e0230>, 'Co
+rosatom_career None None None None HTTPSConnectionPool(host='rosatom-career.ru', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom-career.ru', port=443) at 0x76b4656e0bf0>, 'Conne
+rosenergoatom None None None None HTTPSConnectionPool(host='www.rosenergoatom.ru', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rosenergoatom.ru', port=443) at 0x76b4656e
+titan2 200 1744 [] 0 
+belaes 200 71587 [] 0 
+paks2 200 20375 [] 0 
+mvm_paks 200 71611 [] 0 
+npcbl None None None None HTTPSConnectionPool(host='www.npcbl.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: se
+nppa None None None None HTTPSConnectionPool(host='nppa.gov.eg', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable 
+npcil_careers None None None None HTTPSConnectionPool(host='npcilcareers.co.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='npcilcareers.co.in', port=443) at 0x76b4656e0b30>, 'Con
+khnp 200 321 [] 0 
+kepco_enc 200 97770 [] 0 
+edu2 200 73459 [] 1 
+cez_kariera None None None None HTTPSConnectionPool(host='kariera.cez.cz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='kariera.cez.cz', port=443): Failed to resolve 'kariera.cez.
+gen_energija 200 25362 [] 1 
+uzatom None None None None HTTPSConnectionPool(host='uzatom.uz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='uzatom.uz', port=443): Failed to resolve 'uzatom.uz' ([Errno -5]
+kazatomprom 404 1625 [] 0 
+cgn 200 110328 [] 0 
+fanr None None None None HTTPSConnectionPool(host='www.fanr.gov.ae', port=443): Max retries exceeded with url: /en/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fanr.gov.ae', port=443) at 0x76b4656e30e0>, 
+nawah None None None None HTTPSConnectionPool(host='www.nawah.ae', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostna
+eletronuclear 200 158707 [] 0 
+nasa_ar None None None None HTTPSConnectionPool(host='www.na-sa.com.ar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.na-sa.com.ar', port=443) at 0x76b4656e2690>, 'Connect
+jaea 200 25466 [] 5 
+tvo 404 7 [] 0 
+kznpp_nm None None None None HTTPSConnectionPool(host='www.kznpp-nm.bg', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.kznpp-nm.bg', port=443): Failed to resolve 'www.kznpp-
+ujv 200 45448 [] 5 
+seas 200 458626 ['elementor/wp'] 14 
+tecnatom 404 123305 ['elementor/wp'] 0 
+r_akkuyu 200 865 [] 0 
+r_ase None None None None HTTPSConnectionPool(host='www.ase-ec.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("HTTPSConnection(host='www.ase-ec.ru', port=443): Failed to resolve 'www.
+r_rosatom None None None None HTTPSConnectionPool(host='rosatom.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='rosatom.ru', port=443) at 0x76b465507c50>, 'Connectio
+r_rosenergoatom None None None None HTTPSConnectionPool(host='www.rosenergoatom.ru', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rosenergoatom.ru', port=443) at 0x76b46
+r_paks2 200 23 [] 0 
+r_npcil None None None None HTTPSConnectionPool(host='npcilcareers.co.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='npcilcareers.co.in', port=443) at 0x76b465504
+r_edu2 200 134 [] 0 
+r_cez None None None None HTTPSConnectionPool(host='kariera.cez.cz', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("HTTPSConnection(host='kariera.cez.cz', port=443): Failed to resolve 'ka
+r_fanr None None None None HTTPSConnectionPool(host='www.fanr.gov.ae', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fanr.gov.ae', port=443) at 0x76b465506690>, 
+r_tvo 404 716 [] 0 
+r_khnp 200 426 [] 0 
+r_titan2 200 1744 [] 0 
