@@ -21,7 +21,7 @@ jobs:
         run: |
           id=$(head -1 zlecenia/scal.txt | tr -dc 0-9); echo "id=$id" >> $GITHUB_OUTPUT
           # jednorazowo: gdy ten przebieg jest już scalony, nic nie robić
-          if git log --format=%s | grep -q "scalenie przebiegu $id"; then echo "juz=1" >> $GITHUB_OUTPUT; echo "już scalony"; fi
+          if git log --author=keura-robot --format=%s | grep -q "^Archiwa - scalenie przebiegu $id"; then echo "juz=1" >> $GITHUB_OUTPUT; echo "już scalony"; fi
       - if: steps.run.outputs.juz != '1'
         uses: actions/setup-python@v5
         with:
