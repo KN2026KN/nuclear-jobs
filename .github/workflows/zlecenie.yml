@@ -1,0 +1,50 @@
+name: Zlecenie (uruchamiane zapisem pliku zlecenia/teraz.txt)
+# 07.12.2026: sesje Claude nie mają tokenu do workflow_dispatch - zlecenie = commit pliku zlecenia/teraz.txt
+# z jedną linią: <zadanie> [argumenty]. Dozwolone zadania (biała lista): sonda_hh, sonda_cdx <lista>, test_zbierania <źródła>,
+# archiwa_test <cele>, publikacja (baza z raw, strona /praca, statystyki - bez zbierania).
+on:
+  push:
+    paths: ['zlecenia/teraz.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zlecenie
+  cancel-in-progress: false
+jobs:
+  z:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --quiet requests beautifulsoup4 langdetect cryptography openpyxl
+      - name: Zadanie
+        env:
+          RAW_KEY: ${{ secrets.RAW_KEY }}
+        run: |
+          read -r ZAD ARGS < zlecenia/teraz.txt || true
+          echo "ZAD=$ZAD" >> $GITHUB_ENV
+          T=$(date -u +%Y%m%d-%H%M); D=data/log/zlecenia/$T-$ZAD; mkdir -p $D; echo "D=$D" >> $GITHUB_ENV
+          case "$ZAD" in
+            sonda_hh)       timeout 1500 python3 -u narzedzia/sonda_hh.py data/log/sonda/hh > $D/log.txt 2>&1 ;;
+            sonda_cdx)      timeout 6000 python3 -u narzedzia/sonda_cdx.py narzedzia/sonda/$ARGS data/log/sonda/cdx_$(basename $ARGS .json) > $D/log.txt 2>&1 ;;
+            # wyniki testu zawierają treści ofert - w repo publicznym zostaje tylko log (pliki kp_* nie są zapisywane)
+            test_zbierania) python3 kod/szyfr.py odszyfruj > /dev/null; KP_LIMIT_NOCY=900 timeout 1500 python3 -u collect/collect.py $D $ARGS > $D/log.txt 2>&1; rm -f $D/kp_* ;;
+            archiwa_test)   python3 kod/szyfr.py odszyfruj > /dev/null; ARCH_TYLKO="$ARGS" timeout 3000 python3 -u kod/archiwum.py 2400 > $D/log.txt 2>&1 ;;
+            *)              echo "nieznane zadanie: $ZAD" > $D/log.txt ;;
+          esac
+          tail -60 $D/log.txt || true
+      - name: Zapis
+        if: always()
+        run: |
+          git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
+          if [ "$ZAD" = "archiwa_test" ]; then python3 kod/szyfr.py szyfruj > /dev/null; git add raw/archiwum data/archiwum; fi
+          git checkout -- data/cache 2>/dev/null || true
+          git add data/log/zlecenia data/log/sonda
+          git commit -qm "Zlecenie $ZAD" || echo "brak zmian"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 10; done
+        env:
+          RAW_KEY: ${{ secrets.RAW_KEY }}
