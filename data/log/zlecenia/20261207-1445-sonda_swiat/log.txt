@@ -1,0 +1,33 @@
+tr_kariyer_akkuyu 403 4969 [] 0 
+r_kariyer 200 1537 [] 0 
+tr_kariyer_firma 403 5033 [] 0 
+tr_iskur 200 83085 [] 0 
+r_iskur 200 70 [] 0 
+tr_secretcv 410 220514 [] 0 
+r_secretcv 200 485 [] 0 
+eg_wuzzuf 403 5391 [] 0 
+r_wuzzuf 200 5933 [] 0 
+eg_forasna 403 5292 [] 0 
+r_forasna 200 2676 [] 0 
+bd_bdjobs 200 111692 [] 0 
+r_bdjobs 200 963 [] 0 
+bd_rooppur None None None None HTTPSConnectionPool(host='rooppurnpp.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: u
+bd_baec None None None None HTTPSConnectionPool(host='baec.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable 
+ir_nppd None None None None HTTPSConnectionPool(host='www.nppd.co.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nppd.co.ir', port=443) at 0x7d03d2d8b2f0>, 'Connection 
+ir_jobinja 200 4071 [] 0 
+r_jobinja 200 4071 [] 0 
+ir_estekhdam 200 8933 [] 0 
+r_estekhdam 200 3523 [] 0 
+by_belaes_vak 404 45039 [] 0 
+by_belaes_ru 200 71631 [] 0 
+r_belaes 200 359 [] 0 
+by_gsz 200 215093 [] 22 
+r_gsz 200 1627 [] 0 
+hu_profession 200 457797 [] 2 
+r_profession 200 2210 [] 0 
+uz_mehnat None None None None HTTPSConnectionPool(host='ish.mehnat.uz', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ish.mehnat.uz', port=443) at 0x7d03d2d8a390>, 'Connection to
+r_mehnat None None None None HTTPSConnectionPool(host='ish.mehnat.uz', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ish.mehnat.uz', port=443) at 0x7d03d2d8a3f0>, 'Con
+kz_enbek None None None None HTTPSConnectionPool(host='www.enbek.kz', port=443): Read timed out. (read timeout=35)
+r_enbek None None None None HTTPSConnectionPool(host='www.enbek.kz', port=443): Read timed out. (read timeout=35)
+in_npcil 200 73207 [] 0 
+cn_cnnp 412 30745 [] 0 

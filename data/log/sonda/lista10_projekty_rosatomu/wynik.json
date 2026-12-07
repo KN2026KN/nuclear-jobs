@@ -1,0 +1,513 @@
+{
+ "tr_kariyer_akkuyu": {
+  "url": "https://www.kariyer.net/is-ilanlari?kw=akkuyu",
+  "status": 403,
+  "final": "https://www.kariyer.net/is-ilanlari?kw=akkuyu",
+  "ct": "",
+  "bytes": 4969,
+  "s": 0.8,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_kariyer": {
+  "url": "https://www.kariyer.net/robots.txt",
+  "status": 200,
+  "final": "https://www.kariyer.net/robots.txt",
+  "ct": "text/plain; charset=UTF-8",
+  "bytes": 1537,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "tr_kariyer_firma": {
+  "url": "https://www.kariyer.net/firma-profil/akkuyu-nukleer-a-s-153391-0",
+  "status": 403,
+  "final": "https://www.kariyer.net/firma-profil/akkuyu-nukleer-a-s-153391-0",
+  "ct": "",
+  "bytes": 5033,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "tr_iskur": {
+  "url": "https://esube.iskur.gov.tr/",
+  "status": 200,
+  "final": "https://esube.iskur.gov.tr/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 83085,
+  "s": 1.8,
+  "platformy": [],
+  "title": "Türkiye İş Kurumu - Ana Sayfa",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/api/menuapi/createmenu/?ShowHomePage=False&UseDefaultImage=True&AraBirimKodu=&MenuHtmlText=&DefaultIconCss=fa-solid+fa-folder-plus&DefaultSubIconCss=fa-regular+fa-rectangle-list&DefaultHomeURL=%7e%2f&ApplicationCode=PORTAL&MenuHashKey=27cf4881ce85bf8e828186079467a1e4f4a958740fb05055034b46d3fb6ef920"
+  ]
+ },
+ "r_iskur": {
+  "url": "https://esube.iskur.gov.tr/robots.txt",
+  "status": 200,
+  "final": "https://esube.iskur.gov.tr/robots.txt",
+  "ct": "text/plain",
+  "bytes": 70,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "tr_secretcv": {
+  "url": "https://www.secretcv.com/is-ilanlari?q=akkuyu",
+  "status": 410,
+  "final": "https://www.secretcv.com/is-ilanlari?q=akkuyu",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 220514,
+  "s": 2.0,
+  "platformy": [],
+  "title": "Güncel İş İlanları 2026 | Türkiye Genelinde İş Fırsatları",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_secretcv": {
+  "url": "https://www.secretcv.com/robots.txt",
+  "status": 200,
+  "final": "https://www.secretcv.com/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 485,
+  "s": 0.6,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "eg_wuzzuf": {
+  "url": "https://wuzzuf.net/search/jobs/?q=dabaa",
+  "status": 403,
+  "final": "https://wuzzuf.net/search/jobs/?q=dabaa",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 5391,
+  "s": 0.1,
+  "platformy": [],
+  "title": "Just a moment...",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/search/jobs/?q=dabaa\\u0026__cf_chl_f_tk=ClfNgb6Yu0lgiMiNjKiNM1-E_pXp7pyW6UlfYJ-BEmCWuUKrgsbzf7kCYv4i8mCg7BY_FHHa5b7haIlS4f-60Rj40MImhNt_c47VH2fpohgokkf1tF6SHcATYH7IrGsTTWiFtFMMm4LDEeDIRoHnczAzEQMNTKg",
+   "/search/jobs/?q=dabaa\\u0026__cf_chl_rt_tk=ClfNgb6Yu0lgiMiNjKiNM1-E_pXp7pyW6UlfYJ-BEmCWuUKrgsbzf7kCYv4i8mCg7BY_FHHa5b7haIlS4f-60Rj40MImhNt_c47VH2fpohgokkf1tF6SHcATYH7IrGsTTWiFtFMMm4LDEeDIRoHnczAzEQMNTKg",
+   "/search/jobs/?q=dabaa\\u0026__cf_chl_tk=ClfNgb6Yu0lgiMiNjKiNM1-E_pXp7pyW6UlfYJ-BEmCWuUKrgsbzf7kCYv4i8mCg7BY_FHHa5b7haIlS4f-60Rj40MImhNt_c47VH2fpohgokkf1tF6SHcATYH7IrGsTTWiFtFMMm4LDEeDIRoHnczAzEQMNTKg"
+  ]
+ },
+ "r_wuzzuf": {
+  "url": "https://wuzzuf.net/robots.txt",
+  "status": 200,
+  "final": "https://wuzzuf.net/robots.txt",
+  "ct": "text/plain",
+  "bytes": 5933,
+  "s": 0.4,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "eg_forasna": {
+  "url": "https://forasna.com/",
+  "status": 403,
+  "final": "https://forasna.com/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 5292,
+  "s": 0.1,
+  "platformy": [],
+  "title": "Just a moment...",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_forasna": {
+  "url": "https://forasna.com/robots.txt",
+  "status": 200,
+  "final": "https://forasna.com/robots.txt",
+  "ct": "text/plain; charset=utf-8",
+  "bytes": 2676,
+  "s": 0.1,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "bd_bdjobs": {
+  "url": "https://www.bdjobs.com/",
+  "status": 200,
+  "final": "https://bdjobs.com/h/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 111692,
+  "s": 2.0,
+  "platformy": [],
+  "title": "Largest Job Site in Bangladesh, Search Jobs | Bdjobs.com",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_bdjobs": {
+  "url": "https://www.bdjobs.com/robots.txt",
+  "status": 200,
+  "final": "https://www.bdjobs.com/robots.txt",
+  "ct": "text/plain",
+  "bytes": 963,
+  "s": 0.9,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "bd_rooppur": {
+  "url": "https://rooppurnpp.gov.bd/",
+  "err": "HTTPSConnectionPool(host='rooppurnpp.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: u"
+ },
+ "bd_baec": {
+  "url": "https://baec.gov.bd/",
+  "err": "HTTPSConnectionPool(host='baec.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable "
+ },
+ "ir_nppd": {
+  "url": "https://www.nppd.co.ir/",
+  "err": "HTTPSConnectionPool(host='www.nppd.co.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nppd.co.ir', port=443) at 0x7d03d2d8b2f0>, 'Connection "
+ },
+ "ir_jobinja": {
+  "url": "https://jobinja.ir/",
+  "status": 200,
+  "final": "https://jobinja.ir/",
+  "ct": "text/html",
+  "bytes": 4071,
+  "s": 0.8,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_jobinja": {
+  "url": "https://jobinja.ir/robots.txt",
+  "status": 200,
+  "final": "https://jobinja.ir/robots.txt",
+  "ct": "text/html",
+  "bytes": 4071,
+  "s": 0.1,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "ir_estekhdam": {
+  "url": "https://www.e-estekhdam.com/",
+  "status": 200,
+  "final": "https://www.e-estekhdam.com/",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 8933,
+  "s": 0.8,
+  "platformy": [],
+  "title": "بارگذاری - ای استخدام",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "r_estekhdam": {
+  "url": "https://www.e-estekhdam.com/robots.txt",
+  "status": 200,
+  "final": "https://www.e-estekhdam.com/robots.txt",
+  "ct": "text/plain",
+  "bytes": 3523,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "by_belaes_vak": {
+  "url": "https://www.belaes.by/ru/kadry/vakansii",
+  "status": 404,
+  "final": "https://www.belaes.by/ru/kadry/vakansii",
+  "ct": "text/html; charset=UTF-8",
+  "bytes": 45039,
+  "s": 1.1,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/templates/belaesby/images/search.png"
+  ]
+ },
+ "by_belaes_ru": {
+  "url": "https://www.belaes.by/ru/",
+  "status": 200,
+  "final": "https://www.belaes.by/ru/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 71631,
+  "s": 0.3,
+  "platformy": [],
+  "title": "РУП «Белорусская атомная электростанция» - Главная",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/components/com_k2/images/search.png",
+   "/ru/component/k2/itemlist/search.html?Itemid=455"
+  ]
+ },
+ "r_belaes": {
+  "url": "https://www.belaes.by/robots.txt",
+  "status": 200,
+  "final": "https://www.belaes.by/robots.txt",
+  "ct": "text/plain",
+  "bytes": 359,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "by_gsz": {
+  "url": "https://gsz.gov.by/",
+  "status": 200,
+  "final": "https://gsz.gov.by/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 215093,
+  "s": 1.1,
+  "platformy": [],
+  "title": "ГСЗ | Работа в Беларуси | Поиск вакансий",
+  "linki_ofert": 22,
+  "przyklady": [
+   [
+    "https://gsz.gov.by/registration/job-seeker/menu/",
+    "Соискателю"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/",
+    "Поиск вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/future-vacancy/future-works/",
+    "Перспективные рабочие места"
+   ],
+   [
+    "https://e-vacancy.by/",
+    "Электронная ярмарка вакансий"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/59c1c0d0-7a40-45a0-8e0e-9b8404a8674b/",
+    "Специалист по защите информации"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200787",
+    "Брестский филиал РУП &quot;Белтелеком&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/3eb228fa-a24c-4793-835a-873ddd9abf04/",
+    "Администратор зала торгового"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=595873",
+    "ООО &quot;Фикс Прайс Запад&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/4052fc8f-a9d3-4200-8f29-286f4fd6eb42/",
+    "Мастер (сменный)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=107116",
+    "ОАО &quot;Витебскхлебпром&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/76ce2798-ba09-42be-83d3-9d14ccdd4033/",
+    "Инженер-технолог (ведущий)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=107116",
+    "ОАО &quot;Витебскхлебпром&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/a5067118-3515-454b-9e1b-fb769c506348/",
+    "Электрогазосварщик"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=107116",
+    "ОАО &quot;Витебскхлебпром&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/ac33d437-ff03-420b-8cda-4413b5fa9e53/",
+    "Заквасчик"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=107116",
+    "ОАО &quot;Витебскхлебпром&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/24bbc62f-105b-4931-81c8-13fd2305901b/",
+    "Контролер-кассир (контролер)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200615",
+    "ООО &quot;ЕВРОТОРГ&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200615",
+    "ООО &quot;ЕВРОТОРГ&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/ee3cec9b-2cd1-403f-adbb-dc44e4b90ce3/",
+    "Заведующий отделом организации розничной торговли"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200615",
+    "ООО &quot;ЕВРОТОРГ&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/b3e46a4d-474f-4132-a5c9-1fea8065e44a/",
+    "Контролер-кассир (контролер) (старший)"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200615",
+    "ООО &quot;ЕВРОТОРГ&quot;"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy/3755d390-ec2e-4557-93d7-6c4cf6a6a39b/",
+    "Уборщик помещений"
+   ],
+   [
+    "https://gsz.gov.by/registration/vacancy-search/?business_entity=200615",
+    "ООО &quot;ЕВРОТОРГ&quot;"
+   ]
+  ],
+  "json_api": [
+   "/directory/k_okz_professionsandposts-search-autocomplete/",
+   "/registration/job-seeker/menu/",
+   "/registration/job-seeker/registration/",
+   "/registration/job-seeker/resume/list/",
+   "/registration/job-seeker/subscription/list/",
+   "/registration/resume-search/",
+   "/registration/vacancy-search/",
+   "/registration/vacancy-search/?business_entity=107116",
+   "/registration/vacancy-search/?business_entity=200615",
+   "/registration/vacancy-search/?business_entity=200787",
+   "/registration/vacancy-search/?business_entity=595873"
+  ]
+ },
+ "r_gsz": {
+  "url": "https://gsz.gov.by/robots.txt",
+  "status": 200,
+  "final": "https://gsz.gov.by/robots.txt",
+  "ct": "text/plain",
+  "bytes": 1627,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "hu_profession": {
+  "url": "https://www.profession.hu/allasok/1,0,0,paks",
+  "status": 200,
+  "final": "https://www.profession.hu/allasok/1,0,0,paks",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 457797,
+  "s": 1.4,
+  "platformy": [],
+  "title": "Paks állás, munka - 23 friss állásajánlat - 2026 December | Profession.hu",
+  "linki_ofert": 2,
+  "przyklady": [
+   [
+    "https://www.profession.hu/allas/koordinator-pozicio-paks-mcdonald-s-paks-3046179?keyword=paks&amp;hash=f00fdbb54fc7aafccd77cb69bab31c7e",
+    "Koordinátor pozíció Paks"
+   ],
+   [
+    "https://www.profession.hu/allas/koordinator-pozicio-paks-mcdonald-s-paks-3046179?keyword=paks&amp;hash=f00fdbb54fc7aafccd77cb69bab31c7e",
+    "Megnézem az állást"
+   ],
+   [
+    "https://www.profession.hu/allas/trener-pozicio-paks-mcdonald-s-paks-3046178?keyword=paks&amp;hash=f00fdbb54fc7aafccd77cb69bab31c7e",
+    "Tréner pozíció Paks"
+   ],
+   [
+    "https://www.profession.hu/allas/trener-pozicio-paks-mcdonald-s-paks-3046178?keyword=paks&amp;hash=f00fdbb54fc7aafccd77cb69bab31c7e",
+    "Megnézem az állást"
+   ]
+  ],
+  "json_api": [
+   "/static/assets/css/job_list.css,qid==2cd78228ff1088bb3968+skip-link.css,qid==8214c1343f7fdcafa450.pagespeed.cc.vadgWXl-De.css"
+  ]
+ },
+ "r_profession": {
+  "url": "https://www.profession.hu/robots.txt",
+  "status": 200,
+  "final": "https://www.profession.hu/robots.txt",
+  "ct": "text/plain; charset=UTF-8",
+  "bytes": 2210,
+  "s": 0.2,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ },
+ "uz_mehnat": {
+  "url": "https://ish.mehnat.uz/",
+  "err": "HTTPSConnectionPool(host='ish.mehnat.uz', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ish.mehnat.uz', port=443) at 0x7d03d2d8a390>, 'Connection to"
+ },
+ "r_mehnat": {
+  "url": "https://ish.mehnat.uz/robots.txt",
+  "err": "HTTPSConnectionPool(host='ish.mehnat.uz', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ish.mehnat.uz', port=443) at 0x7d03d2d8a3f0>, 'Con"
+ },
+ "kz_enbek": {
+  "url": "https://www.enbek.kz/ru/search/vac?keyword=%D0%90%D0%AD%D0%A1",
+  "err": "HTTPSConnectionPool(host='www.enbek.kz', port=443): Read timed out. (read timeout=35)"
+ },
+ "r_enbek": {
+  "url": "https://www.enbek.kz/robots.txt",
+  "err": "HTTPSConnectionPool(host='www.enbek.kz', port=443): Read timed out. (read timeout=35)"
+ },
+ "in_npcil": {
+  "url": "https://www.npcil.nic.in/content/302_1_Opportunities.aspx",
+  "status": 200,
+  "final": "https://www.npcil.nic.in/content/302_1_Opportunities.aspx",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 73207,
+  "s": 2.3,
+  "platformy": [],
+  "title": "Home:Nuclear Power Corporation of India Limited",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": [
+   "/content/269_1_ExpressionofInterest.aspx"
+  ]
+ },
+ "cn_cnnp": {
+  "url": "https://www.cnnp.com.cn/",
+  "status": 412,
+  "final": "https://www.cnnp.com.cn/",
+  "ct": "text/html; charset=utf-8",
+  "bytes": 30745,
+  "s": 1.9,
+  "platformy": [],
+  "title": "",
+  "linki_ofert": 0,
+  "przyklady": [],
+  "json_api": []
+ }
+}
