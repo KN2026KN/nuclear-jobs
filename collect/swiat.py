@@ -52,6 +52,11 @@ def linki(url, wzorzec, idrx):
         m = re.search(idrx, h); i = m.group(1) if m else h
         t = re.sub(r'\s+', ' ', a.get_text(' ', strip=True))
         if i not in L or len(t) > len(L[i]['tytul']): L[i] = {'id': i, 'url': h.split('?')[0] if '?' in h and 'jobs.cz' in h else h, 'tytul': t}
+    if not L and '<loc>' in html:   # 07.12.2026: mapa strony XML (np. Slovenské elektrárne - pracovna-ponuka-sitemap.xml), tytuł z adresu
+        for h in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', html):
+            if not re.search(wzorzec, h): continue
+            m = re.search(idrx, h); i = m.group(1) if m else h
+            L[i] = {'id': i, 'url': h, 'tytul': re.sub(r'[-_]+', ' ', h.rstrip('/').rsplit('/', 1)[-1]).strip().capitalize()}
     return list(L.values()), html
 
 PELNA = {}   # źródło -> czy lista jest kompletna (False: błąd w połowie, limit stron albo czasu - wtedy bez zamykania ofert)

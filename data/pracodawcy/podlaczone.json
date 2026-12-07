@@ -186,19 +186,6 @@
   "uwagi": "lista ładowana skryptem (test 11.11.2026)"
  },
  {
-  "klucz": "seas",
-  "pracodawca": "Slovenské elektrárne",
-  "kraj": "SK",
-  "sektor": "eks",
-  "typ": "linki",
-  "url": "https://kariera.seas.sk/volne-pozicie/",
-  "wzorzec": "kariera\\.seas\\.sk/(?:pozicia|pozicie|volne-pozicie|ponuka)/[a-z0-9-]{8,}",
-  "id": "/([a-z0-9-]{8,})/?$",
-  "filtr": "jadrowy",
-  "aktywny": false,
-  "uwagi": "lista ładowana skryptem (test 11.11.2026)"
- },
- {
   "klucz": "awe",
   "pracodawca": "AWE",
   "kraj": "GB",
@@ -253,5 +240,17 @@
   "url": "https://www.jaea.go.jp/saiyou/",
   "wzorzec": "jaea\\.go\\.jp/saiyou/career/\\d+/?$",
   "id": "/career/(\\d+)"
+ },
+ {
+  "klucz": "seas",
+  "pracodawca": "Slovenské elektrárne (Mochovce, Bohunice)",
+  "kraj": "SK",
+  "sektor": "eks",
+  "typ": "linki",
+  "url": "https://kariera.seas.sk/pracovna-ponuka-sitemap.xml",
+  "wzorzec": "kariera\\.seas\\.sk/pracovna-ponuka/[a-z0-9-]+/?$",
+  "id": "/pracovna-ponuka/([a-z0-9-]+)",
+  "uwaga": "07.12.2026: lista z mapy strony XML (strona ofert ładowana skryptem)",
+  "filtr": "jadrowy"
  }
 ]
