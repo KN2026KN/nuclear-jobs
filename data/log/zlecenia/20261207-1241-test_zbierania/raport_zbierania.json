@@ -1,0 +1,27 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_seas": {
+  "ok": true,
+  "n": [
+   53,
+   17
+  ],
+  "s": 42,
+  "od_startu": 42
+ },
+ "pr_jaea": {
+  "ok": true,
+  "n": [
+   5,
+   5
+  ],
+  "s": 9,
+  "od_startu": 51
+ }
+}
