@@ -1,0 +1,17 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 93 | część 0/3 | tylko -
+  mvm_paks (HU): dno | do roku 2000 | lat w tym przebiegu 27 | jądrowych razem 4 | 1355 s
+  nasa_ar (AR): dno | do roku 2002 | lat w tym przebiegu 11 | jądrowych razem 0 | 391 s
+  pej (PL): dno | do roku 2025 | lat w tym przebiegu 2 | jądrowych razem 0 | 224 s
+  westinghouse_electric_sweden (US): dno | do roku 2004 | lat w tym przebiegu 8 | jądrowych razem 15245 | 442 s
+  paks2_hu (HU): w toku | do roku 2026 | lat w tym przebiegu 1 | jądrowych razem 82 | 523 s
+  kazatomprom (KZ): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 61 s
+  fennovoima (FI): dno | do roku 2007 | lat w tym przebiegu 13 | jądrowych razem 8 | 661 s
+  hinkley_jobs (GB): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 388 | 1505 s
+  amentum (GB): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 684 | 24 s
+  enbw_kernkraft (DE): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 312 | 640 s
+  dominion_energy (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 4822 | 1520 s
+  ge_vernova_hitachi_nuclear_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 16266 | 1505 s
+  fluor (US): błąd archiwum | do roku 2006 | lat w tym przebiegu 3 | jądrowych razem 714 | 1468 s | błąd HTTP 504
+  nextera_energy (US): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 904 | 876 s | błąd HTTP 503
+  tecnatom (ES): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 1020 s | błąd HTTP 503
+archiwum: celów 260 | przerobionych lat 65 | ruszonych celów 15 | statusy {'dno': 196, 'w toku': 24, 'błąd archiwum': 15, 'duplikat': 16, 'brak w archiwum': 4} | czas 12221 s

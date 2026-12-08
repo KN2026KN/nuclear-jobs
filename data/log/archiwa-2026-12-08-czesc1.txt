@@ -1,0 +1,23 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 89 | część 1/3 | tylko -
+  nppa_eg (EG): błąd archiwum | do roku 2025 | lat w tym przebiegu 2 | jądrowych razem 0 | 767 s | błąd HTTP 503
+  ujv_cz (CZ): dno | do roku 2001 | lat w tym przebiegu 12 | jądrowych razem 0 | 1280 s
+  rosatom_ru (RU): w toku | do roku 2022 | lat w tym przebiegu 5 | jądrowych razem 49 | 1500 s
+  cea (FR): błąd archiwum | do roku 2016 | lat w tym przebiegu 0 | jądrowych razem 288 | 938 s | błąd HTTP 504
+  jaea_jp: błąd archiwum (HTTP 503)
+  edf_careers_uk (GB): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 142 | 1506 s
+  pracuj_pej (PL): dno | do roku 2023 | lat w tym przebiegu 4 | jądrowych razem 0 | 866 s
+  paa_kariera (PL): błąd archiwum | do roku 2023 | lat w tym przebiegu 4 | jądrowych razem 0 | 931 s | błąd HTTP 503
+  kprm_nabory_paa (PL): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 1510 s
+  bechtel (US): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 21948 | 1502 s
+  enec_ae (AE): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 60 | 718 s | błąd HTTP 503
+  nawah (AE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 300 | 593 s | błąd HTTP 503
+  cgn_cn (CN): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 4 | 281 s
+  snpi_cn (CN): dno | do roku 2000 | lat w tym przebiegu 14 | jądrowych razem 0 | 683 s
+  khnp_kr (KR): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 32 | 122 s
+  seas_sk (SK): w toku | do roku 2013 | lat w tym przebiegu 0 | jądrowych razem 37 | 79 s
+  aem_group (RU): dno | do roku 2010 | lat w tym przebiegu 3 | jądrowych razem 10 | 485 s
+  uzatom (UZ): dno | do roku 2018 | lat w tym przebiegu 7 | jądrowych razem 0 | 379 s
+  atkinsr_alis (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 11158 | 1609 s
+  jacobs (GB): błąd archiwum | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 60 | 1057 s | błąd HTTP 503
+  aecom (GB): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 93 | 858 s | błąd HTTP 503
+archiwum: celów 260 | przerobionych lat 51 | ruszonych celów 21 | statusy {'dno': 197, 'błąd archiwum': 17, 'w toku': 26, 'duplikat': 16, 'brak w archiwum': 4} | czas 18393 s
