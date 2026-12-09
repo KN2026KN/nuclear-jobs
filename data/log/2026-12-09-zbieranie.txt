@@ -1,0 +1,73 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pej {'ok': True, 'n': (8, 8), 's': 41, 'od_startu': 41}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 43}
+pracuj {'ok': True, 'n': 19, 's': 31, 'od_startu': 74}
+ncbj {'ok': True, 'n': 7, 's': 14, 'od_startu': 88}
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 89}
+kprm: 293 na liście, 0 w terminie
+kprm: brak otwartych naborów - źródło działa
+kprm {'ok': True, 'n': (0, 0), 's': 122, 'od_startu': 211}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 212}
+lista kznpp: 4 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (4, 0), 's': 2, 'od_startu': 215}
+lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
+lista snn: 62 ofert, stron 8, 16 s, pełna: True
+snn {'ok': True, 'n': (62, 0), 's': 16, 'od_startu': 231}
+szc {'ok': True, 'n': (16, 1), 's': 4, 'od_startu': 235}
+hpc {'ok': True, 'n': (207, 9), 's': 33, 'od_startu': 268}
+iter {'ok': True, 'n': (27, 0), 's': 4, 'od_startu': 273}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 274}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1387710", "contestNo": "2026/0526 (218999)", "column": ["Analytical Chemist (Terrestrial Environment Laboratory)(P3)", "[\"Austria-Lower Austria-Seibersdorf-IAEA Laboratories in Seibersdorf\"]", "2027-01-05, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 20}
+iaea {'ok': True, 'n': (19, 2), 's': 4, 'od_startu': 277}
+lista edfuk: 25 ofert, stron 4, 6 s, pełna: True
+edfuk {'ok': True, 'n': (25, 3), 's': 11, 'od_startu': 288}
+fortum {'ok': True, 'n': (13, 1), 's': 6, 'od_startu': 294}
+lista orano: 399 ofert, stron 68, 188 s, pełna: True
+orano {'ok': True, 'n': (399, 67), 's': 370, 'od_startu': 664}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 574
+edf_rss: z poprzednich nocy 182, sprawdzone 82, wycofane 100; razem 656
+edf_rss {'ok': True, 'n': (656, 656), 's': 565, 'od_startu': 1229}
+lista: limit czasu pr_anav
+lista pr_anav: 0 ofert, stron 1, 0 s, pełna: False
+pr_anav {'ok': False, 'err': 'ANAV (Ascó, Vandellós): pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_gns
+lista pr_gns: 0 ofert, stron 1, 0 s, pełna: False
+pr_gns {'ok': False, 'err': 'GNS Gesellschaft für Nuklear-Service: pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_blykalla
+lista pr_blykalla: 0 ofert, stron 1, 0 s, pełna: False
+pr_blykalla {'ok': False, 'err': 'Blykalla: pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_endel
+lista pr_endel: 0 ofert, stron 1, 0 s, pełna: False
+pr_endel {'ok': False, 'err': 'Altrad Endel: pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_axpo
+lista pr_axpo: 0 ofert, stron 1, 0 s, pełna: False
+pr_axpo {'ok': False, 'err': 'Axpo (Beznau, Leibstadt): pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_psi
+lista pr_psi: 0 ofert, stron 1, 0 s, pełna: False
+pr_psi {'ok': False, 'err': 'Paul Scherrer Institut (PSI): pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_egis
+lista pr_egis: 0 ofert, stron 1, 0 s, pełna: False
+pr_egis {'ok': False, 'err': 'Egis: pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_nda
+lista pr_nda: 0 ofert, stron 1, 0 s, pełna: False
+pr_nda {'ok': False, 'err': 'NDA group (Sellafield, NRS, NWS, NTS): pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_ukaea
+lista pr_ukaea: 0 ofert, stron 1, 0 s, pełna: False
+pr_ukaea {'ok': False, 'err': 'UK Atomic Energy Authority (UKAEA): pusta lista', 's': 0, 'od_startu': 1229}
+lista: limit czasu pr_sellafield
+lista pr_sellafield: 0 ofert, stron 1, 0 s, pełna: False
+pr_sellafield {'ok': False, 'err': 'Sellafield Ltd: pusta lista', 's': 0, 'od_startu': 1229}
+pr_enec {'ok': True, 'n': (55, 0), 's': 5, 'od_startu': 1234}
+lista: limit czasu pr_jaea
+lista pr_jaea: 0 ofert, stron 1, 0 s, pełna: False
+pr_jaea {'ok': False, 'err': 'Japan Atomic Energy Agency (JAEA): pusta lista', 's': 0, 'od_startu': 1234}
+lista: limit czasu pr_seas
+lista pr_seas: 0 ofert, stron 1, 0 s, pełna: False
+pr_seas {'ok': False, 'err': 'Slovenské elektrárne (Mochovce, Bohunice): pusta lista', 's': 0, 'od_startu': 1234}
+lista: limit czasu pr_gsz_belaes
+lista pr_gsz_belaes: 0 ofert, stron 1, 0 s, pełna: False
+pr_gsz_belaes {'ok': False, 'err': 'ГП «Белорусская АЭС» (gsz.gov.by): pusta lista', 's': 0, 'od_startu': 1234}
+bechtel {'ok': True, 'n': (1231, 119, 0), 's': 191, 'od_startu': 1425}
