@@ -1,12 +1,11 @@
 archiwum: start | celów 260 | duplikatów 16 | w tej części 62 | część 2/3 | tylko -
-  rosenergoatom (RU): w toku | do roku 2023 | lat w tym przebiegu 4 | jądrowych razem 1 | 1555 s
-  ase_ec (RU): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 367 s
-  titan2 (RU): dno | do roku 2007 | lat w tym przebiegu 20 | jądrowych razem 13 | 1272 s
-  ncbj_praca (PL): błąd archiwum | do roku 2018 | lat w tym przebiegu 9 | jądrowych razem 110 | 1552 s
-  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 883 s | błąd HTTP 503
-  npcil_careers (IN): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 23 | 275 s
-  greenatom (RU): w toku | do roku 2013 | lat w tym przebiegu 5 | jądrowych razem 0 | 1531 s
-  babcock_international (GB): w toku | do roku 2020 | lat w tym przebiegu 0 | jądrowych razem 18363 | 723 s
-  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 1395 s | błąd HTTP 504
-  capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 888 s | błąd HTTP 503
-archiwum: celów 260 | przerobionych lat 38 | ruszonych celów 10 | statusy {'dno': 193, 'w toku': 31, 'duplikat': 16, 'błąd archiwum': 11, 'brak w archiwum': 4} | czas 10446 s
+  ncbj_praca (PL): dno | do roku 2011 | lat w tym przebiegu 7 | jądrowych razem 110 | 562 s
+  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 992 s | błąd HTTP 504
+  npcil_careers (IN): w toku | do roku 2024 | lat w tym przebiegu 2 | jądrowych razem 149 | 1507 s
+  rosenergoatom (RU): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 1 | 766 s | błąd HTTP 503
+  ase_ec (RU): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 79 s
+  greenatom (RU): dno | do roku 2011 | lat w tym przebiegu 2 | jądrowych razem 0 | 68 s
+  babcock_international (GB): w toku | do roku 2020 | lat w tym przebiegu 0 | jądrowych razem 18363 | 28 s
+  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 873 s | błąd HTTP 504
+  capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 992 s | błąd HTTP 504
+archiwum: celów 260 | przerobionych lat 11 | ruszonych celów 9 | statusy {'dno': 204, 'błąd archiwum': 14, 'w toku': 22, 'duplikat': 16, 'brak w archiwum': 4} | czas 5872 s
