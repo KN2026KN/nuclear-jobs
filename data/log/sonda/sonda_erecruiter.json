@@ -12,18 +12,19 @@
   ],
   "listy": [
    {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=49541f19e9cf4325aac26057dd89e0fe",
+    "u": "https://skk.erecruiter.pl/Code.ashx?cfg=49541f19e9cf4325aac26057dd89e0fe",
     "status": 200,
     "ofert": 0,
     "tytuly": [],
-    "bajty": 1079
-   },
-   {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=49541f19e9cf4325aac26057dd89e0fe&pageSize=100",
-    "status": 200,
-    "ofert": 0,
-    "tytuly": [],
-    "bajty": 1079
+    "bajty": 1892,
+    "adresy": [
+     "https://skk.erecruiter.pl/",
+     "https://skk.erecruiter.pl/ErrorLogger.ashx",
+     "https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js",
+     "https://skk.erecruiter.pl/css/49541f19e9cf4325aac26057dd89e0fe/offerslist.css",
+     "https://skk.erecruiter.pl/tools.js"
+    ],
+    "poczatek": "var skk_js_error_hanlder = 'https://skk.erecruiter.pl/ErrorLogger.ashx';function skk_load_external_files_49541f19e9cf4325aac26057dd89e0fe() {if (typeof jQuery == 'undefined') { skk_load_script_file('https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js', skk_load_tools_49541f19e9cf4325aac26057dd89e"
    }
   ]
  },
@@ -45,18 +46,19 @@
   ],
   "listy": [
    {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=e462c441bc9f465084ae3da7dcf50d96",
+    "u": "https://skk.erecruiter.pl/Code.ashx?cfg=e462c441bc9f465084ae3da7dcf50d96",
     "status": 200,
     "ofert": 0,
     "tytuly": [],
-    "bajty": 1079
-   },
-   {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=e462c441bc9f465084ae3da7dcf50d96&pageSize=100",
-    "status": 200,
-    "ofert": 0,
-    "tytuly": [],
-    "bajty": 1079
+    "bajty": 1892,
+    "adresy": [
+     "https://skk.erecruiter.pl/",
+     "https://skk.erecruiter.pl/ErrorLogger.ashx",
+     "https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js",
+     "https://skk.erecruiter.pl/css/e462c441bc9f465084ae3da7dcf50d96/offerslist.css",
+     "https://skk.erecruiter.pl/tools.js"
+    ],
+    "poczatek": "var skk_js_error_hanlder = 'https://skk.erecruiter.pl/ErrorLogger.ashx';function skk_load_external_files_e462c441bc9f465084ae3da7dcf50d96() {if (typeof jQuery == 'undefined') { skk_load_script_file('https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js', skk_load_tools_e462c441bc9f465084ae3da7dcf50"
    }
   ]
  },
@@ -98,18 +100,19 @@
   ],
   "listy": [
    {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=54109c85031842b88dbda6dfdc10cf21",
+    "u": "https://skk.erecruiter.pl/Code.ashx?cfg=54109c85031842b88dbda6dfdc10cf21",
     "status": 200,
     "ofert": 0,
     "tytuly": [],
-    "bajty": 1079
-   },
-   {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=54109c85031842b88dbda6dfdc10cf21&pageSize=100",
-    "status": 200,
-    "ofert": 0,
-    "tytuly": [],
-    "bajty": 1079
+    "bajty": 1892,
+    "adresy": [
+     "https://skk.erecruiter.pl/",
+     "https://skk.erecruiter.pl/ErrorLogger.ashx",
+     "https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js",
+     "https://skk.erecruiter.pl/css/54109c85031842b88dbda6dfdc10cf21/offerslist.css",
+     "https://skk.erecruiter.pl/tools.js"
+    ],
+    "poczatek": "var skk_js_error_hanlder = 'https://skk.erecruiter.pl/ErrorLogger.ashx';function skk_load_external_files_54109c85031842b88dbda6dfdc10cf21() {if (typeof jQuery == 'undefined') { skk_load_script_file('https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js', skk_load_tools_54109c85031842b88dbda6dfdc10c"
    }
   ]
  },
@@ -124,24 +127,29 @@
   ],
   "listy": [
    {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=7198d6af3de746638a0d059b1bda452b",
+    "u": "https://skk.erecruiter.pl/Code.ashx?cfg=7198d6af3de746638a0d059b1bda452b",
     "status": 200,
     "ofert": 0,
     "tytuly": [],
-    "bajty": 1079
-   },
-   {
-    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=7198d6af3de746638a0d059b1bda452b&pageSize=100",
-    "status": 200,
-    "ofert": 0,
-    "tytuly": [],
-    "bajty": 1079
+    "bajty": 1892,
+    "adresy": [
+     "https://skk.erecruiter.pl/",
+     "https://skk.erecruiter.pl/ErrorLogger.ashx",
+     "https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js",
+     "https://skk.erecruiter.pl/css/7198d6af3de746638a0d059b1bda452b/offerslist.css",
+     "https://skk.erecruiter.pl/tools.js"
+    ],
+    "poczatek": "var skk_js_error_hanlder = 'https://skk.erecruiter.pl/ErrorLogger.ashx';function skk_load_external_files_7198d6af3de746638a0d059b1bda452b() {if (typeof jQuery == 'undefined') { skk_load_script_file('https://skk.erecruiter.pl/_scripts/jquery-3.7.1.min.js', skk_load_tools_7198d6af3de746638a0d059b1bda4"
    }
   ]
  },
  "mostostal_waw": {
   "url": "https://www.mostostal.waw.pl/kariera/oferty-pracy",
-  "err": "HTTPSConnectionPool(host='www.mostostal.waw.pl', port=443): Max retries exceeded with url: /kariera/oferty-pracy (Caused"
+  "status": 200,
+  "cfg": [],
+  "skrypty": [
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=7316815e7c174b7886c4354e8807f69a"
+  ]
  },
  "polimex": {
   "url": "https://www.polimex-mostostal.pl/kariera",
