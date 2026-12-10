@@ -1,0 +1,7 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista pr_pxinfra: 10 ofert, stron 1, 0 s, pełna: True
+pr_pxinfra {'ok': True, 'n': (10, 10), 's': 13, 'od_startu': 13}
+lista pr_budimex: 12 ofert, stron 1, 1 s, pełna: True
+pr_budimex {'ok': True, 'n': (12, 12), 's': 16, 'od_startu': 29}
+PLIK kp_sw_pr_budimex_202612102116.json lista 12 tresci 12 miejsca [('', 12)]
+PLIK kp_sw_pr_pxinfra_202612102116.json lista 10 tresci 10 miejsca [('', 10)]
