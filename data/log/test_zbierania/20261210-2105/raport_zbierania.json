@@ -1,0 +1,20 @@
+{
+ "_rotacja": {
+  "noc": 0,
+  "pominiete": [
+   "orano"
+  ]
+ },
+ "terrapower": {
+  "ok": false,
+  "err": "'terrapower'",
+  "s": 0,
+  "od_startu": 0
+ },
+ "nuscale": {
+  "ok": false,
+  "err": "'nuscale'",
+  "s": 0,
+  "od_startu": 0
+ }
+}

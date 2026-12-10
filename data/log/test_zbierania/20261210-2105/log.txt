@@ -1,0 +1,3 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+terrapower {'ok': False, 'err': "'terrapower'", 's': 0, 'od_startu': 0}
+nuscale {'ok': False, 'err': "'nuscale'", 's': 0, 'od_startu': 0}
