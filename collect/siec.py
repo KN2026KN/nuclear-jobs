@@ -40,7 +40,7 @@ def zapisz_znane(zrodlo, d, aktualne=None):
 
 # --- budżet czasu pełnych treści: każde źródło ma swój limit (s), a cała noc - limit od startu robota (KP_LIMIT_NOCY, s) ---
 START = time.time()
-LIMIT_NOCY = float(os.environ.get('KP_LIMIT_NOCY', 1080))   # 18 min na treści; listy do 20 min; reszta workflow - do 30 min
+LIMIT_NOCY = float(os.environ.get('KP_LIMIT_NOCY', 2700))   # 10.12.2026: repo publiczne (minuty bez limitu) - 45 min na treści; listy do 50 min (było 18/20 min: od 07.12 Westinghouse i część pr_* nie mieściły się po dodaniu edf_rss)
 
 def czas_ok(start_zrodla, limit_zrodla):
     return (time.time() - start_zrodla) < limit_zrodla and (time.time() - START) < LIMIT_NOCY

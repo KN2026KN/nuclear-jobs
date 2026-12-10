@@ -54,7 +54,7 @@ jobs:
           echo "DAY=$DAY" >> $GITHUB_ENV
           mkdir -p data/log data/dzien
           echo "START=$(date +%s)" >> $GITHUB_ENV
-          timeout 1440 python3 -u collect/collect.py raw/$DAY 2>&1 | tee data/log/$DAY-zbieranie.txt
+          timeout 3600 python3 -u collect/collect.py raw/$DAY 2>&1 | tee data/log/$DAY-zbieranie.txt
           cd raw/$DAY && for f in kp_bechtel_*.json kp_wec_*.json kp_pej_2*.txt kp_pracuj_*.json kp_ncbj_*.json kp_sw_*.json; do [ -f "$f" ] && gzip -f "$f"; done; cd ../..
           python3 kod/bez_kontaktow.py raw/$DAY   # repozytorium publiczne: bez e-maili i telefonów rekruterów
       - name: Odbudowa bazy i podsumowanie dnia

@@ -65,7 +65,7 @@ LIMIT_LISTY = 240   # s na listę jednego źródła
 def stronicuj(szablon, wzorzec, idrx, maks_stron, start=1, krok=1, zrodlo=None):
     wszystkie = {}; p = start; pelna = False; t0 = time.time()
     for n in range(maks_stron):
-        if time.time() - t0 > LIMIT_LISTY or time.time() - START > 1200: print('lista: limit czasu', zrodlo); break
+        if time.time() - t0 > LIMIT_LISTY or time.time() - START > 3000: print('lista: limit czasu', zrodlo); break
         try: L, _h = linki(szablon.format(p=p), wzorzec, idrx)
         except Exception as e:
             print('lista', szablon.format(p=p), str(e)[:120])
