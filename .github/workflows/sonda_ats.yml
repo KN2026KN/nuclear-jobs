@@ -1,0 +1,20 @@
+name: Sonda API systemów rekrutacyjnych (tylko liczby ofert)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['narzedzia/sonda_ats.py', 'narzedzia/sonda_ats_extra.json', '.github/workflows/sonda_ats.yml']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q requests && mkdir -p data/log/sonda && python3 -u narzedzia/sonda_ats.py
+      - if: always()
+        run: |
+          git config user.name keura-robot; git config user.email keura-robot@users.noreply.github.com
+          git add data/log/sonda/sonda_ats.json; git commit -qm "Sonda API ATS $(date +%F)" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

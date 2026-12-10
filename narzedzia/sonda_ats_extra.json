@@ -1,0 +1,14 @@
+[
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "TerraPower", "ats": {"greenhouse": ["terrapower"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "Kairos Power", "ats": {"greenhouse": ["kairospower"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "Oklo", "ats": {"greenhouse": ["oklo"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "The Nuclear Company", "ats": {"greenhouse": ["thenuclearcompany"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "General Matter", "ats": {"greenhouse": ["generalmatter"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "Last Energy", "ats": {"lever": ["lastenergy"]}},
+ {"kraj": "US", "kategoria": "fuzja", "nazwa": "Commonwealth Fusion Systems", "ats": {"lever": ["cfsenergy", "commonwealthfusionsystems"]}},
+ {"kraj": "FR", "kategoria": "dostawca", "nazwa": "TechnicAtome", "ats": {"smartrecruiters": ["TechnicAtome", "Technicatome"]}},
+ {"kraj": "FR", "kategoria": "inzynieria", "nazwa": "Assystem", "ats": {"smartrecruiters": ["Assystem"]}},
+ {"kraj": "GB", "kategoria": "dostawca", "nazwa": "Boccard", "ats": {"smartrecruiters": ["Boccard"]}},
+ {"kraj": "US", "kategoria": "dostawca", "nazwa": "Holtec International", "ats": {"sf": ["holtec.jobs.hr.cloud.sap"]}},
+ {"kraj": "CH", "kategoria": "operator", "nazwa": "Kernkraftwerk Gösgen", "ats": {"sf": ["kkg.jobs.hr.cloud.sap"]}}
+]
