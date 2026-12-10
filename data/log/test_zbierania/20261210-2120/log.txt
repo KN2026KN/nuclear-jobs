@@ -1,0 +1,14 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista pr_udt: 0 ofert, stron 1, 1 s, pełna: True
+pr_udt {'ok': False, 'err': 'Urząd Dozoru Technicznego (UDT): pusta lista', 's': 1, 'od_startu': 1}
+lista pr_doraco: 0 ofert, stron 1, 1 s, pełna: True
+pr_doraco {'ok': False, 'err': 'DORACO: pusta lista', 's': 1, 'od_startu': 2}
+lista pr_famak: 0 ofert, stron 1, 1 s, pełna: True
+pr_famak {'ok': False, 'err': 'FAMAK: pusta lista', 's': 1, 'od_startu': 3}
+druga próba po 90 s: ['pr_udt', 'pr_doraco', 'pr_famak']
+lista pr_udt: 0 ofert, stron 1, 0 s, pełna: True
+pr_udt {'ok': False, 'err': 'Urząd Dozoru Technicznego (UDT): pusta lista', 'druga_proba': True, 's': 0, 'od_startu': 93}
+lista pr_doraco: 0 ofert, stron 1, 1 s, pełna: True
+pr_doraco {'ok': False, 'err': 'DORACO: pusta lista', 'druga_proba': True, 's': 1, 'od_startu': 95}
+lista pr_famak: 0 ofert, stron 1, 1 s, pełna: True
+pr_famak {'ok': False, 'err': 'FAMAK: pusta lista', 'druga_proba': True, 's': 1, 'od_startu': 96}

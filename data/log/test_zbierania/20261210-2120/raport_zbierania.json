@@ -1,0 +1,29 @@
+{
+ "_rotacja": {
+  "noc": 0,
+  "pominiete": [
+   "orano"
+  ]
+ },
+ "pr_udt": {
+  "ok": false,
+  "err": "Urząd Dozoru Technicznego (UDT): pusta lista",
+  "druga_proba": true,
+  "s": 0,
+  "od_startu": 93
+ },
+ "pr_doraco": {
+  "ok": false,
+  "err": "DORACO: pusta lista",
+  "druga_proba": true,
+  "s": 1,
+  "od_startu": 95
+ },
+ "pr_famak": {
+  "ok": false,
+  "err": "FAMAK: pusta lista",
+  "druga_proba": true,
+  "s": 1,
+  "od_startu": 96
+ }
+}
