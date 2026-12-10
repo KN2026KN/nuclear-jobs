@@ -1,0 +1,6 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_terrapower {'ok': True, 'n': (106, 106), 's': 0, 'od_startu': 0}
+lista pr_nuscale: 24 ofert, stron 1, 1 s, pełna: True
+pr_nuscale {'ok': True, 'n': (24, 24), 's': 34, 'od_startu': 34}
+PLIK kp_sw_pr_nuscale_202612102107.json lista 24 tresci 24 miejsca [('', 24)]
+PLIK kp_sw_pr_terrapower_202612102107.json lista 106 tresci 106 miejsca [('Bellevue, WA', 32), ('Bellevue, Washington, Uni', 27), ('Everett, WA', 12), ('Remote', 4)]
