@@ -90,6 +90,26 @@ DOP = {
 }
 REGULY = [(n, re.compile(rx.pattern + ('|' + '|'.join(DOP[n]) if n in DOP else ''), re.I)) for n, rx in REGULY]
 
+# 10.12.2026: uzupełnienia z przeglądu 133 ofert „Inne” (Sizewell C/HPC, Orano, EDF, ITER, Vattenfall, Kozłoduj, Bechtel)
+DOP2 = {
+    'Staże i praktyki': [r'^\s*INT\.\d', r'lopputyö'],
+    'Ochrona fizyczna': [r'\bGSOC\b', r'security operations', r'access authori[sz]ation', r'personnel security'],
+    'IT i cyberbezpieczeństwo': [r'offensive security', r'threat intelligence', r'vulnerability', r'\bdata (team|management|platform)', r'donnée', r'géomati', r'business technology', r'generative ai'],
+    'Bezpieczeństwo jądrowe i ochrona radiologiczna': [r'emergency prepar', r'beredskap', r'radiofysik'],
+    'Jakość (QA/QC)': [r'inspect(eur|rice)', r'ressuage', r'responsable contrôle', r'compliance lead', r'\bESPN\b', r'\bDESP\b', r'инспектор'],
+    'BHP i środowisko': [r'fire ?watch', r'QSSER', r'hygienist', r'carbon advis', r'countryside', r'water management', r'[ée]co-?conception', r'[ée]conomie circulaire', r'здравословни', r'autorisations de travail'],
+    'Zarządzanie projektem': [r'package (manag|co-?ordinat)', r'pilote de (contrat|séquence|projets?)', r'pilote d.affaires', r'chef\W{0,3}(fe)?\W{0,2} de (projet|groupe)', r'charg[ée]\W?e? d.affaire', r'responsable d.offres', r'business excellence', r'cockpit performance', r'performance (manag|lead)', r'cost manag', r'contr[ôo]leur (de|des) co[uû]ts', r'project supervis', r'mobilisation manag', r'unité opérationnelle'],
+    'Zakupy i łańcuch dostaw': [r'supplier manag', r'material handl', r'stock ?handl', r'storeroom', r'traffic manag'],
+    'Prawo i regulacje': [],
+    'HR i szkolenia': [r'relations sociales'],
+    'Finanse i administracja': [r'contr[ôo]leur de gestion', r'fiscalit', r'insurance', r'business control', r'invoice', r'catering', r'kitchen', r'cleaner', r'support services', r'services généraux', r'community relations', r'social impact', r'social m[ée]dia', r'value for money'],
+    'Badania i rozwój': [r'mesures physiques'],
+    'Budowa i montaż': [r'chargehand', r'slinger', r'signaller', r'lifting', r'crane', r'working supervisor', r'electrical supervisor', r'FF&E', r'cordiste', r'execution supervis', r'plant manager', r'déconstruction'],
+    'Eksploatacja i utrzymanie ruchu': [r'operative', r'processoperatör', r'essais', r'agent\w* d.intervention', r'dieseliste', r'frigoriste', r'стругар', r'монт[ьъ]?[oо]р', r'millwright', r'shop helper', r'pre-ops', r'technicus', r'entsorgung', r'atelier', r'responsable de site', r'chef de l.établissement', r'tester'],
+    'Inżynieria i projektowanie': [r'експерт', r'mechanical lead', r'\bISI\b', r'lead process', r'responsable technique', r'r[ée]f[ée]rent technique', r'industrialisation', r'technical capability', r'ligne de produits', r'synoptique', r'train control'],
+}
+REGULY = [(n, re.compile(rx.pattern + ('|' + '|'.join(DOP2[n]) if DOP2.get(n) else ''), re.I)) for n, rx in REGULY]
+
 KATEGORIE = [   # kategoria / dział ze źródła (np. Bechtel, SuccessFactors) - gdy tytuł nic nie powiedział
     (r'project controls|project management', 'Zarządzanie projektem'), (r'supply chain|procurement|contracts', 'Zakupy i łańcuch dostaw'),
     (r'human resources|\bHR\b|training', 'HR i szkolenia'), (r'legal', 'Prawo i regulacje'), (r'environmental|safety & health|\bHSE\b|\bEHS\b', 'BHP i środowisko'),

@@ -386,7 +386,8 @@ def _tytul_awaryjny(url, text):
         if 8 <= len(l) <= 100 and not ZLY_H1.search(l) and not re.search(r'[.!?:]$', l) and re.search(r'[A-Za-zÀ-žА-я]{4,}', l): return l
     return ''
 
-ZLY_H1 = re.compile(r'^\s*(обяви за работа|bewirb dich jetzt|zum stellenangebot|jetzt bewerben|initiativbewerbung|ogłoszenie|job offers?|careers?|vacancies|offres d.emploi|stellenangebote|apply now|search & apply|expression of interest.*|are you interested in .*)\s*$', re.I)
+TESTOWA = re.compile(r'(^|\s-\s)(test\s*\d*|dummy|do not apply|nie aplikować)\s*$', re.I)
+ZLY_H1 = re.compile(r'^\s*(обяви за работа|bewirb dich jetzt|zum stellenangebot|jetzt bewerben|initiativbewerbung|ogłoszenie|job offers?|careers?|vacancies|offres d.emploi|stellenangebote|apply now|search & apply|expression of interest.*|are you interested in .*|wir suchen immer verstärkung.*)\s*$', re.I)
 
 def parse_swiat(path, pam=None):
     from kp_jadro import jadrowa
@@ -418,6 +419,7 @@ def parse_swiat(path, pam=None):
         if ZLY_H1.search(tytul or ''): tytul = _tytul_awaryjny(it.get('url') or '', text) or tytul   # 15.11.2026: gdy i lista ma śmieciowy tytuł
         tytul = re.sub(r'\s+', ' ', napraw_kodowanie(tytul)).strip()[:200]
         tytul = re.sub(r'^(?:Apply (?:now )?for|Apply:)\s+', '', tytul, flags=re.I) or tytul   # 01.12.2026: Sellafield - tekst linku „Apply for …”
+        if TESTOWA.search(tytul): continue   # 10.12.2026: ogłoszenia testowe pracodawcy („Majo - Test 2”)
         prac = it.get('pracodawca') or d.get('pracodawca') or ''
         if d.get('filtr') == 'jadrowy' or (d.get('filtr') == 'kprm' and 'Atomistyki' not in prac):
             _meta = tr.get('meta') or {}

@@ -55,6 +55,25 @@ ZAWODY = [
     ('specjalista', 'Specjalista / analityk (inne)', 'Specialist / analyst (other)', _R(r'specialist', r'specjalist', r'analyst', r'analityk', r'expert', r'ekspert', r'spécialiste', r'consultant', r'konsultant', r'специалист', r'аналитик', r'advisor', r'adviser', r'doradca')),
 ]
 
+# 10.12.2026: uzupełnienia z przeglądu 108 tytułów „inne” (FR, GB, US, BG, SE) - dopisywane do wzorców, kolejność bez zmian
+_DOP = {
+    'ndt': [r'ressuage'], 'inspektor_qc': [r'inspect(eur|rice)', r'инспектор'], 'qa': [r'\bESPN\b', r'\bDESP\b', r'compliance lead'],
+    'bezp_jadrowe': [r'emergency prepar', r'beredskap'], 'odpady': [r'déconstruction', r'entsorgung', r'jätehuolto'],
+    'elektryk': [r'електр'], 'mechanik': [r'dieseliste', r'frigoriste', r'climatisation', r'\bHVAC\b', r'турбин', r'арматур'],
+    'inzynier_spawalnik': [r'soudage'], 'monter': [r'millwright', r'machining', r'стругар', r'монт[ьъ]?[oо]р', r'chaudronn', r'lagger'],
+    'operator_maszyn': [r'slinger', r'signaller', r'lifting', r'crane'], 'planista': [r'co[uû]ts', r'estimat', r'\bPMO\b', r'scheduling', r'cost manag'],
+    'kierownik_projektu': [r'charg[ée]\W?e? d.affaire', r'chef\W{0,3}(fe)?\W{0,2} de projet', r'pilote d.affaires', r'delivery lead', r'package (manag|co-?ordinat)', r'pilote de séquence'],
+    'zakupy': [r'pilote de contrat'], 'lancuch_dostaw': [r'material handl', r'stock ?handl', r'storeroom', r'transport'],
+    'bhp': [r'médecin', r'occupational hygien', r'hygienist', r'QSSER', r'fire ?watch', r'здравословни'],
+    'it': [r'offensive security', r'vulnerability', r'\bGSOC\b', r'\bdata\b', r'donnée', r'digital', r'géomati', r'business technology', r'generative ai'],
+    'ochrona_fizyczna': [r'access authori[sz]ation', r'personnel security', r'security operations'],
+    'finanse': [r'invoice', r'business control', r'contr[ôo]leur de gestion'], 'hr': [r'formation'],
+    'administracja': [r'catering', r'kitchen', r'cleaner', r'utility worker', r'shop helper'],
+    'staz': [r'^\s*INT\.\d', r'lopputyö'], 'naukowiec': [r'simulat', r'neutronics', r'réflectométrie', r'caractérisation'],
+    'operator_reaktora': [r'processoperatör', r'nuclear operations'],
+}
+ZAWODY = [(k, pl, en, re.compile(rx.pattern + '|' + '|'.join(_DOP[k]), re.I) if k in _DOP else rx) for k, pl, en, rx in ZAWODY]
+
 import unicodedata
 def _norm(x):
     x = unicodedata.normalize('NFD', (x or '').lower().replace('ё', 'е'))
