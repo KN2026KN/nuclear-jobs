@@ -118,3 +118,11 @@ Wszystko poniżej: tylko_analiza (w bazie, nigdy na stronie).
 
 Pracodawcy Rosatomu w archiwum hh.ru (strony pracodawcy): ASE / Dywizja Inżynieryjna 72 oferty (69 z kwotą, 2008 - 2024), Atomenergoprojekt 31 (16), Goskorporacja Rosatom 89 (8), Rosatom Serwis 3 (0), Titan-2 błąd CDX.
 Wyszukiwania z employer_id: ASE, Atomenergoprojekt i Goskorporacja to te same 10 kopii (jedno wyszukiwanie z kilkoma employer_id) - 101 ofert, 28 z kwotą; liczyć raz.
+
+## 10.12.2026 - noc: limity czasu, nowe API, klasyfikacja „Inne”
+- Przyczyna braku Westinghouse/OPG/8 źródeł pr_* od 06.12: limit nocy 1080 s i `timeout 1440` z czasów repo prywatnego; po dodaniu `edf_rss` (~10 min) ostatnie źródła się nie mieściły. Teraz: `KP_LIMIT_NOCY` 2700 s, lista do 3000 s, druga próba do 3300 s, `timeout 3600` (zadanie 120 min). Druga próba także po błędach połączenia.
+- Nowe typy konfiguracji: `greenhouse` (boards-api.greenhouse.io, jedno zapytanie z treścią) i `lever` (api.lever.co v0).
+- Podłączone (test 10.12.2026): Kairos 86, Oklo 49, The Nuclear Company 56, General Matter 145, TerraPower 106 (Greenhouse); Last Energy 24, Commonwealth Fusion Systems 139 (Lever); TechnicAtome 60, Boccard 77, Assystem 1015 (SmartRecruiters, dwa ostatnie z filtrem jądrowym); NuScale 24 (Jobvite, lista HTML); Polimex Infrastruktura 10 i Budimex 12 (linki eRecruiter, filtr jądrowy).
+- Nie działa: Workday z runnera GitHub (HTTP 429/422 dla Amentum, AWE, Duke, X-energy, GE Vernova, Curtiss-Wright, Bruce Power, Vistra, Energy Northwest, Arabelle) - blokada po stronie Workday, nie obchodzimy; Holtec (SF 401); UDT, DORACO, FAMAK (widżet eRecruiter `GetHtml.ashx` bez parametrów zwraca pustą listę, wyłączone); TF Kable (tylko formularze).
+- Test zbierania nie zapisuje już surowych plików `kp_*` w repo publicznym (tylko podsumowanie liczb: `narzedzia/test_podsumuj.py`).
+- Klasyfikacja: słowniki obszaru i zawodu uzupełnione na podstawie 133/108 ofert „Inne” (diagnostyka w repo prywatnym `diag_inne.yml`, kilka minut); odsiew ogłoszeń testowych („Majo - Test 2”).
