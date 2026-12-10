@@ -369,5 +369,27 @@
   "filtr": "jadrowy",
   "limit_s": 180,
   "uwaga": "10.12.2026: inżynieria (klasa C), ok. 1000 ofert na świecie - tylko z treścią jądrową; treści dociągane przez kilka nocy"
+ },
+ {
+  "klucz": "terrapower",
+  "pracodawca": "TerraPower",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "greenhouse",
+  "firma": "terrapowerllc",
+  "limit_s": 90,
+  "uwaga": "10.12.2026: publiczne API Greenhouse (tablica terrapowerllc), klasa A"
+ },
+ {
+  "klucz": "nuscale",
+  "pracodawca": "NuScale Power",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "linki",
+  "url": "https://jobs.jobvite.com/nuscale-power/jobs",
+  "wzorzec": "jobs\\.jobvite\\.com/nuscale-power/job/[A-Za-z0-9]{6,}",
+  "id": "/job/([A-Za-z0-9]+)",
+  "limit_s": 120,
+  "uwaga": "10.12.2026: lista Jobvite (strona publiczna), klasa A"
  }
 ]
