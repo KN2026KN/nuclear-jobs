@@ -1,0 +1,89 @@
+{
+ "_rotacja": {
+  "noc": 0,
+  "pominiete": [
+   "orano"
+  ]
+ },
+ "pr_kairos": {
+  "ok": true,
+  "n": [
+   86,
+   86
+  ],
+  "s": 0,
+  "od_startu": 0
+ },
+ "pr_oklo": {
+  "ok": true,
+  "n": [
+   49,
+   49
+  ],
+  "s": 1,
+  "od_startu": 2
+ },
+ "pr_tnc": {
+  "ok": true,
+  "n": [
+   56,
+   56
+  ],
+  "s": 1,
+  "od_startu": 3
+ },
+ "pr_generalmatter": {
+  "ok": true,
+  "n": [
+   145,
+   145
+  ],
+  "s": 1,
+  "od_startu": 4
+ },
+ "pr_lastenergy": {
+  "ok": true,
+  "n": [
+   24,
+   24
+  ],
+  "s": 0,
+  "od_startu": 5
+ },
+ "pr_cfs": {
+  "ok": true,
+  "n": [
+   139,
+   139
+  ],
+  "s": 2,
+  "od_startu": 6
+ },
+ "pr_technicatome": {
+  "ok": true,
+  "n": [
+   60,
+   60
+  ],
+  "s": 84,
+  "od_startu": 90
+ },
+ "pr_boccard": {
+  "ok": true,
+  "n": [
+   77,
+   64
+  ],
+  "s": 91,
+  "od_startu": 182
+ },
+ "pr_assystem": {
+  "ok": true,
+  "n": [
+   1015,
+   129
+  ],
+  "s": 196,
+  "od_startu": 378
+ }
+}

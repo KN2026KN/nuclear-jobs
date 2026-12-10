@@ -1,0 +1,19 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_kairos {'ok': True, 'n': (86, 86), 's': 0, 'od_startu': 0}
+pr_oklo {'ok': True, 'n': (49, 49), 's': 1, 'od_startu': 2}
+pr_tnc {'ok': True, 'n': (56, 56), 's': 1, 'od_startu': 3}
+pr_generalmatter {'ok': True, 'n': (145, 145), 's': 1, 'od_startu': 4}
+pr_lastenergy {'ok': True, 'n': (24, 24), 's': 0, 'od_startu': 5}
+pr_cfs {'ok': True, 'n': (139, 139), 's': 2, 'od_startu': 6}
+pr_technicatome {'ok': True, 'n': (60, 60), 's': 84, 'od_startu': 90}
+pr_boccard {'ok': True, 'n': (77, 64), 's': 91, 'od_startu': 182}
+pr_assystem {'ok': True, 'n': (1015, 129), 's': 196, 'od_startu': 378}
+PLIK kp_sw_pr_assystem_202612102045.json lista 1015 tresci 129 miejsca [('Gurugram, IN', 63), ('Tours, FR', 56), ('Lyon, FR', 56), ('Derby, GB', 52)]
+PLIK kp_sw_pr_boccard_202612102045.json lista 77 tresci 64 miejsca [('Villeurbanne, FR', 15), ('Dunkerque, FR', 9), ('Montauban de Bretagne, FR', 7), ('Pierrelatte, FR', 6)]
+PLIK kp_sw_pr_cfs_202612102045.json lista 139 tresci 139 miejsca [('Devens, MA', 114), ('Milpitas, CA', 13), ('Somerville, MA', 10), ('Devens, MA & Somerville, ', 1)]
+PLIK kp_sw_pr_generalmatter_202612102045.json lista 145 tresci 145 miejsca [('Los Angeles, CA', 110), ('Paducah, KY', 21), ('Paducah, KY ', 3), ('Paducah, Kentucky, United', 2)]
+PLIK kp_sw_pr_kairos_202612102045.json lista 86 tresci 86 miejsca [('Alameda, CA', 22), ('Albuquerque, NM', 12), ('Alameda, CA, Albuquerque,', 11), ('Oak Ridge, TN', 7)]
+PLIK kp_sw_pr_lastenergy_202612102045.json lista 24 tresci 24 miejsca [('Austin, TX', 20), ('Bryan, TX', 2), ('London', 1), ('Austin or Bryan, TX', 1)]
+PLIK kp_sw_pr_oklo_202612102045.json lista 49 tresci 49 miejsca [('Santa Clara, CA or Remote', 29), ('Idaho Falls, ID', 5), ('Idaho Falls, ID or Remote', 2), ('Idaho Falls, Idaho', 2)]
+PLIK kp_sw_pr_technicatome_202612102045.json lista 60 tresci 60 miejsca [('Aix-en-Provence, FR', 30), ('Saint-Paul-Lez-Durance, F', 20), ('Villiers-le-Bâcle, FR', 3), ('Le Barp, FR', 3)]
+PLIK kp_sw_pr_tnc_202612102045.json lista 56 tresci 56 miejsca [('Multiple Locations (Trave', 18), ('Columbia, South Carolina;', 13), ('Washington, DC', 10), ('Columbia, South Carolina', 9)]
