@@ -160,5 +160,14 @@
    "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=81d4892d76eb49d79cee188e14799ed5",
    "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=a7bf3f955a4944709418fda069f2860c"
   ]
+ },
+ "_tools": {
+  "bajty": 11634,
+  "ashx": [
+   "/GetHtml.ashx?cfg="
+  ],
+  "aspx": [
+   "/Offer.aspx?oid="
+  ]
  }
 }
