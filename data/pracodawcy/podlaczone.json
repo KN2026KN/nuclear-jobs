@@ -391,5 +391,31 @@
   "id": "/job/([A-Za-z0-9]+)",
   "limit_s": 120,
   "uwaga": "10.12.2026: lista Jobvite (strona publiczna), klasa A"
+ },
+ {
+  "klucz": "pxinfra",
+  "pracodawca": "Polimex Infrastruktura",
+  "kraj": "PL",
+  "sektor": "bud",
+  "typ": "linki",
+  "url": "https://www.pxinfrastruktura.pl/kariera",
+  "wzorzec": "skk\\.erecruiter\\.pl//?Offer\\.aspx\\?oid=\\d+",
+  "id": "oid=(\\d+)",
+  "filtr": "jadrowy",
+  "limit_s": 120,
+  "uwaga": "10.12.2026: lista na stronie (linki eRecruiter), klasa C - tylko oferty z treścią jądrową"
+ },
+ {
+  "klucz": "budimex",
+  "pracodawca": "Budimex",
+  "kraj": "PL",
+  "sektor": "bud",
+  "typ": "linki",
+  "url": "https://budimex.pl/kariera/oferty-pracy/",
+  "wzorzec": "skk\\.erecruiter\\.pl//?Offer\\.aspx\\?oid=\\d+",
+  "id": "oid=(\\d+)",
+  "filtr": "jadrowy",
+  "limit_s": 300,
+  "uwaga": "10.12.2026: lista na stronie (linki eRecruiter), klasa C - tylko oferty z treścią jądrową"
  }
 ]

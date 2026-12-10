@@ -24,4 +24,9 @@ for k, u in STRONY.items():
                 except Exception as e: o.setdefault('listy', []).append({'u': wz, 'err': str(e)[:100]})
     except Exception as e: o['err'] = str(e)[:120]
     wyn[k] = o; print(k, json.dumps(o, ensure_ascii=False)[:600], flush=True); time.sleep(2)
+try:
+    t = S.get('https://skk.erecruiter.pl/tools.js', timeout=30).text
+    wyn['_tools'] = {'bajty': len(t), 'ashx': sorted(set(re.findall(r'[A-Za-z_/]+\.ashx[^"\'\s]{0,80}', t))), 'aspx': sorted(set(re.findall(r'[A-Za-z_/]+\.aspx[^"\'\s]{0,80}', t)))}
+    print(wyn['_tools'])
+except Exception as e: print('tools', e)
 json.dump(wyn, open('data/log/sonda/sonda_erecruiter.json', 'w'), ensure_ascii=False, indent=1)
