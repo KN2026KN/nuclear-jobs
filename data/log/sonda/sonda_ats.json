@@ -1,0 +1,1061 @@
+[
+ {
+  "nazwa": "Urząd Dozoru Technicznego (UDT)",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://www.udt.gov.pl/kariera"
+ },
+ {
+  "nazwa": "Orlen Synthos Green Energy (OSGE)",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter",
+   "softgarden"
+  ],
+  "kariera": "https://kariera.osge.com/"
+ },
+ {
+  "nazwa": "KGHM Polska Miedź (SMR)",
+  "kraj": "PL",
+  "platforma": [
+   "taleo"
+  ],
+  "kariera": "https://kghm.com/pl/kariera/dolacz-do-nas/oferty-pracy"
+ },
+ {
+  "nazwa": "Polimex Mostostal",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://www.pxinfrastruktura.pl/"
+ },
+ {
+  "nazwa": "Mostostal Warszawa",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://www.mostostal.waw.pl/kariera/oferty-pracy"
+ },
+ {
+  "nazwa": "Budimex",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://budimex.pl/kariera/oferty-pracy/"
+ },
+ {
+  "nazwa": "Tele-Fonika Kable",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://www.tele-fonika.com/kariera/aktualne-oferty",
+  "bledy": [
+   "HTTPSConnectionPool(host='www.tele-fonika.com', port=443): Read timed out. (read"
+  ]
+ },
+ {
+  "nazwa": "Doraco",
+  "kraj": "PL",
+  "platforma": [
+   "erecruiter"
+  ],
+  "kariera": "https://www.doraco.pl/pl/kariera/oferty-pracy"
+ },
+ {
+  "nazwa": "Assystem",
+  "kraj": "FR",
+  "platforma": [
+   "smartrecruiters"
+  ],
+  "kariera": "https://www.assystem.com/en/career/",
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "oneclick-ui",
+    "ofert": 0,
+    "jadrowe_w_tytule": 0,
+    "miejsca": []
+   }
+  ]
+ },
+ {
+  "nazwa": "Egis",
+  "kraj": "FR",
+  "platforma": [
+   "smartrecruiters"
+  ],
+  "kariera": "https://jobs.egis-group.com/",
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "my-applications",
+    "ofert": 0,
+    "jadrowe_w_tytule": 0,
+    "miejsca": []
+   }
+  ]
+ },
+ {
+  "nazwa": "Endel (Equans)",
+  "kraj": "FR",
+  "platforma": [
+   "teamtailor"
+  ],
+  "kariera": "https://carriere.altradendel.com/"
+ },
+ {
+  "nazwa": "Vinci Construction (nucléaire)",
+  "kraj": "FR",
+  "platforma": [
+   "talentsoft"
+  ],
+  "kariera": "https://jobs.vinci.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22salary_time%22,%22value%22:%22VINCI+Construction%22%7D]"
+ },
+ {
+  "nazwa": "Naval Group (propulsion)",
+  "kraj": "FR",
+  "platforma": [
+   "talentsoft"
+  ],
+  "kariera": "https://www.naval-group.com/en/join-us"
+ },
+ {
+  "nazwa": "TechnicAtome",
+  "kraj": "FR",
+  "platforma": [
+   "smartrecruiters"
+  ],
+  "kariera": "https://www.technicatome.com/nous-rejoindre/nos-offres-demploi/"
+ },
+ {
+  "nazwa": "Sizewell C",
+  "kraj": "GB",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://www.sizewellc.com/jobs/"
+ },
+ {
+  "nazwa": "Babcock International",
+  "kraj": "GB",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://jobs.babcockinternational.com/"
+ },
+ {
+  "nazwa": "Amentum",
+  "kraj": "GB",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.amentumcareers.com/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "pae/wd1/PAE_AntarcticSupportContract",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Mammoet",
+  "kraj": "GB",
+  "platforma": [
+   "icims"
+  ],
+  "kariera": "https://jobs.mammoet.com/careers-home"
+ },
+ {
+  "nazwa": "AWE",
+  "kraj": "GB",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.awe.co.uk/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "awepeople/wd3/External_Careers",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Jacobs",
+  "kraj": "GB",
+  "platforma": [
+   "avature"
+  ],
+  "kariera": "https://www.jacobs.com/careers-jacobs"
+ },
+ {
+  "nazwa": "Frazer-Nash Consultancy",
+  "kraj": "GB",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://careers.fnc.co.uk/"
+ },
+ {
+  "nazwa": "Assystem UK",
+  "kraj": "GB",
+  "platforma": [
+   "smartrecruiters"
+  ],
+  "kariera": "https://www.assystem.com/en/career/",
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "oneclick-ui",
+    "ofert": 0,
+    "jadrowe_w_tytule": 0,
+    "miejsca": []
+   }
+  ]
+ },
+ {
+  "nazwa": "Fortum",
+  "kraj": "FI",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://jobs.fortum.com/"
+ },
+ {
+  "nazwa": "Blykalla (SMR)",
+  "kraj": "SE",
+  "platforma": [
+   "teamtailor"
+  ],
+  "kariera": "https://careers.blykalla.com/"
+ },
+ {
+  "nazwa": "ENUSA",
+  "kraj": "ES",
+  "platforma": [
+   "talentsoft"
+  ],
+  "kariera": "https://www.enusa.es/trabaja-con-nosotros/"
+ },
+ {
+  "nazwa": "Eni / CFS (fusione)",
+  "kraj": "IT",
+  "platforma": [
+   "taleo"
+  ],
+  "kariera": "https://www.eni.com/en-IT/careers.html"
+ },
+ {
+  "nazwa": "Axpo (Beznau, Leibstadt)",
+  "kraj": "CH",
+  "platforma": [
+   "teamtailor"
+  ],
+  "kariera": "https://careers.axpo.com/jobs?country=United+States&split_view=true&query="
+ },
+ {
+  "nazwa": "Kernkraftwerk Gösgen",
+  "kraj": "CH",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://kkg.jobs.hr.cloud.sap/go/All-Jobs/505674/",
+  "api": [
+   {
+    "typ": "sf",
+    "id": "kkg.jobs.hr.cloud.sap",
+    "ofert": 0,
+    "jadrowe_w_tytule": 0,
+    "miejsca": []
+   }
+  ]
+ },
+ {
+  "nazwa": "Constellation Energy",
+  "kraj": "US",
+  "platforma": [
+   "icims"
+  ],
+  "kariera": "https://jobs.constellationenergy.com/careers-home"
+ },
+ {
+  "nazwa": "Duke Energy",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.duke-energy.com/our-company/careers",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "dukeenergy/wd1/search",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Dominion Energy",
+  "kraj": "US",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://careers.dominionenergy.com/"
+ },
+ {
+  "nazwa": "Holtec International",
+  "kraj": "US",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://holtec.jobs.hr.cloud.sap/",
+  "api": [
+   {
+    "typ": "sf",
+    "id": "holtec.jobs.hr.cloud.sap",
+    "blad": "HTTP 401"
+   }
+  ]
+ },
+ {
+  "nazwa": "TerraPower",
+  "kraj": "US",
+  "platforma": [
+   "greenhouse"
+  ],
+  "kariera": "https://www.terrapower.com/careers/",
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "embed",
+    "blad": "HTTP 404"
+   }
+  ]
+ },
+ {
+  "nazwa": "X-energy",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://x-energy.com/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "xenergy/wd5/X-energyUS",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "NuScale Power",
+  "kraj": "US",
+  "platforma": [
+   "jobvite"
+  ],
+  "kariera": "https://www.nuscalepower.com/about/careers"
+ },
+ {
+  "nazwa": "GE Vernova Hitachi Nuclear Energy",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://careers.gevernova.com/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "gevernova/wd5/Vernova_ExternalSite",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Curtiss-Wright Nuclear",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://curtisswright.com/careers",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "curtisswright/wd1/CW_External_Career_Site",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Kairos Power",
+  "kraj": "US",
+  "platforma": [
+   "greenhouse"
+  ],
+  "kariera": "https://www.kairospower.com/careers",
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "embed",
+    "blad": "HTTP 404"
+   }
+  ]
+ },
+ {
+  "nazwa": "Oklo",
+  "kraj": "US",
+  "platforma": [
+   "greenhouse"
+  ],
+  "kariera": "https://oklo.com/about/careers",
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "oklo",
+    "ofert": 49,
+    "jadrowe_w_tytule": 6,
+    "miejsca": [
+     "Any",
+     "Austin, Texas",
+     "Idaho Falls, ID",
+     "Idaho Falls, ID or Remote",
+     "Idaho Falls, Idaho",
+     "Lockhart, Texas",
+     "New York, New York",
+     "Oak Ridge, TN or Remote"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Centrus Energy",
+  "kraj": "US",
+  "platforma": [
+   "oracle-hcm"
+  ],
+  "kariera": "https://www.centrusenergy.com/careers/"
+ },
+ {
+  "nazwa": "Sargent & Lundy",
+  "kraj": "US",
+  "platforma": [
+   "icims"
+  ],
+  "kariera": "https://www.sargentlundy.com/careers/"
+ },
+ {
+  "nazwa": "Fluor",
+  "kraj": "US",
+  "platforma": [
+   "eightfold"
+  ],
+  "kariera": "https://www.fluor.com/careers"
+ },
+ {
+  "nazwa": "Savannah River (SRNS)",
+  "kraj": "US",
+  "platforma": [
+   "icims"
+  ],
+  "kariera": "https://public.srs.gov/careers/"
+ },
+ {
+  "nazwa": "Bruce Power",
+  "kraj": "CA",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.brucepower.com/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "brucepower/wd3/BrucePower",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Canadian Nuclear Laboratories (CNL)",
+  "kraj": "CA",
+  "platforma": [
+   "taleo"
+  ],
+  "kariera": "https://www.cnl.ca/about-cnl/work-with-us/"
+ },
+ {
+  "nazwa": "Kinectrics",
+  "kraj": "CA",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://careers.kinectrics.com/"
+ },
+ {
+  "nazwa": "Nordion",
+  "kraj": "CA",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://soterahealth.com/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "soterahealth/wd501/External",
+    "ofert": 40,
+    "jadrowe_w_tytule": 0,
+    "miejsca": [
+     "2 Locations",
+     "Broadview Heights",
+     "Charlotte EO",
+     "Columbia City",
+     "Corona",
+     "Espergaerde",
+     "Fort Worth",
+     "Gurnee"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "TRIUMF",
+  "kraj": "CA",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://triumf.ca/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "triumf/wd10/careers-at-triumf-job-postings",
+    "ofert": 5,
+    "jadrowe_w_tytule": 0,
+    "miejsca": [
+     "TRIUMF – Vancouver, BC"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Boccard UK",
+  "kraj": "GB",
+  "platforma": [
+   "smartrecruiters"
+  ],
+  "kariera": "https://www.boccard.com/join-us/career-page-2/",
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "BOCCARD",
+    "ofert": 77,
+    "jadrowe_w_tytule": 8,
+    "miejsca": [
+     "Aix en Provence,fr",
+     "Amiens,fr",
+     "Canada,ca",
+     "Cattenom,fr",
+     "Château Arnoux Saint Auban,fr",
+     "Château Arnoux,fr",
+     "Château-Arnoux-Saint-Auban,fr",
+     "DUNKERQUE,fr"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Alpiq",
+  "kraj": "CH",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://www.alpiq.com/career"
+ },
+ {
+  "nazwa": "Stellaria",
+  "kraj": "FR",
+  "platforma": [
+   "teamtailor"
+  ],
+  "kariera": "https://www.stellaria.fr/offre/#configurations"
+ },
+ {
+  "nazwa": "Hexana",
+  "kraj": "FR",
+  "platforma": [
+   "teamtailor"
+  ],
+  "kariera": "https://recrutement.hexana.fr/"
+ },
+ {
+  "nazwa": "The Nuclear Company",
+  "kraj": "US",
+  "platforma": [
+   "greenhouse"
+  ],
+  "kariera": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5456889008",
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "thenuclearcompany",
+    "ofert": 56,
+    "jadrowe_w_tytule": 7,
+    "miejsca": [
+     "Charlotte, North Carolina",
+     "Columbia, South Carolina",
+     "Columbia, South Carolina; Lexington, Ken",
+     "Columbia, South Carolina; Washington, DC",
+     "Lewis County, Kentucky",
+     "Lexington, Kentucky",
+     "Multiple Locations",
+     "Multiple Locations (Traveling Project Wo"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Last Energy",
+  "kraj": "US",
+  "platforma": [
+   "lever"
+  ],
+  "kariera": "https://www.lastenergy.com/careers/jobs",
+  "api": [
+   {
+    "typ": "lever",
+    "id": "last-energy",
+    "ofert": 24,
+    "jadrowe_w_tytule": 2,
+    "miejsca": [
+     "Austin or Bryan, TX",
+     "Austin, TX",
+     "Bryan, TX",
+     "London"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Commonwealth Fusion Systems",
+  "kraj": "US",
+  "platforma": [
+   "lever"
+  ],
+  "kariera": "https://cfs.energy/careers/",
+  "api": [
+   {
+    "typ": "lever",
+    "id": "cfsenergy",
+    "ofert": 139,
+    "jadrowe_w_tytule": 3,
+    "miejsca": [
+     "Devens, MA",
+     "Devens, MA & Richmond, VA",
+     "Devens, MA & Somerville, MA",
+     "Milpitas, CA",
+     "Somerville, MA"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Vistra",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://vistracorp.com/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "vst/wd5/vistra_careers",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Energy Northwest",
+  "kraj": "US",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.energy-northwest.com/careers/",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "energynorthwest/wd1/External",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "Aecon",
+  "kraj": "CA",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://jobs.aecon.com/?locale=en_US"
+ },
+ {
+  "nazwa": "Arabelle Solutions",
+  "kraj": "FR",
+  "platforma": [
+   "workday"
+  ],
+  "kariera": "https://www.arabellesolutions.com/en/join-the-team-shaping-the-future-of-low-carbon-energy",
+  "api": [
+   {
+    "typ": "workday",
+    "id": "arabellesolutions/wd3/Arabelle_Solutions",
+    "blad": "HTTP 429"
+   }
+  ]
+ },
+ {
+  "nazwa": "LRQA",
+  "kraj": "GB",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://jobs.lrqa.com/"
+ },
+ {
+  "nazwa": "Siemens Energy",
+  "kraj": "DE",
+  "platforma": [
+   "avature"
+  ],
+  "kariera": "https://jobs.siemens-energy.com/en_US/jobs"
+ },
+ {
+  "nazwa": "Hatch",
+  "kraj": "CA",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://jobs.hatch.com/"
+ },
+ {
+  "nazwa": "Zachry Group",
+  "kraj": "US",
+  "platforma": [
+   "oracle-hcm"
+  ],
+  "kariera": "https://careers.zachrygroup.com/"
+ },
+ {
+  "nazwa": "Enercon Services",
+  "kraj": "US",
+  "platforma": [
+   "icims"
+  ],
+  "kariera": "https://explore.enercon.com/careers-home#new_tab"
+ },
+ {
+  "nazwa": "DTE Energy",
+  "kraj": "US",
+  "platforma": [
+   "successfactors"
+  ],
+  "kariera": "https://www.dteenergy.com/us/en/business/about-dte/careers/careers.html"
+ },
+ {
+  "nazwa": "General Matter",
+  "kraj": "US",
+  "platforma": [
+   "greenhouse"
+  ],
+  "kariera": "https://generalmatter.com/careers/",
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "generalmatter",
+    "ofert": 145,
+    "jadrowe_w_tytule": 10,
+    "miejsca": [
+     " Paducah, KY",
+     "Los Angeles",
+     "Los Angeles ",
+     "Los Angeles, CA",
+     "Los Angeles, CA ",
+     "Los Angeles, CA or Paducah, KY",
+     "Los Angeles, CA or Washington DC",
+     "Paducah, KY"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Mission Support and Test Services (NNSS)",
+  "kraj": "US",
+  "platforma": [
+   "oracle-hcm"
+  ],
+  "kariera": "https://nnss.gov/careers/"
+ },
+ {
+  "nazwa": "TerraPower",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "terrapower",
+    "blad": "HTTP 404"
+   }
+  ]
+ },
+ {
+  "nazwa": "Kairos Power",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "kairospower",
+    "ofert": 86,
+    "jadrowe_w_tytule": 10,
+    "miejsca": [
+     "Alameda, CA",
+     "Alameda, CA ",
+     "Alameda, CA , Albuquerque, NM or Remote",
+     "Alameda, CA or Albuquerque, NM",
+     "Alameda, CA or Albuquerque, NM ",
+     "Alameda, CA or Albuquerque, NM, or Remot",
+     "Alameda, CA or Remote",
+     "Alameda, CA or Richmond, CA"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Oklo",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "oklo",
+    "ofert": 49,
+    "jadrowe_w_tytule": 6,
+    "miejsca": [
+     "Any",
+     "Austin, Texas",
+     "Idaho Falls, ID",
+     "Idaho Falls, ID or Remote",
+     "Idaho Falls, Idaho",
+     "Lockhart, Texas",
+     "New York, New York",
+     "Oak Ridge, TN or Remote"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "The Nuclear Company",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "thenuclearcompany",
+    "ofert": 56,
+    "jadrowe_w_tytule": 7,
+    "miejsca": [
+     "Charlotte, North Carolina",
+     "Columbia, South Carolina",
+     "Columbia, South Carolina; Lexington, Ken",
+     "Columbia, South Carolina; Washington, DC",
+     "Lewis County, Kentucky",
+     "Lexington, Kentucky",
+     "Multiple Locations",
+     "Multiple Locations (Traveling Project Wo"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "General Matter",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "greenhouse",
+    "id": "generalmatter",
+    "ofert": 145,
+    "jadrowe_w_tytule": 10,
+    "miejsca": [
+     " Paducah, KY",
+     "Los Angeles",
+     "Los Angeles ",
+     "Los Angeles, CA",
+     "Los Angeles, CA ",
+     "Los Angeles, CA or Paducah, KY",
+     "Los Angeles, CA or Washington DC",
+     "Paducah, KY"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Last Energy",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "lever",
+    "id": "lastenergy",
+    "blad": "HTTP 404"
+   }
+  ]
+ },
+ {
+  "nazwa": "Commonwealth Fusion Systems",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "lever",
+    "id": "cfsenergy",
+    "ofert": 139,
+    "jadrowe_w_tytule": 3,
+    "miejsca": [
+     "Devens, MA",
+     "Devens, MA & Richmond, VA",
+     "Devens, MA & Somerville, MA",
+     "Milpitas, CA",
+     "Somerville, MA"
+    ]
+   },
+   {
+    "typ": "lever",
+    "id": "commonwealthfusionsystems",
+    "blad": "HTTP 404"
+   }
+  ]
+ },
+ {
+  "nazwa": "TechnicAtome",
+  "kraj": "FR",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "Technicatome",
+    "ofert": 60,
+    "jadrowe_w_tytule": 4,
+    "miejsca": [
+     "Aix-en-Provence,fr",
+     "Cherbourg,fr",
+     "La Montagne,fr",
+     "Le Barp,fr",
+     "Saint-Paul-Lez-Durance,fr",
+     "Toulon,fr",
+     "Villiers-le-Bâcle,fr"
+    ]
+   },
+   {
+    "typ": "smartrecruiters",
+    "id": "TechnicAtome",
+    "ofert": 60,
+    "jadrowe_w_tytule": 4,
+    "miejsca": [
+     "Aix-en-Provence,fr",
+     "Cherbourg,fr",
+     "La Montagne,fr",
+     "Le Barp,fr",
+     "Saint-Paul-Lez-Durance,fr",
+     "Toulon,fr",
+     "Villiers-le-Bâcle,fr"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Assystem",
+  "kraj": "FR",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "Assystem",
+    "ofert": 1015,
+    "jadrowe_w_tytule": 8,
+    "miejsca": [
+     "Bengaluru,in",
+     "Bois-Colombes,fr",
+     "Bolton,gb",
+     "Bridgwater,gb",
+     "Bristol,gb",
+     "Chennai,in",
+     "Cherbourg-en-Cotentin,fr",
+     "Chessy,fr"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Boccard",
+  "kraj": "GB",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "smartrecruiters",
+    "id": "Boccard",
+    "ofert": 77,
+    "jadrowe_w_tytule": 8,
+    "miejsca": [
+     "Aix en Provence,fr",
+     "Amiens,fr",
+     "Canada,ca",
+     "Cattenom,fr",
+     "Château Arnoux Saint Auban,fr",
+     "Château Arnoux,fr",
+     "Château-Arnoux-Saint-Auban,fr",
+     "DUNKERQUE,fr"
+    ]
+   }
+  ]
+ },
+ {
+  "nazwa": "Holtec International",
+  "kraj": "US",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "sf",
+    "id": "holtec.jobs.hr.cloud.sap",
+    "blad": "HTTP 401"
+   }
+  ]
+ },
+ {
+  "nazwa": "Kernkraftwerk Gösgen",
+  "kraj": "CH",
+  "platforma": null,
+  "kariera": null,
+  "api": [
+   {
+    "typ": "sf",
+    "id": "kkg.jobs.hr.cloud.sap",
+    "ofert": 0,
+    "jadrowe_w_tytule": 0,
+    "miejsca": []
+   }
+  ]
+ }
+]
