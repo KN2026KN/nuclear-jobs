@@ -27,11 +27,7 @@ jobs:
           D=data/log/test_zbierania/$(date -u +%Y%m%d-%H%M)
           mkdir -p $D
           timeout 1380 python3 -u collect/collect.py $D ${{ inputs.zrodla }} > $D/log.txt 2>&1 || echo "przerwane/blad: $?" >> $D/log.txt
-          python3 - $D <<'PY' >> $D/log.txt
-import json,glob,sys
-for f in sorted(glob.glob(sys.argv[1]+'/kp_*.json')):
-    d=json.load(open(f)); print('PLIK', f.split('/')[-1], 'lista', len(d.get('lista') or []), 'tresci', len(d.get('tresci') or {}))
-PY
+          python3 narzedzia/test_podsumuj.py $D >> $D/log.txt
           rm -f $D/kp_*   # 10.12.2026: repo publiczne - bez surowych treści ofert w teście
       - name: Zapis
         run: |
