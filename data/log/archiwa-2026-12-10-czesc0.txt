@@ -1,0 +1,11 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 93 | część 0/3 | tylko -
+  amentum (GB): w toku | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 696 | 478 s
+  fluor (US): błąd archiwum | do roku 2004 | lat w tym przebiegu 1 | jądrowych razem 714 | 891 s | błąd HTTP 504
+  nextera_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 949 | 1523 s
+  paks2_hu (HU): w toku | do roku 2025 | lat w tym przebiegu 2 | jądrowych razem 98 | 437 s
+  kazatomprom (KZ): błąd archiwum | do roku 2008 | lat w tym przebiegu 1 | jądrowych razem 2 | 992 s | błąd HTTP 504
+  hinkley_jobs (GB): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 886 | 1539 s
+  enbw_kernkraft (DE): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 312 | 1502 s
+  dominion_energy (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 4899 | 1554 s
+  ge_vernova_hitachi_nuclear_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 16733 | 1622 s
+archiwum: celów 260 | przerobionych lat 4 | ruszonych celów 9 | statusy {'dno': 206, 'w toku': 24, 'duplikat': 16, 'błąd archiwum': 10, 'brak w archiwum': 4} | czas 10543 s
