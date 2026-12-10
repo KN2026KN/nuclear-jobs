@@ -429,7 +429,8 @@
   "id": "oid=(\\d+)",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową"
+  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
+  "aktywny": false
  },
  {
   "klucz": "doraco",
@@ -442,7 +443,8 @@
   "id": "oid=(\\d+)",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową"
+  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
+  "aktywny": false
  },
  {
   "klucz": "famak",
@@ -455,6 +457,7 @@
   "id": "oid=(\\d+)",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową"
+  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
+  "aktywny": false
  }
 ]
