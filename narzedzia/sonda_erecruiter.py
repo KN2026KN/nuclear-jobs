@@ -16,11 +16,11 @@ for k, u in STRONY.items():
         o['skrypty'] = sorted(set(re.findall(r'https?://[a-z]+\.erecruiter\.pl/[^"\'\s<>]{0,120}', h)))[:8]
         for c in o['cfg'][:3]:
             time.sleep(2)
-            for wz in ('https://skk.erecruiter.pl/Offers.aspx?cfg=' + c, 'https://skk.erecruiter.pl/Offers.aspx?cfg=' + c + '&pageSize=100'):
+            for wz in ('https://skk.erecruiter.pl/Code.ashx?cfg=' + c,):
                 try:
                     x = S.get(wz, timeout=30); oid = sorted(set(re.findall(r'oid=(\d+)', x.text)))
                     tyt = [re.sub(r'<[^>]+>|\s+', ' ', t).strip()[:70] for t in re.findall(r'<a[^>]+Offer\.aspx\?oid=\d+[^>]*>(.*?)</a>', x.text, re.S)][:8]
-                    o.setdefault('listy', []).append({'u': wz, 'status': x.status_code, 'ofert': len(oid), 'tytuly': tyt, 'bajty': len(x.text)})
+                    o.setdefault('listy', []).append({'u': wz, 'status': x.status_code, 'ofert': len(oid), 'tytuly': tyt, 'bajty': len(x.text), 'adresy': sorted(set(re.findall(r'https?://[a-z.]*erecruiter\.pl/[A-Za-z0-9_./-]{0,60}', x.text)))[:12], 'poczatek': x.text[:300]})
                 except Exception as e: o.setdefault('listy', []).append({'u': wz, 'err': str(e)[:100]})
     except Exception as e: o['err'] = str(e)[:120]
     wyn[k] = o; print(k, json.dumps(o, ensure_ascii=False)[:600], flush=True); time.sleep(2)
