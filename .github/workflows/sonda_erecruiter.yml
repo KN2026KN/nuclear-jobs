@@ -1,0 +1,20 @@
+name: Sonda eRecruiter (polscy pracodawcy, tylko liczby)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['narzedzia/sonda_erecruiter.py', '.github/workflows/sonda_erecruiter.yml']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q requests beautifulsoup4 && mkdir -p data/log/sonda && python3 -u narzedzia/sonda_erecruiter.py
+      - if: always()
+        run: |
+          git config user.name keura-robot; git config user.email keura-robot@users.noreply.github.com
+          git add data/log/sonda/sonda_erecruiter.json; git commit -qm "Sonda eRecruiter $(date +%F)" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
