@@ -1,0 +1,156 @@
+{
+ "udt": {
+  "url": "https://www.udt.gov.pl/kariera",
+  "status": 200,
+  "cfg": [
+   "49541f19e9cf4325aac26057dd89e0fe"
+  ],
+  "skrypty": [
+   "https://form.erecruiter.pl/form/2dc83966a6d145f3b244bc8ce6b54cae",
+   "https://skk.erecruiter.pl/Code.ashx?cfg=49541f19e9cf4325aac26057dd89e0fe",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=04341714d26c432ea91ed9b896d4c6e3"
+  ],
+  "listy": [
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=49541f19e9cf4325aac26057dd89e0fe",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   },
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=49541f19e9cf4325aac26057dd89e0fe&pageSize=100",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   }
+  ]
+ },
+ "pxm": {
+  "url": "https://www.pxinfrastruktura.pl/kariera",
+  "status": 200,
+  "cfg": [
+   "e462c441bc9f465084ae3da7dcf50d96"
+  ],
+  "skrypty": [
+   "https://skk.erecruiter.pl//Offer.aspx?oid=4997571&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1793354669102&ejoId=340518&ejorId=178584&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5010955&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1793354209710&ejoId=342124&ejorId=179162&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5029755&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795610475005&ejoId=344376&ejorId=179907&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5030834&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795610437142&ejoId=344527&ejorId=179961&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5041303&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795610310350&ejoId=345814&ejorId=180474&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5041304&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795610350937&ejoId=345814&ejorId=180475&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5041693&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795610243512&ejoId=345907&ejorId=180504&comId=2013",
+   "https://skk.erecruiter.pl//Offer.aspx?oid=5041784&cfg=e462c441bc9f465084ae3da7dcf50d96&fromSkk=1795609998005&ejoId=345895&ejorId=180502&comId=2013"
+  ],
+  "listy": [
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=e462c441bc9f465084ae3da7dcf50d96",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   },
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=e462c441bc9f465084ae3da7dcf50d96&pageSize=100",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   }
+  ]
+ },
+ "budimex": {
+  "url": "https://budimex.pl/kariera/oferty-pracy/",
+  "status": 200,
+  "cfg": [],
+  "skrypty": [
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057867&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=381128&#038;ejorId=319119&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057868&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380862&#038;ejorId=319041&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057869&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380860&#038;ejorId=319042&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057870&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380858&#038;ejorId=319043&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057871&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380579&#038;ejorId=318917&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057922&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380561&#038;ejorId=318911&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057923&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380558&#038;ejorId=318910&#038;comId=1598333",
+   "https://skk.erecruiter.pl/Offer.aspx?oid=5057924&#038;cfg=20C4ECAAC68C42B4AD93B5BECEB3574D&#038;ejoId=380546&#038;ejorId=318906&#038;comId=1598333"
+  ]
+ },
+ "tfk": {
+  "url": "https://www.tele-fonika.com/kariera/aktualne-oferty",
+  "status": 200,
+  "cfg": [],
+  "skrypty": [
+   "https://form.erecruiter.pl/form/a298c9f476b44b5d825d6ab22c1c4fb3",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=2ef72b19344946b2a7cc73f4bb08db87",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=8a831dea08f847aebc720fed5d766c5d",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=e14cf2c138764b8da0e4a89b2aa8268f",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=e317a2bb5c8b4c3d8e6114452f7c2a58"
+  ]
+ },
+ "doraco": {
+  "url": "https://www.doraco.pl/pl/kariera/oferty-pracy",
+  "status": 200,
+  "cfg": [
+   "54109c85031842b88dbda6dfdc10cf21"
+  ],
+  "skrypty": [
+   "https://skk.erecruiter.pl/Code.ashx?cfg=54109c85031842b88dbda6dfdc10cf21"
+  ],
+  "listy": [
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=54109c85031842b88dbda6dfdc10cf21",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   },
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=54109c85031842b88dbda6dfdc10cf21&pageSize=100",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   }
+  ]
+ },
+ "famak": {
+  "url": "https://famak.pl/kariera/",
+  "status": 200,
+  "cfg": [
+   "7198d6af3de746638a0d059b1bda452b"
+  ],
+  "skrypty": [
+   "https://skk.erecruiter.pl/Code.ashx?cfg=7198d6af3de746638a0d059b1bda452b"
+  ],
+  "listy": [
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=7198d6af3de746638a0d059b1bda452b",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   },
+   {
+    "u": "https://skk.erecruiter.pl/Offers.aspx?cfg=7198d6af3de746638a0d059b1bda452b&pageSize=100",
+    "status": 200,
+    "ofert": 0,
+    "tytuly": [],
+    "bajty": 1079
+   }
+  ]
+ },
+ "mostostal_waw": {
+  "url": "https://www.mostostal.waw.pl/kariera/oferty-pracy",
+  "err": "HTTPSConnectionPool(host='www.mostostal.waw.pl', port=443): Max retries exceeded with url: /kariera/oferty-pracy (Caused"
+ },
+ "polimex": {
+  "url": "https://www.polimex-mostostal.pl/kariera",
+  "status": 200,
+  "cfg": [],
+  "skrypty": [
+   "https://skk.erecruiter.pl/Code.ashx?cfg=e462c441-bc9f-4650-84ae-3da7dcf50d96",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=81d4892d76eb49d79cee188e14799ed5",
+   "https://system.erecruiter.pl/FormTemplates/RecruitmentForm.aspx?WebID=a7bf3f955a4944709418fda069f2860c"
+  ]
+ }
+}
