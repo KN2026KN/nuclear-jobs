@@ -277,5 +277,97 @@
   "id": "/vacancy/([0-9a-f-]{36})",
   "uwaga": "07.12.2026: Государственная служба занятости РБ, robots разрешает /registration/vacancy*; tylko_analiza (BY); 07.12.2026 test: 0 вакансий на ГСЗ - wyłączone, sprawdzać ręcznie raz na kwartał",
   "aktywny": false
+ },
+ {
+  "klucz": "kairos",
+  "pracodawca": "Kairos Power",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "greenhouse",
+  "firma": "kairospower",
+  "limit_s": 60,
+  "uwaga": "10.12.2026: publiczne API Greenhouse, klasa A"
+ },
+ {
+  "klucz": "oklo",
+  "pracodawca": "Oklo",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "greenhouse",
+  "firma": "oklo",
+  "limit_s": 60,
+  "uwaga": "10.12.2026: publiczne API Greenhouse, klasa A"
+ },
+ {
+  "klucz": "tnc",
+  "pracodawca": "The Nuclear Company",
+  "kraj": "US",
+  "sektor": "bud",
+  "typ": "greenhouse",
+  "firma": "thenuclearcompany",
+  "limit_s": 60,
+  "uwaga": "10.12.2026: publiczne API Greenhouse, klasa A"
+ },
+ {
+  "klucz": "generalmatter",
+  "pracodawca": "General Matter",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "greenhouse",
+  "firma": "generalmatter",
+  "limit_s": 60,
+  "uwaga": "10.12.2026: wzbogacanie uranu (paliwo) - klasa A; publiczne API Greenhouse"
+ },
+ {
+  "klucz": "lastenergy",
+  "pracodawca": "Last Energy",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "lever",
+  "firma": "last-energy",
+  "limit_s": 60,
+  "uwaga": "10.12.2026: publiczne API Lever, klasa A"
+ },
+ {
+  "klucz": "cfs",
+  "pracodawca": "Commonwealth Fusion Systems",
+  "kraj": "US",
+  "sektor": "nau",
+  "typ": "lever",
+  "firma": "cfsenergy",
+  "limit_s": 90,
+  "uwaga": "10.12.2026: fuzja (jak ITER/F4E) - klasa A; publiczne API Lever"
+ },
+ {
+  "klucz": "technicatome",
+  "pracodawca": "TechnicAtome",
+  "kraj": "FR",
+  "sektor": "dos",
+  "typ": "smartrecruiters",
+  "firma": "Technicatome",
+  "limit_s": 90,
+  "uwaga": "10.12.2026: reaktory napędu okrętowego i badawcze - klasa A; publiczne API SmartRecruiters"
+ },
+ {
+  "klucz": "boccard",
+  "pracodawca": "Boccard",
+  "kraj": "FR",
+  "sektor": "dos",
+  "typ": "smartrecruiters",
+  "firma": "BOCCARD",
+  "filtr": "jadrowy",
+  "limit_s": 90,
+  "uwaga": "10.12.2026: dostawca (klasa C) - tylko oferty z treścią jądrową"
+ },
+ {
+  "klucz": "assystem",
+  "pracodawca": "Assystem",
+  "kraj": "FR",
+  "sektor": "dos",
+  "typ": "smartrecruiters",
+  "firma": "Assystem",
+  "filtr": "jadrowy",
+  "limit_s": 180,
+  "uwaga": "10.12.2026: inżynieria (klasa C), ok. 1000 ofert na świecie - tylko z treścią jądrową; treści dociągane przez kilka nocy"
  }
 ]

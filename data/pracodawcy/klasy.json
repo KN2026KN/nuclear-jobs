@@ -156,6 +156,30 @@
   {
    "nazwa": "KHNP",
    "wzorzec": "Korea Hydro|\\bKHNP\\b"
+  },
+  {
+   "nazwa": "Oklo",
+   "wzorzec": "\\bOklo\\b"
+  },
+  {
+   "nazwa": "The Nuclear Company",
+   "wzorzec": "The Nuclear Company"
+  },
+  {
+   "nazwa": "General Matter",
+   "wzorzec": "General Matter"
+  },
+  {
+   "nazwa": "Last Energy",
+   "wzorzec": "Last Energy"
+  },
+  {
+   "nazwa": "TechnicAtome",
+   "wzorzec": "TechnicAtome"
+  },
+  {
+   "nazwa": "Commonwealth Fusion Systems (fuzja)",
+   "wzorzec": "Commonwealth Fusion"
   }
  ],
  "B": [

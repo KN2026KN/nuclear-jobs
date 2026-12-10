@@ -4,6 +4,7 @@
 # z limitem czasu na źródło. Format pliku dziennego: raw/RRRR-MM-DD/kp_sw_<źródło>_<dzień>.json
 #   {'fetched', 'zrodlo', 'pracodawca', 'kraj', 'filtr', 'lista': [{id, url, tytul, ...}], 'tresci': {id: {tekst, ...}}}
 # Tylko GET. Bez formularzy, logowania, kont. Bez nazwisk rekruterów (treść czyszczona w kp_parse).
+import html as _html
 import os, re, json, time, datetime, urllib.parse
 from bs4 import BeautifulSoup
 from siec import S, get, znane, zapisz_znane, czas_ok, START, poprzedni_dzien
@@ -519,11 +520,33 @@ def _smartr(firma):
         return {'html': ' '.join((sec.get(k) or {}).get('text', '') for k in ('companyDescription', 'jobDescription', 'qualifications', 'additionalInformation'))}
     return L, tresc, True
 
+def _greenhouse(board):
+    # 10.12.2026: publiczne API Greenhouse Job Board (boards-api.greenhouse.io) - lista z treścią w jednym zapytaniu, tylko odczyt
+    d = get(f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true').json()
+    L, H = [], {}
+    for j in d.get('jobs') or []:
+        i = str(j['id']); H[i] = _html.unescape(j.get('content') or '')
+        L.append({'id': i, 'url': j.get('absolute_url') or f'https://job-boards.greenhouse.io/{board}/jobs/{i}', 'tytul': j.get('title', ''),
+                  'lokalizacja': (j.get('location') or {}).get('name', ''), 'data': (j.get('updated_at') or '')[:10]})
+    return L, (lambda it: {'html': H.get(it['id'], '')}), True
+
+def _lever(firma):
+    # 10.12.2026: publiczne API Lever (api.lever.co/v0/postings) - lista z treścią, tylko odczyt
+    L, H = [], {}
+    for j in get(f'https://api.lever.co/v0/postings/{firma}?mode=json').json():
+        i = j['id']; c = j.get('categories') or {}
+        H[i] = (j.get('description') or '') + ' '.join(f"<h3>{x.get('text','')}</h3>{x.get('content','')}" for x in j.get('lists') or []) + (j.get('additional') or '')
+        L.append({'id': i, 'url': j.get('hostedUrl') or f'https://jobs.lever.co/{firma}/{i}', 'tytul': j.get('text', ''),
+                  'lokalizacja': c.get('location', ''), 'data': time.strftime('%Y-%m-%d', time.gmtime((j.get('createdAt') or 0) / 1000))})
+    return L, (lambda it: {'html': H.get(it['id'], '')}), True
+
 def _z_konfiguracji(c):
     def f(out, day):
         zr = 'pr_' + c['klucz']
         if c['typ'] == 'workday': lista, pob, pelna = _workday(c['url'])
         elif c['typ'] == 'smartrecruiters': lista, pob, pelna = _smartr(c['firma'])
+        elif c['typ'] == 'greenhouse': lista, pob, pelna = _greenhouse(c['firma'])
+        elif c['typ'] == 'lever': lista, pob, pelna = _lever(c['firma'])
         elif c['typ'] == 'sf':
             return _sf(out, day, zr, c['url'], c.get('zapytanie', 'q=&locationsearch='), c['pracodawca'], c.get('limit_s', 40), kraj=c['kraj'], filtr=c.get('filtr'))
         else:
