@@ -3221,7 +3221,8 @@
    "url": "aalo.com"
   },
   "aecom": {
-   "bledow": 0,
+   "blad": "HTTP 503",
+   "bledow": 1,
    "firma": "AECOM",
    "gleboko_do": null,
    "jadrowych_razem": 95,
@@ -3236,8 +3237,8 @@
    },
    "najstarszy": "20111201",
    "ofert_razem": 9515,
-   "ostatnio": "2026-12-09",
-   "status": "w toku",
+   "ostatnio": "2026-12-10",
+   "status": "błąd archiwum",
    "url": "aecom.jobs"
   },
   "aecon": {
@@ -3703,17 +3704,16 @@
    "url": "alpiq.com"
   },
   "amentum": {
-   "blad": "HTTP 503",
-   "bledow": 1,
+   "bledow": 0,
    "firma": "Amentum",
    "gleboko_do": "2023",
-   "jadrowych_razem": 693,
+   "jadrowych_razem": 696,
    "kraj": "GB",
    "lata": {
     "2022": {
      "adresow": 813,
-     "jadrowe": 9,
-     "pobrane": 122,
+     "jadrowe": 12,
+     "pobrane": 162,
      "szczegolow": 164
     },
     "2023": {
@@ -3743,9 +3743,9 @@
    },
    "najstarszy": "20200805",
    "nastepny_rok": 2022,
-   "ofert_razem": 16529,
-   "ostatnio": "2026-12-09",
-   "status": "błąd archiwum",
+   "ofert_razem": 16569,
+   "ostatnio": "2026-12-10",
+   "status": "w toku",
    "url": "amentumcareers.com"
   },
   "anav_asc_vandell_s": {
@@ -4443,7 +4443,7 @@
    "najstarszy": "20180810",
    "nastepny_rok": 2025,
    "ofert_razem": 0,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "ase-ec.ru"
   },
@@ -4603,13 +4603,13 @@
    "bledow": 0,
    "firma": "AtkinsRéalis",
    "gleboko_do": "2026",
-   "jadrowych_razem": 11289,
+   "jadrowych_razem": 11317,
    "kraj": "GB",
    "lata": {
     "2025": {
      "adresow": 19427,
-     "jadrowe": 9016,
-     "pobrane": 10862,
+     "jadrowe": 9044,
+     "pobrane": 10895,
      "szczegolow": 15791
     },
     "2026": {
@@ -4621,8 +4621,8 @@
    },
    "najstarszy": "20231001",
    "nastepny_rok": 2025,
-   "ofert_razem": 13424,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 13457,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "careers.atkinsrealis.com"
   },
@@ -5117,7 +5117,7 @@
    "najstarszy": "20161128",
    "nastepny_rok": 2018,
    "ofert_razem": 18365,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "jobs.babcockinternational.com"
   },
@@ -5159,13 +5159,13 @@
    "bledow": 0,
    "firma": "Bechtel",
    "gleboko_do": "2025",
-   "jadrowych_razem": 22373,
+   "jadrowych_razem": 22456,
    "kraj": "US",
    "lata": {
     "2024": {
      "adresow": 6215,
-     "jadrowe": 4187,
-     "pobrane": 4187,
+     "jadrowe": 4270,
+     "pobrane": 4270,
      "szczegolow": 4596
     },
     "2025": {
@@ -5183,8 +5183,8 @@
    },
    "najstarszy": "20121113",
    "nastepny_rok": 2024,
-   "ofert_razem": 22373,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 22456,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "jobs.bechtel.com"
   },
@@ -6643,7 +6643,7 @@
   },
   "capgemini_engineering": {
    "blad": "HTTP 504",
-   "bledow": 12,
+   "bledow": 13,
    "firma": "Capgemini Engineering",
    "gleboko_do": "2023",
    "jadrowych_razem": 0,
@@ -6683,7 +6683,7 @@
    "najstarszy": "19961227",
    "nastepny_rok": 2022,
    "ofert_razem": 471,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "capgemini.com"
   },
@@ -6967,7 +6967,7 @@
   },
   "cea": {
    "blad": "HTTP 504",
-   "bledow": 4,
+   "bledow": 5,
    "firma": "CEA",
    "gleboko_do": "2016",
    "jadrowych_razem": 288,
@@ -7043,7 +7043,7 @@
    "najstarszy": "19970209",
    "nastepny_rok": 2015,
    "ofert_razem": 354,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "cea.fr"
   },
@@ -7406,10 +7406,16 @@
   "cgn_cn": {
    "bledow": 0,
    "firma": "CGN",
-   "gleboko_do": "2026",
-   "jadrowych_razem": 4,
+   "gleboko_do": "2025",
+   "jadrowych_razem": 20,
    "kraj": "CN",
    "lata": {
+    "2024": {
+     "adresow": 1111,
+     "jadrowe": 16,
+     "pobrane": 16,
+     "szczegolow": 44
+    },
     "2025": {
      "adresow": 1913,
      "jadrowe": 0,
@@ -7424,9 +7430,9 @@
     }
    },
    "najstarszy": "20020528",
-   "nastepny_rok": 2025,
-   "ofert_razem": 4,
-   "ostatnio": "2026-12-09",
+   "nastepny_rok": 2024,
+   "ofert_razem": 20,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "cgnpc.com.cn"
   },
@@ -8277,13 +8283,13 @@
    "bledow": 0,
    "firma": "Dominion Energy",
    "gleboko_do": "2024",
-   "jadrowych_razem": 4850,
+   "jadrowych_razem": 4899,
    "kraj": "US",
    "lata": {
     "2023": {
      "adresow": 10465,
-     "jadrowe": 970,
-     "pobrane": 3136,
+     "jadrowe": 1019,
+     "pobrane": 3248,
      "szczegolow": 6827
     },
     "2024": {
@@ -8307,8 +8313,8 @@
    },
    "najstarszy": "20170703",
    "nastepny_rok": 2023,
-   "ofert_razem": 15280,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 15392,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "careers.dominionenergy.com"
   },
@@ -8608,13 +8614,13 @@
    "bledow": 0,
    "firma": "EDF Energy careers",
    "gleboko_do": "2026",
-   "jadrowych_razem": 338,
+   "jadrowych_razem": 359,
    "kraj": "GB",
    "lata": {
     "2025": {
      "adresow": 1120,
-     "jadrowe": 138,
-     "pobrane": 217,
+     "jadrowe": 159,
+     "pobrane": 304,
      "szczegolow": 780
     },
     "2026": {
@@ -8626,8 +8632,8 @@
    },
    "najstarszy": "20180905",
    "nastepny_rok": 2025,
-   "ofert_razem": 503,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 590,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "careers.edfenergy.com"
   },
@@ -8879,7 +8885,7 @@
     "2023": {
      "adresow": 14378,
      "jadrowe": 0,
-     "pobrane": 246,
+     "pobrane": 295,
      "szczegolow": 5399
     },
     "2024": {
@@ -8903,8 +8909,8 @@
    },
    "najstarszy": "19981202",
    "nastepny_rok": 2023,
-   "ofert_razem": 11659,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 11708,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "enbw.com"
   },
@@ -10953,13 +10959,19 @@
    "url": "firstlightfusion.com"
   },
   "fluor": {
-   "blad": "HTTP 503",
+   "blad": "HTTP 504",
    "bledow": 1,
    "firma": "Fluor",
-   "gleboko_do": "2005",
+   "gleboko_do": "2004",
    "jadrowych_razem": 714,
    "kraj": "US",
    "lata": {
+    "2004": {
+     "adresow": 2276,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
     "2005": {
      "adresow": 3366,
      "jadrowe": 0,
@@ -11094,9 +11106,9 @@
     }
    },
    "najstarszy": "19961223",
-   "nastepny_rok": 2004,
+   "nastepny_rok": 2003,
    "ofert_razem": 2084,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "fluor.com"
   },
@@ -11548,13 +11560,13 @@
    "bledow": 0,
    "firma": "GE Vernova Hitachi Nuclear Energy",
    "gleboko_do": "2026",
-   "jadrowych_razem": 16639,
+   "jadrowych_razem": 16733,
    "kraj": "US",
    "lata": {
     "2025": {
      "adresow": 14994,
-     "jadrowe": 6323,
-     "pobrane": 6323,
+     "jadrowe": 6417,
+     "pobrane": 6417,
      "szczegolow": 14066
     },
     "2026": {
@@ -11566,8 +11578,8 @@
    },
    "najstarszy": "20251206",
    "nastepny_rok": 2025,
-   "ofert_razem": 16639,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 16733,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "careers.gevernova.com"
   },
@@ -12155,13 +12167,13 @@
    "bledow": 0,
    "firma": "Hatch",
    "gleboko_do": "2023",
-   "jadrowych_razem": 339,
+   "jadrowych_razem": 340,
    "kraj": "CA",
    "lata": {
     "2022": {
      "adresow": 1774,
-     "jadrowe": 9,
-     "pobrane": 194,
+     "jadrowe": 10,
+     "pobrane": 233,
      "szczegolow": 1308
     },
     "2023": {
@@ -12191,8 +12203,8 @@
    },
    "najstarszy": "20161222",
    "nastepny_rok": 2022,
-   "ofert_razem": 6714,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 6753,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "jobs.hatch.com"
   },
@@ -12446,19 +12458,19 @@
    "bledow": 0,
    "firma": "EDF HPC Jobs Service",
    "gleboko_do": null,
-   "jadrowych_razem": 759,
+   "jadrowych_razem": 886,
    "kraj": "GB",
    "lata": {
     "2026": {
      "adresow": 1367,
-     "jadrowe": 759,
-     "pobrane": 759,
+     "jadrowe": 886,
+     "pobrane": 886,
      "szczegolow": 1158
     }
    },
    "najstarszy": "20190717",
-   "ofert_razem": 759,
-   "ostatnio": "2026-12-09",
+   "ofert_razem": 886,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "hpcjobsservice.edfenergy.com"
   },
@@ -13389,8 +13401,8 @@
    "url": "www.iter.org/public/jobs"
   },
   "jacobs": {
-   "blad": "HTTP 503",
-   "bledow": 5,
+   "blad": "HTTP 504",
+   "bledow": 6,
    "firma": "Jacobs",
    "gleboko_do": "2024",
    "jadrowych_razem": 60,
@@ -13424,7 +13436,7 @@
    "najstarszy": "20010220",
    "nastepny_rok": 2023,
    "ofert_razem": 3184,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "jacobs.com"
   },
@@ -13459,13 +13471,18 @@
    "url": "careers.atkinsrealis.com"
   },
   "jaea_jp": {
-   "blad": "HTTP 503",
-   "bledow": 2,
+   "bledow": 0,
    "firma": "JAEA",
    "gleboko_do": "2026",
-   "jadrowych_razem": 89,
+   "jadrowych_razem": 192,
    "kraj": "JP",
    "lata": {
+    "2025": {
+     "adresow": 20000,
+     "jadrowe": 103,
+     "pobrane": 103,
+     "szczegolow": 114
+    },
     "2026": {
      "adresow": 20000,
      "jadrowe": 89,
@@ -13475,9 +13492,9 @@
    },
    "najstarszy": "20051013",
    "nastepny_rok": 2025,
-   "ofert_razem": 89,
-   "ostatnio": "2026-12-09",
-   "status": "błąd archiwum",
+   "ofert_razem": 192,
+   "ostatnio": "2026-12-10",
+   "status": "w toku",
    "url": "jaea.go.jp"
   },
   "javys": {
@@ -14040,12 +14057,19 @@
    "url": "www.kit-ausbildung.de/de/offene-stellen"
   },
   "kazatomprom": {
-   "bledow": 0,
+   "blad": "HTTP 504",
+   "bledow": 1,
    "firma": "Kazatomprom",
-   "gleboko_do": "2009",
+   "gleboko_do": "2008",
    "jadrowych_razem": 2,
    "kraj": "KZ",
    "lata": {
+    "2008": {
+     "adresow": 82,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
     "2009": {
      "adresow": 239,
      "jadrowe": 0,
@@ -14156,10 +14180,10 @@
     }
    },
    "najstarszy": "20010201",
-   "nastepny_rok": 2008,
+   "nastepny_rok": 2007,
    "ofert_razem": 22,
-   "ostatnio": "2026-12-09",
-   "status": "w toku",
+   "ostatnio": "2026-12-10",
+   "status": "błąd archiwum",
    "url": "kazatomprom.kz"
   },
   "kepco_enc": {
@@ -14363,10 +14387,34 @@
    "blad": "HTTP 503",
    "bledow": 1,
    "firma": "KHNP",
-   "gleboko_do": "2018",
+   "gleboko_do": "2014",
    "jadrowych_razem": 57,
    "kraj": "KR",
    "lata": {
+    "2014": {
+     "adresow": 6179,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2015": {
+     "adresow": 3377,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2016": {
+     "adresow": 7084,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2017": {
+     "adresow": 2832,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
     "2018": {
      "adresow": 3070,
      "jadrowe": 0,
@@ -14423,9 +14471,9 @@
     }
    },
    "najstarszy": "20010331",
-   "nastepny_rok": 2017,
+   "nastepny_rok": 2013,
    "ofert_razem": 57,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "khnp.co.kr"
   },
@@ -14728,7 +14776,7 @@
    "kraj": "PL",
    "lata": {
     "2026": {
-     "adresow": 19013,
+     "adresow": 19146,
      "jadrowe": 2,
      "pobrane": 2,
      "szczegolow": 5
@@ -14736,7 +14784,7 @@
    },
    "najstarszy": "20160610",
    "ofert_razem": 2,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "nabory.kprm.gov.pl"
   },
@@ -15088,7 +15136,7 @@
   },
   "max_planck_institut_f_r_plasmaphysik_ipp": {
    "blad": "ChunkedEncodingError",
-   "bledow": 12,
+   "bledow": 13,
    "firma": "Max-Planck-Institut für Plasmaphysik (IPP)",
    "gleboko_do": "2026",
    "jadrowych_razem": 36,
@@ -15110,7 +15158,7 @@
    "najstarszy": "19970706",
    "nastepny_rok": 2025,
    "ofert_razem": 109,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "ipp.mpg.de"
   },
@@ -16109,14 +16157,20 @@
   "nawah": {
    "bledow": 0,
    "firma": "Nawah Energy (Barakah)",
-   "gleboko_do": "2025",
-   "jadrowych_razem": 555,
+   "gleboko_do": "2024",
+   "jadrowych_razem": 658,
    "kraj": "AE",
    "lata": {
+    "2023": {
+     "adresow": 773,
+     "jadrowe": 68,
+     "pobrane": 68,
+     "szczegolow": 153
+    },
     "2024": {
      "adresow": 690,
-     "jadrowe": 254,
-     "pobrane": 254,
+     "jadrowe": 289,
+     "pobrane": 289,
      "szczegolow": 289
     },
     "2025": {
@@ -16133,9 +16187,9 @@
     }
    },
    "najstarszy": "20160828",
-   "nastepny_rok": 2024,
-   "ofert_razem": 555,
-   "ostatnio": "2026-12-09",
+   "nastepny_rok": 2023,
+   "ofert_razem": 658,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "nawah.ae"
   },
@@ -16252,17 +16306,16 @@
    "url": "ncbj.gov.pl/praca"
   },
   "nextera_energy": {
-   "blad": "HTTP 503",
-   "bledow": 1,
+   "bledow": 0,
    "firma": "NextEra Energy",
    "gleboko_do": "2026",
-   "jadrowych_razem": 933,
+   "jadrowych_razem": 949,
    "kraj": "US",
    "lata": {
     "2025": {
      "adresow": 17921,
-     "jadrowe": 705,
-     "pobrane": 3766,
+     "jadrowe": 721,
+     "pobrane": 3879,
      "szczegolow": 4038
     },
     "2026": {
@@ -16274,9 +16327,9 @@
    },
    "najstarszy": "20090116",
    "nastepny_rok": 2025,
-   "ofert_razem": 5884,
-   "ostatnio": "2026-12-09",
-   "status": "błąd archiwum",
+   "ofert_razem": 5997,
+   "ostatnio": "2026-12-10",
+   "status": "w toku",
    "url": "nexteraenergy.com"
   },
   "niaep": {
@@ -16660,7 +16713,7 @@
    "najstarszy": "20211207",
    "nastepny_rok": 2023,
    "ofert_razem": 217,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "npcilcareers.co.in"
   },
@@ -18410,8 +18463,8 @@
    "url": "pracodawcy.pracuj.pl/company/20010577"
   },
   "pracuj_oferty_jadrowe": {
-   "blad": "HTTP 503",
-   "bledow": 4,
+   "blad": "HTTP 504",
+   "bledow": 5,
    "firma": "pracuj.pl - oferty z jądrowym słowem w adresie",
    "gleboko_do": null,
    "jadrowych_razem": 0,
@@ -18419,7 +18472,7 @@
    "lata": {},
    "najstarszy": "20130210",
    "ofert_razem": 0,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "błąd archiwum",
    "url": "pracuj.pl/praca/"
   },
@@ -19144,14 +19197,20 @@
   "rosatom_ru": {
    "bledow": 0,
    "firma": "Rosatom",
-   "gleboko_do": "2021",
-   "jadrowych_razem": 201,
+   "gleboko_do": "2020",
+   "jadrowych_razem": 270,
    "kraj": "RU",
    "lata": {
+    "2019": {
+     "adresow": 616,
+     "jadrowe": 68,
+     "pobrane": 68,
+     "szczegolow": 69
+    },
     "2020": {
      "adresow": 369,
-     "jadrowe": 87,
-     "pobrane": 87,
+     "jadrowe": 88,
+     "pobrane": 88,
      "szczegolow": 88
     },
     "2021": {
@@ -19192,23 +19251,35 @@
     }
    },
    "najstarszy": "20160604",
-   "nastepny_rok": 2020,
-   "ofert_razem": 201,
-   "ostatnio": "2026-12-09",
+   "nastepny_rok": 2019,
+   "ofert_razem": 270,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "rosatom.ru/career"
   },
   "rosenergoatom": {
    "bledow": 0,
    "firma": "Rosenergoatom",
-   "gleboko_do": "2020",
-   "jadrowych_razem": 44,
+   "gleboko_do": "2018",
+   "jadrowych_razem": 81,
    "kraj": "RU",
    "lata": {
-    "2019": {
-     "adresow": 17552,
+    "2017": {
+     "adresow": 11874,
      "jadrowe": 0,
      "pobrane": 0,
+     "szczegolow": 13
+    },
+    "2018": {
+     "adresow": 9684,
+     "jadrowe": 10,
+     "pobrane": 10,
+     "szczegolow": 10
+    },
+    "2019": {
+     "adresow": 17552,
+     "jadrowe": 27,
+     "pobrane": 27,
      "szczegolow": 27
     },
     "2020": {
@@ -19255,9 +19326,9 @@
     }
    },
    "najstarszy": "20000526",
-   "nastepny_rok": 2019,
-   "ofert_razem": 44,
-   "ostatnio": "2026-12-09",
+   "nastepny_rok": 2017,
+   "ofert_razem": 81,
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "rosenergoatom.ru"
   },
@@ -19604,10 +19675,40 @@
   "seas_sk": {
    "bledow": 0,
    "firma": "Slovenské elektrárne (Mochovce)",
-   "gleboko_do": "2005",
+   "gleboko_do": "2000",
    "jadrowych_razem": 56,
    "kraj": "SK",
    "lata": {
+    "2000": {
+     "adresow": 11,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2001": {
+     "adresow": 280,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2002": {
+     "adresow": 331,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2003": {
+     "adresow": 717,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
+    "2004": {
+     "adresow": 500,
+     "jadrowe": 0,
+     "pobrane": 0,
+     "szczegolow": 0
+    },
     "2005": {
      "adresow": 208,
      "jadrowe": 0,
@@ -19742,10 +19843,11 @@
     }
    },
    "najstarszy": "20000304",
-   "nastepny_rok": 2004,
+   "nastepny_rok": 1999,
    "ofert_razem": 56,
-   "ostatnio": "2026-12-09",
-   "status": "w toku",
+   "ostatnio": "2026-12-10",
+   "sprawdzone_do_roku": 2026,
+   "status": "dno",
    "url": "seas.sk"
   },
   "seibersdorf_laboratories": {
@@ -20035,7 +20137,7 @@
    "najstarszy": "20220413",
    "nastepny_rok": 2022,
    "ofert_razem": 5122,
-   "ostatnio": "2026-12-09",
+   "ostatnio": "2026-12-10",
    "status": "w toku",
    "url": "jobs.siemens-energy.com/en_US/jobs"
   },
@@ -24925,86 +25027,86 @@
  },
  "obszary": {
   "Inżynieria i projektowanie": {
-   "j": 352,
+   "j": 454,
    "w": 0
   },
   "Zarządzanie projektem": {
-   "j": 314,
+   "j": 362,
    "w": 0
   },
   "Eksploatacja i utrzymanie ruchu": {
-   "j": 232,
+   "j": 259,
    "w": 0
   },
   "Budowa i montaż": {
-   "j": 212,
+   "j": 235,
    "w": 0
   },
   "Staże i praktyki": {
-   "j": 127,
-   "w": 15
+   "j": 153,
+   "w": 17
   },
   "Inne": {
-   "j": 41,
-   "w": 88
-  },
-  "Finanse i administracja": {
-   "j": 7,
-   "w": 99
+   "j": 40,
+   "w": 101
   },
   "Zakupy i łańcuch dostaw": {
-   "j": 10,
-   "w": 90
+   "j": 13,
+   "w": 111
+  },
+  "Finanse i administracja": {
+   "j": 8,
+   "w": 112
   },
   "IT i cyberbezpieczeństwo": {
    "j": 18,
-   "w": 68
+   "w": 81
+  },
+  "Jakość (QA/QC)": {
+   "j": 95,
+   "w": 0
   },
   "BHP i środowisko": {
-   "j": 78,
+   "j": 85,
    "w": 0
   },
   "Bezpieczeństwo jądrowe i ochrona radiologiczna": {
-   "j": 74,
-   "w": 0
-  },
-  "Jakość (QA/QC)": {
-   "j": 72,
+   "j": 80,
    "w": 0
   },
   "HR i szkolenia": {
-   "j": 10,
-   "w": 34
+   "j": 11,
+   "w": 36
   },
   "Badania i rozwój": {
    "j": 32,
    "w": 0
   },
+  "Prawo i regulacje": {
+   "j": 4,
+   "w": 21
+  },
   "Ochrona fizyczna": {
    "j": 8,
-   "w": 10
-  },
-  "Prawo i regulacje": {
-   "j": 3,
-   "w": 15
+   "w": 11
   }
  },
  "klasy": {
-  "A": 1259,
-  "C": 360,
-  "B": 390
+  "A": 1558,
+  "C": 395,
+  "B": 394
  },
  "pokrycie": {
   "PL": {
    "Bechtel": {
-    "n": 65,
+    "n": 68,
     "zrodla": [
      "bechtel",
      "pracuj"
     ]
    },
    "Westinghouse": {
-    "n": 41,
+    "n": 55,
     "zrodla": [
      "westinghouse"
     ]
@@ -25061,21 +25163,21 @@
     ]
    },
    "Altrad Endel": {
-    "n": 87,
+    "n": 97,
     "zrodla": [
      "pr_endel"
+    ]
+   },
+   "Westinghouse": {
+    "n": 49,
+    "zrodla": [
+     "westinghouse"
     ]
    },
    "CEA": {
     "n": 36,
     "zrodla": [
      "cea"
-    ]
-   },
-   "Westinghouse": {
-    "n": 31,
-    "zrodla": [
-     "westinghouse"
     ]
    },
    "ITER Organization": {
@@ -25085,7 +25187,7 @@
     ]
    },
    "Egis": {
-    "n": 22,
+    "n": 26,
     "zrodla": [
      "pr_egis"
     ]
@@ -25093,13 +25195,13 @@
   },
   "US": {
    "Westinghouse": {
-    "n": 384,
+    "n": 591,
     "zrodla": [
      "westinghouse"
     ]
    },
    "Bechtel": {
-    "n": 31,
+    "n": 50,
     "zrodla": [
      "bechtel"
     ]
@@ -25113,7 +25215,7 @@
   },
   "GB": {
    "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": {
-    "n": 160,
+    "n": 167,
     "zrodla": [
      "hpc"
     ]
@@ -25131,13 +25233,13 @@
     ]
    },
    "NDA group (Sellafield, NRS, NWS, NTS)": {
-    "n": 24,
+    "n": 29,
     "zrodla": [
      "pr_nda"
     ]
    },
    "Westinghouse": {
-    "n": 19,
+    "n": 22,
     "zrodla": [
      "westinghouse"
     ]
@@ -25146,12 +25248,6 @@
     "n": 11,
     "zrodla": [
      "bechtel"
-    ]
-   },
-   "UK Atomic Energy Authority (UKAEA)": {
-    "n": 10,
-    "zrodla": [
-     "pr_ukaea"
     ]
    },
    "Groupe EDF": {
@@ -25164,6 +25260,12 @@
     "n": 9,
     "zrodla": [
      "edfuk"
+    ]
+   },
+   "UK Atomic Energy Authority (UKAEA)": {
+    "n": 9,
+    "zrodla": [
+     "pr_ukaea"
     ]
    },
    "Sellafield Ltd": {
@@ -25207,9 +25309,23 @@
   },
   "RO": {
    "Nuclearelectrica (SNN)": {
-    "n": 63,
+    "n": 65,
     "zrodla": [
      "snn"
+    ]
+   }
+  },
+  "AE": {
+   "ENEC / Nawah (Barakah)": {
+    "n": 56,
+    "zrodla": [
+     "pr_enec"
+    ]
+   },
+   "Westinghouse": {
+    "n": 2,
+    "zrodla": [
+     "westinghouse"
     ]
    }
   },
@@ -25221,7 +25337,7 @@
     ]
    },
    "Westinghouse": {
-    "n": 17,
+    "n": 18,
     "zrodla": [
      "westinghouse"
     ]
@@ -25233,29 +25349,15 @@
     ]
    }
   },
-  "AE": {
-   "ENEC / Nawah (Barakah)": {
-    "n": 53,
-    "zrodla": [
-     "pr_enec"
-    ]
-   },
-   "Westinghouse": {
-    "n": 1,
-    "zrodla": [
-     "westinghouse"
-    ]
-   }
-  },
   "IT": {
    "Westinghouse": {
-    "n": 25,
+    "n": 27,
     "zrodla": [
      "westinghouse"
     ]
    },
    "Groupe EDF": {
-    "n": 6,
+    "n": 5,
     "zrodla": [
      "edf_rss"
     ]
@@ -25263,7 +25365,7 @@
   },
   "ES": {
    "Westinghouse": {
-    "n": 15,
+    "n": 24,
     "zrodla": [
      "westinghouse"
     ]
@@ -25284,6 +25386,20 @@
     "n": 2,
     "zrodla": [
      "f4e"
+    ]
+   }
+  },
+  "SK": {
+   "Slovenské elektrárne (Mochovce, Bohunice)": {
+    "n": 17,
+    "zrodla": [
+     "pr_seas"
+    ]
+   },
+   "Westinghouse": {
+    "n": 5,
+    "zrodla": [
+     "westinghouse"
     ]
    }
   },
@@ -25337,6 +25453,28 @@
     ]
    }
   },
+  "CA": {
+   "Westinghouse": {
+    "n": 7,
+    "zrodla": [
+     "westinghouse"
+    ]
+   },
+   "Ontario Power Generation": {
+    "n": 4,
+    "zrodla": [
+     "opg"
+    ]
+   }
+  },
+  "BE": {
+   "Westinghouse": {
+    "n": 10,
+    "zrodla": [
+     "westinghouse"
+    ]
+   }
+  },
   "CH": {
    "Axpo (Beznau, Leibstadt)": {
     "n": 4,
@@ -25363,19 +25501,17 @@
     ]
    }
   },
-  "BE": {
+  "JP": {
    "Westinghouse": {
-    "n": 7,
+    "n": 4,
     "zrodla": [
      "westinghouse"
     ]
-   }
-  },
-  "CA": {
-   "Westinghouse": {
-    "n": 6,
+   },
+   "Japan Atomic Energy Agency (JAEA)": {
+    "n": 3,
     "zrodla": [
-     "westinghouse"
+     "pr_jaea"
     ]
    }
   },
@@ -25387,14 +25523,6 @@
     ]
    }
   },
-  "SK": {
-   "Westinghouse": {
-    "n": 4,
-    "zrodla": [
-     "westinghouse"
-    ]
-   }
-  },
   "CN": {
    "Westinghouse": {
     "n": 4,
@@ -25403,17 +25531,411 @@
     ]
    }
   },
-  "JP": {
-   "Westinghouse": {
-    "n": 2,
+  "DK": {
+   "Vattenfall": {
+    "n": 1,
     "zrodla": [
-     "westinghouse"
+     "vattenfall"
     ]
    }
   }
  },
- "zrodla": {},
- "rotacja": null,
+ "zrodla": {
+  "pej": {
+   "nazwa": "PEJ",
+   "kraj": "PL",
+   "ok": true,
+   "n": [
+    8,
+    8
+   ],
+   "s": 40,
+   "blad": null
+  },
+  "osge": {
+   "nazwa": "osge",
+   "kraj": "",
+   "ok": true,
+   "n": [
+    0,
+    0
+   ],
+   "s": 2,
+   "blad": null
+  },
+  "pracuj": {
+   "nazwa": "pracuj.pl",
+   "kraj": "PL",
+   "ok": true,
+   "n": 18,
+   "s": 31,
+   "blad": null
+  },
+  "ncbj": {
+   "nazwa": "NCBJ",
+   "kraj": "PL",
+   "ok": true,
+   "n": 6,
+   "s": 11,
+   "blad": null
+  },
+  "zuop": {
+   "nazwa": "zuop",
+   "kraj": "",
+   "ok": true,
+   "n": [
+    0,
+    0
+   ],
+   "s": 1,
+   "blad": null
+  },
+  "kprm": {
+   "nazwa": "Nabory KPRM (PAA, ministerstwa)",
+   "kraj": "PL",
+   "ok": true,
+   "n": [
+    0,
+    0
+   ],
+   "s": 122,
+   "blad": null
+  },
+  "clor": {
+   "nazwa": "CLOR",
+   "kraj": "PL",
+   "ok": true,
+   "n": 4,
+   "s": 1,
+   "blad": null
+  },
+  "kznpp": {
+   "nazwa": "Kozloduy NPP",
+   "kraj": "BG",
+   "ok": true,
+   "n": [
+    4,
+    0
+   ],
+   "s": 3,
+   "blad": null
+  },
+  "snn": {
+   "nazwa": "Nuclearelectrica",
+   "kraj": "RO",
+   "ok": true,
+   "n": [
+    65,
+    3
+   ],
+   "s": 20,
+   "blad": null
+  },
+  "szc": {
+   "nazwa": "Sizewell C",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    15,
+    3
+   ],
+   "s": 3,
+   "blad": null
+  },
+  "hpc": {
+   "nazwa": "HPC / SZC Jobs Service",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    219,
+    21
+   ],
+   "s": 48,
+   "blad": null
+  },
+  "iter": {
+   "nazwa": "ITER",
+   "kraj": "FR",
+   "ok": true,
+   "n": [
+    27,
+    1
+   ],
+   "s": 5,
+   "blad": null
+  },
+  "f4e": {
+   "nazwa": "f4e",
+   "kraj": "",
+   "ok": true,
+   "n": [
+    2,
+    2
+   ],
+   "s": 1,
+   "blad": null
+  },
+  "iaea": {
+   "nazwa": "IAEA",
+   "kraj": "AT",
+   "ok": true,
+   "n": [
+    21,
+    2
+   ],
+   "s": 2,
+   "blad": null
+  },
+  "edfuk": {
+   "nazwa": "EDF Energy",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    22,
+    0
+   ],
+   "s": 6,
+   "blad": null
+  },
+  "fortum": {
+   "nazwa": "Fortum",
+   "kraj": "FI",
+   "ok": true,
+   "n": [
+    13,
+    0
+   ],
+   "s": 5,
+   "blad": null
+  },
+  "cea": {
+   "nazwa": "CEA",
+   "kraj": "FR",
+   "ok": true,
+   "n": [
+    619,
+    22
+   ],
+   "s": 118,
+   "blad": null
+  },
+  "vattenfall": {
+   "nazwa": "Vattenfall",
+   "kraj": "SE",
+   "ok": true,
+   "n": [
+    194,
+    38
+   ],
+   "s": 44,
+   "blad": null
+  },
+  "edf_rss": {
+   "nazwa": "edf_rss",
+   "kraj": "",
+   "ok": true,
+   "n": [
+    656,
+    656
+   ],
+   "s": 582,
+   "blad": null
+  },
+  "pr_anav": {
+   "nazwa": "ANAV (Ascó, Vandellós)",
+   "kraj": "ES",
+   "ok": true,
+   "n": [
+    2,
+    0
+   ],
+   "s": 2,
+   "blad": null
+  },
+  "pr_gns": {
+   "nazwa": "GNS Gesellschaft für Nuklear-Service",
+   "kraj": "DE",
+   "ok": true,
+   "n": [
+    5,
+    0
+   ],
+   "s": 1,
+   "blad": null
+  },
+  "pr_blykalla": {
+   "nazwa": "Blykalla",
+   "kraj": "SE",
+   "ok": true,
+   "n": [
+    20,
+    0
+   ],
+   "s": 1,
+   "blad": null
+  },
+  "pr_endel": {
+   "nazwa": "Altrad Endel",
+   "kraj": "FR",
+   "ok": true,
+   "n": [
+    184,
+    17
+   ],
+   "s": 63,
+   "blad": null
+  },
+  "pr_axpo": {
+   "nazwa": "Axpo (Beznau, Leibstadt)",
+   "kraj": "CH",
+   "ok": true,
+   "n": [
+    80,
+    18
+   ],
+   "s": 82,
+   "blad": null
+  },
+  "pr_psi": {
+   "nazwa": "Paul Scherrer Institut (PSI)",
+   "kraj": "CH",
+   "ok": true,
+   "n": [
+    17,
+    5
+   ],
+   "s": 9,
+   "blad": null
+  },
+  "pr_egis": {
+   "nazwa": "Egis",
+   "kraj": "FR",
+   "ok": true,
+   "n": [
+    300,
+    38
+   ],
+   "s": 106,
+   "blad": null
+  },
+  "pr_nda": {
+   "nazwa": "NDA group (Sellafield, NRS, NWS, NTS)",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    29,
+    14
+   ],
+   "s": 27,
+   "blad": null
+  },
+  "pr_ukaea": {
+   "nazwa": "UK Atomic Energy Authority (UKAEA)",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    10,
+    9
+   ],
+   "s": 47,
+   "blad": null
+  },
+  "pr_sellafield": {
+   "nazwa": "Sellafield Ltd",
+   "kraj": "GB",
+   "ok": true,
+   "n": [
+    3,
+    0
+   ],
+   "s": 1,
+   "blad": null
+  },
+  "pr_enec": {
+   "nazwa": "ENEC / Nawah (Barakah)",
+   "kraj": "AE",
+   "ok": true,
+   "n": [
+    56,
+    4
+   ],
+   "s": 11,
+   "blad": null
+  },
+  "pr_jaea": {
+   "nazwa": "Japan Atomic Energy Agency (JAEA)",
+   "kraj": "JP",
+   "ok": true,
+   "n": [
+    3,
+    3
+   ],
+   "s": 5,
+   "blad": null
+  },
+  "pr_seas": {
+   "nazwa": "Slovenské elektrárne (Mochovce, Bohunice)",
+   "kraj": "SK",
+   "ok": true,
+   "n": [
+    51,
+    17
+   ],
+   "s": 43,
+   "blad": null
+  },
+  "pr_gsz_belaes": {
+   "nazwa": "ГП «Белорусская АЭС» (gsz.gov.by)",
+   "kraj": "BY",
+   "ok": true,
+   "n": [
+    84,
+    24
+   ],
+   "s": 43,
+   "blad": null
+  },
+  "bechtel": {
+   "nazwa": "Bechtel",
+   "kraj": "świat",
+   "ok": true,
+   "n": [
+    1254,
+    124,
+    27
+   ],
+   "s": 235,
+   "blad": null
+  },
+  "wec": {
+   "nazwa": "Westinghouse",
+   "kraj": "świat",
+   "ok": true,
+   "n": [
+    1092,
+    287
+   ],
+   "s": 490,
+   "blad": null
+  },
+  "opg": {
+   "nazwa": "Ontario Power Generation",
+   "kraj": "CA",
+   "ok": true,
+   "n": [
+    15,
+    15
+   ],
+   "s": 22,
+   "blad": null
+  }
+ },
+ "rotacja": {
+  "noc": 0,
+  "pominiete": [
+   "orano"
+  ]
+ },
  "niepodlaczone": [
   [
    "ENEC (Barakah)",
@@ -25481,106 +26003,110 @@
    "brak połączenia"
   ]
  ],
- "wygenerowano": "2026-12-10T06:12:54+00:00",
- "otwarte_razem": 2120,
- "tylko_analiza_otwarte": 1,
+ "wygenerowano": "2026-12-10T20:30:13+00:00",
+ "otwarte_razem": 2458,
+ "tylko_analiza_otwarte": 25,
  "otwarte": {
   "kraj": {
-   "FR": 652,
-   "US": 419,
-   "GB": 361,
-   "PL": 258,
+   "FR": 684,
+   "US": 645,
+   "GB": 375,
+   "PL": 275,
    "SE": 99,
-   "RO": 63,
-   "DE": 56,
-   "AE": 54,
-   "IT": 31,
-   "ES": 22,
+   "RO": 65,
+   "AE": 58,
+   "DE": 57,
+   "IT": 32,
+   "ES": 31,
+   "SK": 22,
    "AT": 21,
    "NL": 18,
    "CZ": 15,
    "BG": 14,
+   "CA": 11,
+   "BE": 10,
    "CH": 9,
-   "BE": 7,
-   "CA": 6,
+   "JP": 7,
    "FI": 5,
    "CN": 4,
-   "SK": 4,
-   "JP": 2
+   "DK": 1
   },
   "projekt": {
-   "-": 1423,
-   "Hinkley Point C": 156,
+   "-": 1714,
+   "Hinkley Point C": 162,
    "Sizewell C": 136,
-   "AP1000 Lubiatowo-Kopalino": 85,
-   "Barakah": 54,
-   "Cernavodă": 37,
-   "EPR2 Penly / Gravelines": 37,
+   "AP1000 Lubiatowo-Kopalino": 88,
+   "Barakah": 57,
+   "EPR2 Penly / Gravelines": 39,
+   "Cernavodă": 38,
    "La Hague": 35,
    "ITER": 31,
-   "Sellafield": 24,
+   "Sellafield": 28,
    "IAEA": 21,
+   "Mochovce": 17,
    "Flamanville 3": 14,
    "Forsmark": 13,
    "Kozloduy": 10,
    "Ringhals": 10,
-   "Dounreay": 7,
+   "Dounreay": 9,
+   "Ascó / Vandellós": 5,
    "Loviisa": 5,
+   "Pickering": 5,
    "Leibstadt": 4,
    "Oskarshamn": 4,
-   "Ascó / Vandellós": 2,
+   "Culham (UKAEA)": 3,
    "Fusion for Energy (F4E)": 2,
    "MARIA Świerk": 2,
    "Cernavodă 3-4": 1,
    "Chiny: Hualong One / CAP1000": 1,
-   "Culham (UKAEA)": 1,
    "Kozloduy 7-8": 1,
-   "Pickering": 1,
+   "STEP West Burton": 1,
    "Temelín": 1,
-   "Vogtle": 1,
-   "Wylfa / Rolls-Royce SMR": 1
+   "Vogtle": 1
   },
   "typ_obiektu": {
-   "-": 1423,
-   "bud": 431,
-   "eks": 142,
-   "odp": 66,
-   "fuz": 34,
+   "-": 1714,
+   "bud": 459,
+   "eks": 153,
+   "odp": 72,
+   "fuz": 37,
    "ins": 21,
-   "bad": 2,
-   "smr": 1
+   "bad": 2
   },
   "pracodawca": {
-   "westinghouse": 585,
-   "Groupe EDF": 240,
+   "westinghouse": 847,
+   "Groupe EDF": 239,
    "Orano": 230,
-   "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": 160,
-   "Vattenfall": 118,
+   "Hinkley Point C / Sizewell C Jobs Service (EDF i wykonawcy)": 167,
+   "bechtel": 124,
+   "Vattenfall": 119,
    "Państwowa Agencja Atomistyki w Warszawie": 110,
-   "bechtel": 102,
-   "Altrad Endel": 87,
-   "Nuclearelectrica (SNN)": 63,
+   "Altrad Endel": 97,
+   "Nuclearelectrica (SNN)": 65,
    "Sizewell C": 60,
-   "ENEC / Nawah (Barakah)": 53,
+   "ENEC / Nawah (Barakah)": 56,
    "Hinkley Point C Jobs Service (EDF i partnerzy)": 52,
    "CEA": 36,
+   "NDA group (Sellafield, NRS, NWS, NTS)": 29,
    "ITER Organization": 27,
-   "NDA group (Sellafield, NRS, NWS, NTS)": 24,
-   "Egis": 22,
+   "Egis": 26,
    "IAEA": 21,
    "Blykalla": 20,
    "Fortum": 17,
+   "Slovenské elektrárne (Mochovce, Bohunice)": 17,
    "Axpo (Beznau, Leibstadt)": 11,
-   "UK Atomic Energy Authority (UKAEA)": 10,
    "АЕЦ Козлодуй (Kozloduy NPP)": 10,
    "EDF Energy": 9,
    "Polskie Elektrownie Jądrowe sp. z o.o.": 9,
+   "UK Atomic Energy Authority (UKAEA)": 9,
    "pej": 8,
    "ČEZ": 6,
    "Bechtel Polska Sp. Z o.o.": 5,
    "GNS Gesellschaft für Nuklear-Service": 5,
    "Sellafield Ltd": 5,
    "Centralne Laboratorium Ochrony Radiologicznej (CLOR)": 4,
+   "Ontario Power Generation": 4,
+   "Japan Atomic Energy Agency (JAEA)": 3,
    "ANAV (Ascó, Vandellós)": 2,
    "Fusion for Energy (F4E)": 2,
    "Nagra": 2,
@@ -25589,34 +26115,37 @@
    "GE Vernova": 1
   },
   "zrodlo": {
-   "westinghouse": 585,
-   "edf_rss": 240,
+   "westinghouse": 847,
+   "edf_rss": 239,
    "orano": 230,
-   "hpc": 212,
-   "vattenfall": 118,
+   "hpc": 219,
+   "bechtel": 124,
+   "vattenfall": 119,
    "kprm": 110,
-   "bechtel": 102,
-   "pr_endel": 87,
-   "snn": 63,
+   "pr_endel": 97,
+   "snn": 65,
    "szc": 60,
-   "pr_enec": 53,
+   "pr_enec": 56,
    "cea": 36,
+   "pr_nda": 29,
    "iter": 27,
-   "pr_nda": 24,
-   "pr_egis": 22,
+   "pr_egis": 26,
    "iaea": 21,
    "pr_blykalla": 20,
    "fortum": 17,
+   "pr_seas": 17,
    "pracuj": 15,
    "pr_axpo": 11,
    "kznpp": 10,
-   "pr_ukaea": 10,
    "edfuk": 9,
+   "pr_ukaea": 9,
    "pej": 8,
    "cez": 6,
    "pr_gns": 5,
    "pr_sellafield": 5,
    "clor": 4,
+   "opg": 4,
+   "pr_jaea": 3,
    "f4e": 2,
    "ncbj": 2,
    "pr_anav": 2,
@@ -25624,68 +26153,78 @@
    "pr_psi": 2
   },
   "funkcja": {
-   "Inżynieria i projektowanie": 440,
-   "Zarządzanie projektem": 314,
-   "Eksploatacja i utrzymanie ruchu": 232,
-   "Budowa i montaż": 212,
-   "Staże i praktyki": 142,
-   "Inne": 131,
-   "Finanse i administracja": 122,
-   "Zakupy i łańcuch dostaw": 100,
-   "IT i cyberbezpieczeństwo": 85,
-   "BHP i środowisko": 78,
-   "Jakość (QA/QC)": 78,
-   "Bezpieczeństwo jądrowe i ochrona radiologiczna": 74,
-   "HR i szkolenia": 44,
+   "Inżynieria i projektowanie": 542,
+   "Zarządzanie projektem": 362,
+   "Eksploatacja i utrzymanie ruchu": 259,
+   "Budowa i montaż": 235,
+   "Staże i praktyki": 170,
+   "Inne": 143,
+   "Finanse i administracja": 136,
+   "Zakupy i łańcuch dostaw": 124,
+   "Jakość (QA/QC)": 101,
+   "IT i cyberbezpieczeństwo": 98,
+   "BHP i środowisko": 85,
+   "Bezpieczeństwo jądrowe i ochrona radiologiczna": 80,
+   "HR i szkolenia": 47,
    "Badania i rozwój": 32,
-   "Ochrona fizyczna": 18,
-   "Prawo i regulacje": 18
+   "Prawo i regulacje": 25,
+   "Ochrona fizyczna": 19
   },
   "poziom": {
-   "Specjalista": 1293,
-   "Senior lub ekspert": 330,
-   "Kierownik": 286,
-   "Junior / wykonawczy": 167,
-   "Praktyka lub staż": 44
+   "Specjalista": 1449,
+   "Senior lub ekspert": 405,
+   "Kierownik": 359,
+   "Junior / wykonawczy": 182,
+   "Praktyka lub staż": 63
   },
   "jezyk": {
-   "EN": 1381,
-   "FR": 399,
+   "EN": 1674,
+   "FR": 419,
    "PL": 134,
    "SV": 81,
-   "RO": 63,
+   "RO": 65,
    "DE": 27,
+   "SK": 17,
    "BG": 10,
-   "ES": 7,
+   "ES": 9,
    "NL": 7,
    "CS": 6,
+   "?": 3,
    "FI": 3,
-   "?": 2
+   "JA": 3
   }
  },
  "tylko_analiza": {
   "kraj": {
+   "BY": 24,
    "HU": 1
   },
   "projekt": {
-   "-": 1
+   "-": 25
   },
   "typ_obiektu": {
-   "-": 1
+   "-": 25
   },
   "pracodawca": {
+   "ГП «Белорусская АЭС» (gsz.gov.by)": 24,
    "Axpo (Beznau, Leibstadt)": 1
   },
   "zrodlo": {
+   "pr_gsz_belaes": 24,
    "pr_axpo": 1
   },
   "funkcja": {
+   "Eksploatacja i utrzymanie ruchu": 12,
+   "Inne": 6,
+   "Inżynieria i projektowanie": 5,
+   "Bezpieczeństwo jądrowe i ochrona radiologiczna": 1,
    "Finanse i administracja": 1
   },
   "poziom": {
-   "Specjalista": 1
+   "Specjalista": 25
   },
   "jezyk": {
+   "RU": 24,
    "EN": 1
   }
  },
@@ -25736,7 +26275,7 @@
   "2026-12-07": 41,
   "2026-12-08": 39,
   "2026-12-09": 53,
-  "2026-12-10": 51
+  "2026-12-10": 348
  },
  "zamkniete": {
   "2026-10-31": 307,
@@ -25751,32 +26290,33 @@
   "2026-11-14": 12,
   "2026-11-15": 11,
   "2026-11-16": 5,
-  "2026-11-17": 40,
+  "2026-11-17": 39,
   "2026-11-18": 37,
-  "2026-11-19": 16,
-  "2026-11-20": 27,
-  "2026-11-21": 58,
+  "2026-11-19": 15,
+  "2026-11-20": 26,
+  "2026-11-21": 57,
   "2026-11-22": 5,
   "2026-11-23": 9,
-  "2026-11-24": 31,
+  "2026-11-24": 30,
   "2026-11-25": 41,
   "2026-11-26": 39,
   "2026-11-27": 33,
   "2026-11-28": 21,
   "2026-11-29": 6,
   "2026-11-30": 8,
-  "2026-12-01": 100,
-  "2026-12-03": 255,
-  "2026-12-04": 78,
+  "2026-12-01": 98,
+  "2026-12-03": 186,
+  "2026-12-04": 67,
   "2026-12-05": 48,
-  "2026-12-06": 23,
+  "2026-12-06": 22,
   "2026-12-07": 113,
-  "2026-12-08": 44,
+  "2026-12-08": 42,
   "2026-12-09": 162,
-  "2026-12-10": 48
+  "2026-12-10": 97
  },
  "nowe_tylko_analiza": {
-  "2026-11-13": 1
+  "2026-11-13": 1,
+  "2026-12-10": 24
  },
  "zamkniete_tylko_analiza": {},
  "wynagrodzenia": {
@@ -25801,17 +26341,17 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 4,
+     "n": 6,
      "mediana": 40,
      "min": 22,
-     "max": 42
+     "max": 65
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 8,
-     "mediana": 101064,
-     "min": 71335,
+     "n": 9,
+     "mediana": 86027,
+     "min": 60750,
      "max": 182250
     },
     {
@@ -25843,8 +26383,8 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 10,
-     "mediana": 95850,
+     "n": 12,
+     "mediana": 90900,
      "min": 62912,
      "max": 131400
     },
@@ -25885,34 +26425,34 @@
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 108,
+     "n": 112,
      "mediana": 9950,
      "min": 5117,
-     "max": 23892
+     "max": 823333
     },
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 18,
-     "mediana": 181550,
+     "n": 20,
+     "mediana": 187850,
      "min": 124600,
-     "max": 269550
+     "max": 269600
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 141,
-     "mediana": 97650,
-     "min": 59176,
+     "n": 172,
+     "mediana": 95850,
+     "min": 60750,
      "max": 258750
     },
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 33,
-     "mediana": 56000,
+     "n": 34,
+     "mediana": 56558,
      "min": 41060,
-     "max": 80000
+     "max": 86739
     },
     {
      "waluta": "GBP",
@@ -25925,7 +26465,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 62,
+     "n": 72,
      "mediana": 51,
      "min": 18,
      "max": 80
@@ -25965,20 +26505,20 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 1,
-     "mediana": 2750,
-     "min": 2750,
-     "max": 2750
+     "n": 6,
+     "mediana": 3200,
+     "min": 2150,
+     "max": 4000
     }
    ],
    "Zakupy i łańcuch dostaw": [
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 11,
-     "mediana": 13000,
+     "n": 14,
+     "mediana": 15633,
      "min": 5808,
-     "max": 23892
+     "max": 1284166
     },
     {
      "waluta": "PLN",
@@ -25991,8 +26531,8 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 23,
-     "mediana": 101175,
+     "n": 35,
+     "mediana": 101250,
      "min": 56046,
      "max": 208298
     },
@@ -26023,7 +26563,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 13,
+     "n": 15,
      "mediana": 30,
      "min": 20,
      "max": 77
@@ -26057,10 +26597,10 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 12,
-     "mediana": 86027,
+     "n": 15,
+     "mediana": 89193,
      "min": 63693,
-     "max": 149544
+     "max": 212850
     },
     {
      "waluta": "GBP",
@@ -26073,7 +26613,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 22,
+     "n": 23,
      "mediana": 45,
      "min": 21,
      "max": 300
@@ -26107,9 +26647,9 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 7,
-     "mediana": 101250,
-     "min": 82175,
+     "n": 10,
+     "mediana": 98550,
+     "min": 52200,
      "max": 171550
     },
     {
@@ -26141,8 +26681,8 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 10,
-     "mediana": 31500,
+     "n": 11,
+     "mediana": 33000,
      "min": 24000,
      "max": 50000
     },
@@ -26177,6 +26717,14 @@
      "mediana": 20,
      "min": 17,
      "max": 24
+    },
+    {
+     "waluta": "EUR",
+     "okres": "mies",
+     "n": 5,
+     "mediana": 2176,
+     "min": 1411,
+     "max": 4000
     }
    ],
    "IT i cyberbezpieczeństwo": [
@@ -26207,15 +26755,15 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 14,
-     "mediana": 99508,
+     "n": 17,
+     "mediana": 95850,
      "min": 77850,
      "max": 146700
     },
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 7,
+     "n": 9,
      "mediana": 55716,
      "min": 43702,
      "max": 82000
@@ -26227,14 +26775,22 @@
      "mediana": 36000,
      "min": 36000,
      "max": 36000
+    },
+    {
+     "waluta": "EUR",
+     "okres": "mies",
+     "n": 2,
+     "mediana": 2550,
+     "min": 2500,
+     "max": 2600
     }
    ],
    "Finanse i administracja": [
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 21,
-     "mediana": 9000,
+     "n": 23,
+     "mediana": 8528,
      "min": 5117,
      "max": 23892
     },
@@ -26257,7 +26813,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 18,
+     "n": 22,
      "mediana": 102208,
      "min": 43834,
      "max": 220800
@@ -26265,7 +26821,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 30,
+     "n": 32,
      "mediana": 24,
      "min": 15,
      "max": 54
@@ -26299,31 +26855,31 @@
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 7,
-     "mediana": 10425,
+     "n": 8,
+     "mediana": 11633,
      "min": 7107,
      "max": 23892
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 29,
+     "n": 34,
      "mediana": 101250,
-     "min": 65700,
+     "min": 54900,
      "max": 146700
     },
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 9,
-     "mediana": 65000,
+     "n": 10,
+     "mediana": 66716,
      "min": 57000,
-     "max": 78281
+     "max": 98662
     },
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 11,
+     "n": 12,
      "mediana": 38,
      "min": 20,
      "max": 95
@@ -26331,10 +26887,18 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 9,
+     "n": 10,
      "mediana": 34250,
      "min": 28000,
      "max": 58350
+    },
+    {
+     "waluta": "EUR",
+     "okres": "mies",
+     "n": 1,
+     "mediana": 2700,
+     "min": 2700,
+     "max": 2700
     }
    ],
    "Eksploatacja i utrzymanie ruchu": [
@@ -26349,7 +26913,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 23,
+     "n": 31,
      "mediana": 69608,
      "min": 56486,
      "max": 205000
@@ -26357,7 +26921,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 23,
+     "n": 27,
      "mediana": 32000,
      "min": 25000,
      "max": 73250
@@ -26365,7 +26929,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 39,
+     "n": 43,
      "mediana": 35,
      "min": 13,
      "max": 85
@@ -26373,10 +26937,10 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 15,
-     "mediana": 42495,
+     "n": 18,
+     "mediana": 47588,
      "min": 31918,
-     "max": 84603
+     "max": 86739
     },
     {
      "waluta": "GBP",
@@ -26397,9 +26961,9 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 2,
-     "mediana": 2250,
-     "min": 2200,
+     "n": 4,
+     "mediana": 2090,
+     "min": 1800,
      "max": 2300
     }
    ],
@@ -26407,15 +26971,15 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 13,
+     "n": 14,
      "mediana": 207800,
      "min": 132700,
-     "max": 320450
+     "max": 544900
     },
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 6,
+     "n": 7,
      "mediana": 15633,
      "min": 8233,
      "max": 16500
@@ -26423,7 +26987,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 65,
+     "n": 79,
      "mediana": 116100,
      "min": 60750,
      "max": 200000
@@ -26431,8 +26995,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 43,
-     "mediana": 64261,
+     "n": 46,
+     "mediana": 63847,
      "min": 39637,
      "max": 84603
     },
@@ -26447,7 +27011,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 81,
+     "n": 92,
      "mediana": 47,
      "min": 23,
      "max": 100
@@ -26497,7 +27061,7 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 11,
+     "n": 12,
      "mediana": 288250,
      "min": 181550,
      "max": 475200
@@ -26513,16 +27077,16 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 16,
+     "n": 17,
      "mediana": 95850,
      "min": 50535,
-     "max": 220800
+     "max": 257750
     },
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 10,
-     "mediana": 67434,
+     "n": 11,
+     "mediana": 66868,
      "min": 36000,
      "max": 85000
     },
@@ -26537,7 +27101,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 21,
+     "n": 25,
      "mediana": 35000,
      "min": 30000,
      "max": 58350
@@ -26545,7 +27109,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 33,
+     "n": 38,
      "mediana": 55,
      "min": 17,
      "max": 114
@@ -26571,17 +27135,17 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 18,
+     "n": 20,
      "mediana": 26050,
-     "min": 22630,
+     "min": 18073,
      "max": 35000
     },
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 65,
+     "n": 78,
      "mediana": 27,
-     "min": 24,
+     "min": 18,
      "max": 52
     },
     {
@@ -26595,10 +27159,10 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 24,
+     "n": 28,
      "mediana": 854,
      "min": 662,
-     "max": 1682
+     "max": 1764
     }
    ],
    "Ochrona fizyczna": [
@@ -26647,10 +27211,18 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 7,
+     "n": 8,
      "mediana": 62500,
      "min": 44510,
      "max": 74380
+    },
+    {
+     "waluta": "USD",
+     "okres": "rok",
+     "n": 1,
+     "mediana": 131400,
+     "min": 131400,
+     "max": 131400
     }
    ]
   },
@@ -26659,18 +27231,18 @@
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 197,
-     "mediana": 10803,
+     "n": 208,
+     "mediana": 11206,
      "min": 5117,
-     "max": 38810
+     "max": 1284166
     },
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 84,
+     "n": 88,
      "mediana": 207800,
      "min": 100250,
-     "max": 475200
+     "max": 544900
     }
    ],
    "ES": [
@@ -26695,7 +27267,7 @@
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 337,
+     "n": 423,
      "mediana": 101250,
      "min": 50535,
      "max": 258750
@@ -26703,7 +27275,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 375,
+     "n": 426,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -26721,9 +27293,9 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 232,
-     "mediana": 57000,
-     "min": 22630,
+     "n": 246,
+     "mediana": 57117,
+     "min": 18073,
      "max": 122285
     },
     {
@@ -26755,17 +27327,25 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 28,
+     "n": 29,
      "mediana": 36950,
      "min": 33050,
      "max": 73250
+    },
+    {
+     "waluta": "USD",
+     "okres": "rok",
+     "n": 1,
+     "mediana": 52200,
+     "min": 52200,
+     "max": 52200
     }
    ],
    "CA": [
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 9,
+     "n": 10,
      "mediana": 97650,
      "min": 75875,
      "max": 120400
@@ -26827,7 +27407,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 77,
+     "n": 86,
      "mediana": 33000,
      "min": 24000,
      "max": 70000
@@ -26843,7 +27423,7 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 43,
+     "n": 45,
      "mediana": 1557,
      "min": 662,
      "max": 3800
@@ -26879,10 +27459,10 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 1,
-     "mediana": 2250,
-     "min": 2250,
-     "max": 2250
+     "n": 18,
+     "mediana": 2375,
+     "min": 1293,
+     "max": 4000
     }
    ]
   },
@@ -26901,15 +27481,15 @@
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 80,
+     "n": 91,
      "mediana": 12841,
      "min": 5775,
-     "max": 38810
+     "max": 1284166
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 314,
+     "n": 396,
      "mediana": 95850,
      "min": 50535,
      "max": 258750
@@ -26917,7 +27497,7 @@
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 376,
+     "n": 427,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -26925,7 +27505,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 28,
+     "n": 29,
      "mediana": 36950,
      "min": 33050,
      "max": 73250
@@ -26951,18 +27531,18 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 84,
+     "n": 88,
      "mediana": 207800,
      "min": 100250,
-     "max": 475200
+     "max": 544900
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 32,
+     "n": 38,
      "mediana": 141072,
-     "min": 90900,
-     "max": 220800
+     "min": 81160,
+     "max": 257750
     }
    ],
    "pracuj": [
@@ -26989,9 +27569,9 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 65,
-     "mediana": 56506,
-     "min": 22630,
+     "n": 68,
+     "mediana": 56000,
+     "min": 18073,
      "max": 87000
     },
     {
@@ -27087,7 +27667,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 15,
+     "n": 22,
      "mediana": 32000,
      "min": 28000,
      "max": 60000
@@ -27123,8 +27703,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 53,
-     "mediana": 55716,
+     "n": 59,
+     "mediana": 57666,
      "min": 30895,
      "max": 122285
     }
@@ -27133,10 +27713,10 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 36,
+     "n": 41,
      "mediana": 57117,
      "min": 29328,
-     "max": 84603
+     "max": 98662
     }
    ],
    "pr_egis": [
@@ -27171,7 +27751,7 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 62,
+     "n": 64,
      "mediana": 35000,
      "min": 24000,
      "max": 70000
@@ -27179,7 +27759,7 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 24,
+     "n": 26,
      "mediana": 854,
      "min": 662,
      "max": 1682
@@ -27191,6 +27771,16 @@
      "mediana": 27,
      "min": 10,
      "max": 27
+    }
+   ],
+   "pr_seas": [
+    {
+     "waluta": "EUR",
+     "okres": "mies",
+     "n": 17,
+     "mediana": 2500,
+     "min": 1293,
+     "max": 4000
     }
    ]
   },
@@ -27207,25 +27797,25 @@
     {
      "waluta": "PLN",
      "okres": "rok",
-     "n": 84,
+     "n": 88,
      "mediana": 207800,
      "min": 100250,
-     "max": 475200
+     "max": 544900
     }
    ],
    "-": [
     {
      "waluta": "PLN",
      "okres": "mies",
-     "n": 140,
+     "n": 151,
      "mediana": 9950,
      "min": 5117,
-     "max": 38810
+     "max": 1284166
     },
     {
      "waluta": "USD",
      "okres": "rok",
-     "n": 353,
+     "n": 441,
      "mediana": 101250,
      "min": 50535,
      "max": 258750
@@ -27233,15 +27823,15 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 33,
+     "n": 37,
      "mediana": 57117,
      "min": 29328,
-     "max": 84603
+     "max": 98662
     },
     {
      "waluta": "USD",
      "okres": "godz",
-     "n": 376,
+     "n": 427,
      "mediana": 38,
      "min": 13,
      "max": 300
@@ -27249,8 +27839,8 @@
     {
      "waluta": "EUR",
      "okres": "rok",
-     "n": 86,
-     "mediana": 35000,
+     "n": 96,
+     "mediana": 34625,
      "min": 26000,
      "max": 73250
     },
@@ -27273,8 +27863,8 @@
     {
      "waluta": "EUR",
      "okres": "mies",
-     "n": 43,
-     "mediana": 1682,
+     "n": 45,
+     "mediana": 1557,
      "min": 854,
      "max": 3800
     },
@@ -27291,9 +27881,9 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 44,
+     "n": 47,
      "mediana": 55000,
-     "min": 22630,
+     "min": 18073,
      "max": 85000
     },
     {
@@ -27405,8 +27995,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 42,
-     "mediana": 57693,
+     "n": 44,
+     "mediana": 57666,
      "min": 30895,
      "max": 122285
     }
@@ -27425,10 +28015,10 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 17,
+     "n": 21,
      "mediana": 49176,
      "min": 31918,
-     "max": 62850
+     "max": 86739
     }
    ],
    "Vogtle": [
@@ -27445,8 +28035,8 @@
     {
      "waluta": "GBP",
      "okres": "rok",
-     "n": 2,
-     "mediana": 60132,
+     "n": 3,
+     "mediana": 44510,
      "min": 35661,
      "max": 84603
     }
@@ -27488,25 +28078,40 @@
      "min": 662,
      "max": 662
     }
+   ],
+   "Mochovce": [
+    {
+     "waluta": "EUR",
+     "okres": "mies",
+     "n": 17,
+     "mediana": 2500,
+     "min": 1293,
+     "max": 4000
+    }
    ]
   }
  },
  "wynagrodzenia_tylko_analiza": {},
  "czas_zycia_dni": {
-  "srednia": 149.8,
-  "mediana": 14.0,
-  "n": 1646
+  "srednia": 153.3,
+  "mediana": 13,
+  "n": 1605
  },
  "zrodla_ostatni_przebieg": [
   {
    "zrodlo": "bechtel",
-   "n": 102,
+   "n": 124,
    "tryb": "full"
   },
   {
    "zrodlo": "ncbj",
    "n": 1,
    "tryb": "partial"
+  },
+  {
+   "zrodlo": "pej",
+   "n": 8,
+   "tryb": "full"
   },
   {
    "zrodlo": "pracuj",
@@ -27525,7 +28130,7 @@
   },
   {
    "zrodlo": "edf_rss",
-   "n": 240,
+   "n": 239,
    "tryb": "full"
   },
   {
@@ -27545,7 +28150,7 @@
   },
   {
    "zrodlo": "hpc",
-   "n": 212,
+   "n": 219,
    "tryb": "full"
   },
   {
@@ -27564,6 +28169,11 @@
    "tryb": "partial"
   },
   {
+   "zrodlo": "opg",
+   "n": 4,
+   "tryb": "full"
+  },
+  {
    "zrodlo": "pr_anav",
    "n": 2,
    "tryb": "full"
@@ -27571,7 +28181,7 @@
   {
    "zrodlo": "pr_axpo",
    "n": 12,
-   "tryb": "partial"
+   "tryb": "full"
   },
   {
    "zrodlo": "pr_blykalla",
@@ -27579,13 +28189,18 @@
    "tryb": "full"
   },
   {
+   "zrodlo": "pr_egis",
+   "n": 26,
+   "tryb": "full"
+  },
+  {
    "zrodlo": "pr_endel",
-   "n": 87,
+   "n": 97,
    "tryb": "full"
   },
   {
    "zrodlo": "pr_enec",
-   "n": 53,
+   "n": 56,
    "tryb": "full"
   },
   {
@@ -27594,8 +28209,43 @@
    "tryb": "full"
   },
   {
+   "zrodlo": "pr_gsz_belaes",
+   "n": 24,
+   "tryb": "full"
+  },
+  {
+   "zrodlo": "pr_jaea",
+   "n": 3,
+   "tryb": "full"
+  },
+  {
+   "zrodlo": "pr_nda",
+   "n": 29,
+   "tryb": "full"
+  },
+  {
+   "zrodlo": "pr_psi",
+   "n": 1,
+   "tryb": "partial"
+  },
+  {
+   "zrodlo": "pr_seas",
+   "n": 17,
+   "tryb": "full"
+  },
+  {
+   "zrodlo": "pr_sellafield",
+   "n": 3,
+   "tryb": "partial"
+  },
+  {
+   "zrodlo": "pr_ukaea",
+   "n": 9,
+   "tryb": "full"
+  },
+  {
    "zrodlo": "snn",
-   "n": 63,
+   "n": 65,
    "tryb": "full"
   },
   {
@@ -27605,8 +28255,13 @@
   },
   {
    "zrodlo": "vattenfall",
-   "n": 28,
+   "n": 29,
    "tryb": "partial"
+  },
+  {
+   "zrodlo": "westinghouse",
+   "n": 847,
+   "tryb": "full"
   }
  ]
 }

@@ -1,71 +1,89 @@
 pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
-pej {'ok': False, 'err': "https://pej.pl/o-nas/kariera/oferty-pracy/: HTTPSConnectionPool(host='pej.pl', port=443): Max retries exceeded with url: /o-nas/kariera/oferty-pracy/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='pej.pl', port=443) at 0x70e025c04e00>, '", 's': 144, 'od_startu': 144}
+pej {'ok': True, 'n': (8, 8), 's': 40, 'od_startu': 40}
 osge diag 0 []
 osge: brak otwartych ofert - źródło działa
-osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 146}
-pracuj {'ok': True, 'n': 18, 's': 27, 'od_startu': 173}
-ncbj {'ok': True, 'n': 6, 's': 11, 'od_startu': 185}
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 42}
+pracuj {'ok': True, 'n': 18, 's': 31, 'od_startu': 73}
+ncbj {'ok': True, 'n': 6, 's': 11, 'od_startu': 84}
 zuop: brak otwartych ofert - źródło działa
-zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 185}
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 85}
 kprm: 293 na liście, 0 w terminie
 kprm: brak otwartych naborów - źródło działa
-kprm {'ok': True, 'n': (0, 0), 's': 129, 'od_startu': 314}
-clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 315}
-lista kznpp: 4 ofert, stron 2, 2 s, pełna: True
-kznpp {'ok': True, 'n': (4, 0), 's': 2, 'od_startu': 317}
+kprm {'ok': True, 'n': (0, 0), 's': 122, 'od_startu': 207}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 208}
+lista kznpp: 4 ofert, stron 2, 3 s, pełna: True
+kznpp {'ok': True, 'n': (4, 0), 's': 3, 'od_startu': 210}
 lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
-lista snn: 63 ofert, stron 8, 15 s, pełna: True
-snn {'ok': True, 'n': (63, 1), 's': 17, 'od_startu': 334}
-szc {'ok': True, 'n': (15, 3), 's': 7, 'od_startu': 341}
-hpc {'ok': True, 'n': (212, 12), 's': 35, 'od_startu': 375}
-iter {'ok': True, 'n': (27, 1), 's': 6, 'od_startu': 381}
-f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 382}
+lista snn: 65 ofert, stron 8, 16 s, pełna: True
+snn {'ok': True, 'n': (65, 3), 's': 20, 'od_startu': 230}
+szc {'ok': True, 'n': (15, 3), 's': 3, 'od_startu': 233}
+hpc {'ok': True, 'n': (219, 21), 's': 48, 'od_startu': 281}
+iter {'ok': True, 'n': (27, 1), 's': 5, 'od_startu': 286}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 287}
 iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1306363", "contestNo": "2026/0197 (020185)", "column": ["Innovative Nuclear Technology Transport Safety Specialist(P4)", "[\"Austria-Vienna-Vienna-IAEA Headquarters\"]", "2027-01-24, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 22}
-iaea {'ok': True, 'n': (21, 2), 's': 3, 'od_startu': 385}
-lista edfuk: 22 ofert, stron 3, 4 s, pełna: True
-edfuk {'ok': True, 'n': (22, 0), 's': 4, 'od_startu': 389}
-fortum {'ok': True, 'n': (13, 0), 's': 4, 'od_startu': 393}
-lista cea: 622 ofert, stron 64, 107 s, pełna: True
-cea {'ok': True, 'n': (622, 11), 's': 126, 'od_startu': 519}
-lista vattenfall: 189 ofert, stron 17, 26 s, pełna: True
-vattenfall {'ok': True, 'n': (189, 32), 's': 74, 'od_startu': 592}
-edf_rss: kanałów 141, błędów 0, ofert w kanałach 538
-edf_rss: z poprzednich nocy 202, sprawdzone 105, wycofane 97; razem 643
-edf_rss {'ok': True, 'n': (643, 643), 's': 571, 'od_startu': 1163}
+iaea {'ok': True, 'n': (21, 2), 's': 2, 'od_startu': 288}
+lista edfuk: 22 ofert, stron 3, 6 s, pełna: True
+edfuk {'ok': True, 'n': (22, 0), 's': 6, 'od_startu': 294}
+fortum {'ok': True, 'n': (13, 0), 's': 5, 'od_startu': 299}
+lista cea: 619 ofert, stron 63, 99 s, pełna: True
+cea {'ok': True, 'n': (619, 22), 's': 118, 'od_startu': 417}
+lista vattenfall: 194 ofert, stron 18, 34 s, pełna: True
+vattenfall {'ok': True, 'n': (194, 38), 's': 44, 'od_startu': 461}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 539
+edf_rss: z poprzednich nocy 227, sprawdzone 95, wycofane 110; razem 656
+edf_rss {'ok': True, 'n': (656, 656), 's': 582, 'od_startu': 1043}
 lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
-pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1165}
-lista pr_gns: 5 ofert, stron 1, 0 s, pełna: True
-pr_gns {'ok': True, 'n': (5, 0), 's': 0, 'od_startu': 1165}
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1045}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1046}
 lista pr_blykalla: 20 ofert, stron 1, 1 s, pełna: True
-pr_blykalla {'ok': True, 'n': (20, 0), 's': 1, 'od_startu': 1166}
-lista pr_endel: 187 ofert, stron 11, 21 s, pełna: True
-pr_endel {'ok': True, 'n': (187, 0), 's': 21, 'od_startu': 1187}
-lista: limit czasu pr_axpo
-lista pr_axpo: 65 ofert, stron 9, 15 s, pełna: False
-pr_axpo {'ok': True, 'n': (65, 0), 's': 15, 'od_startu': 1202}
-lista: limit czasu pr_psi
-lista pr_psi: 0 ofert, stron 1, 0 s, pełna: False
-pr_psi {'ok': False, 'err': 'Paul Scherrer Institut (PSI): pusta lista', 's': 0, 'od_startu': 1202}
-lista: limit czasu pr_egis
-lista pr_egis: 0 ofert, stron 1, 0 s, pełna: False
-pr_egis {'ok': False, 'err': 'Egis: pusta lista', 's': 0, 'od_startu': 1202}
-lista: limit czasu pr_nda
-lista pr_nda: 0 ofert, stron 1, 0 s, pełna: False
-pr_nda {'ok': False, 'err': 'NDA group (Sellafield, NRS, NWS, NTS): pusta lista', 's': 0, 'od_startu': 1202}
-lista: limit czasu pr_ukaea
-lista pr_ukaea: 0 ofert, stron 1, 0 s, pełna: False
-pr_ukaea {'ok': False, 'err': 'UK Atomic Energy Authority (UKAEA): pusta lista', 's': 0, 'od_startu': 1202}
-lista: limit czasu pr_sellafield
-lista pr_sellafield: 0 ofert, stron 1, 0 s, pełna: False
-pr_sellafield {'ok': False, 'err': 'Sellafield Ltd: pusta lista', 's': 0, 'od_startu': 1202}
-pr_enec {'ok': True, 'n': (55, 0), 's': 4, 'od_startu': 1206}
-lista: limit czasu pr_jaea
-lista pr_jaea: 0 ofert, stron 1, 0 s, pełna: False
-pr_jaea {'ok': False, 'err': 'Japan Atomic Energy Agency (JAEA): pusta lista', 's': 0, 'od_startu': 1206}
-lista: limit czasu pr_seas
-lista pr_seas: 0 ofert, stron 1, 0 s, pełna: False
-pr_seas {'ok': False, 'err': 'Slovenské elektrárne (Mochovce, Bohunice): pusta lista', 's': 0, 'od_startu': 1206}
-lista: limit czasu pr_gsz_belaes
-lista pr_gsz_belaes: 0 ofert, stron 1, 0 s, pełna: False
-pr_gsz_belaes {'ok': False, 'err': 'ГП «Белорусская АЭС» (gsz.gov.by): pusta lista', 's': 0, 'od_startu': 1206}
-bechtel {'ok': True, 'n': (1219, 122, 0), 's': 181, 'od_startu': 1387}
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 1, 'od_startu': 1047}
+lista pr_endel: 184 ofert, stron 11, 24 s, pełna: True
+pr_endel {'ok': True, 'n': (184, 17), 's': 63, 'od_startu': 1110}
+lista pr_axpo: 80 ofert, stron 14, 40 s, pełna: True
+pr_axpo {'ok': True, 'n': (80, 18), 's': 82, 'od_startu': 1191}
+lista pr_psi: 17 ofert, stron 1, 1 s, pełna: True
+pr_psi {'ok': True, 'n': (17, 5), 's': 9, 'od_startu': 1200}
+lista pr_egis: 300 ofert, stron 26, 46 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 38), 's': 106, 'od_startu': 1307}
+lista pr_nda: 29 ofert, stron 5, 11 s, pełna: True
+pr_nda {'ok': True, 'n': (29, 14), 's': 27, 'od_startu': 1334}
+lista pr_ukaea: 10 ofert, stron 1, 4 s, pełna: True
+pr_ukaea {'ok': True, 'n': (10, 9), 's': 47, 'od_startu': 1382}
+lista pr_sellafield: 3 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (3, 0), 's': 1, 'od_startu': 1382}
+pr_enec {'ok': True, 'n': (56, 4), 's': 11, 'od_startu': 1394}
+lista pr_jaea: 3 ofert, stron 1, 1 s, pełna: True
+pr_jaea {'ok': True, 'n': (3, 3), 's': 5, 'od_startu': 1399}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:48: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  html = get(url).text; s = BeautifulSoup(html, 'html.parser'); L = {}
+lista pr_seas: 51 ofert, stron 1, 1 s, pełna: True
+pr_seas {'ok': True, 'n': (51, 17), 's': 43, 'od_startu': 1441}
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 84 ofert, stron 2, 3 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (84, 24), 's': 43, 'od_startu': 1484}
+bechtel {'ok': True, 'n': (1254, 124, 27), 's': 235, 'od_startu': 1719}
+wec {'ok': True, 'n': (1092, 287), 's': 490, 'od_startu': 2209}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:157: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (15, 15), 's': 22, 'od_startu': 2231}
