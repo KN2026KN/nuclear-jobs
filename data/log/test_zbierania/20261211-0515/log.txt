@@ -1,0 +1,7 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_udt {'ok': True, 'n': (13, 13), 's': 18, 'od_startu': 18}
+pr_doraco {'ok': True, 'n': (11, 11), 's': 16, 'od_startu': 33}
+pr_famak {'ok': True, 'n': (15, 15), 's': 21, 'od_startu': 54}
+PLIK kp_sw_pr_doraco_202612110515.json lista 11 tresci 11 miejsca [('Gdańsk', 5), ('Warszawa', 4), ('Świnoujście', 1), ('Ustka', 1)]
+PLIK kp_sw_pr_famak_202612110515.json lista 15 tresci 15 miejsca [('Kluczbork', 6), ('Konin', 5), ('Piotrków Trybunalski', 4)]
+PLIK kp_sw_pr_udt_202612110515.json lista 13 tresci 13 miejsca [('Warszawa', 4), ('Płock', 1), ('Bielsko-Biała', 1), ('Rzeszów', 1)]

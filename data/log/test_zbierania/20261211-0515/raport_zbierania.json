@@ -1,0 +1,36 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_udt": {
+  "ok": true,
+  "n": [
+   13,
+   13
+  ],
+  "s": 18,
+  "od_startu": 18
+ },
+ "pr_doraco": {
+  "ok": true,
+  "n": [
+   11,
+   11
+  ],
+  "s": 16,
+  "od_startu": 33
+ },
+ "pr_famak": {
+  "ok": true,
+  "n": [
+   15,
+   15
+  ],
+  "s": 21,
+  "od_startu": 54
+ }
+}
