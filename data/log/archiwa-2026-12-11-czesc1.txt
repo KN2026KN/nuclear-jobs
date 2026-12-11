@@ -1,0 +1,19 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 89 | część 1/3 | tylko -
+  nppa_eg: błąd archiwum (HTTP 503)
+  khnp_kr (KR): błąd archiwum | do roku 2010 | lat w tym przebiegu 4 | jądrowych razem 57 | 1818 s | błąd HTTP 503
+  aecom (GB): w toku | do roku None | lat w tym przebiegu 0 | jądrowych razem 99 | 1511 s
+  enec_ae (AE): dno | do roku 2008 | lat w tym przebiegu 15 | jądrowych razem 60 | 488 s
+  kiewit (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 1149 | 1517 s
+  bechtel (US): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 22767 | 1120 s
+  nawah (AE): dno | do roku 2016 | lat w tym przebiegu 8 | jądrowych razem 761 | 499 s
+  cgn_cn (CN): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 20 | 165 s
+  rosatom_ru (RU): dno | do roku 2016 | lat w tym przebiegu 4 | jądrowych razem 285 | 238 s
+  jaea_jp (JP): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 192 | 688 s
+  edf_careers_uk (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 527 | 1503 s
+  kprm_nabory_paa (PL): w toku | do roku 2025 | lat w tym przebiegu 2 | jądrowych razem 8 | 552 s
+  cea (FR): błąd archiwum | do roku 2016 | lat w tym przebiegu 0 | jądrowych razem 288 | 938 s | błąd HTTP 503
+  atkinsr_alis (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 11572 | 1619 s
+  jacobs (GB): błąd archiwum | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 60 | 1223 s | błąd HTTP 504
+  siemens_energy (DE): w toku | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 75 | 1520 s
+  hatch (CA): w toku | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 350 | 1508 s
+archiwum: celów 260 | przerobionych lat 33 | ruszonych celów 17 | statusy {'dno': 210, 'w toku': 21, 'duplikat': 16, 'błąd archiwum': 9, 'brak w archiwum': 4} | czas 17634 s

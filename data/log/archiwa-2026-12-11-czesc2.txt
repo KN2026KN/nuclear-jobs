@@ -1,0 +1,9 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 62 | część 2/3 | tylko -
+  npcil_careers (IN): błąd archiwum | do roku 2023 | lat w tym przebiegu 1 | jądrowych razem 217 | 939 s | błąd HTTP 503
+  rosenergoatom (RU): błąd archiwum | do roku 2018 | lat w tym przebiegu 0 | jądrowych razem 81 | 1415 s | błąd HTTP 503
+  ase_ec (RU): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 0 | 718 s | błąd HTTP 503
+  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 718 s | błąd HTTP 503
+  babcock_international (GB): błąd archiwum | do roku 2019 | lat w tym przebiegu 0 | jądrowych razem 18363 | 718 s | błąd HTTP 503
+  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 994 s | błąd HTTP 503
+  capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 852 s | błąd HTTP 503
+archiwum: celów 260 | przerobionych lat 1 | ruszonych celów 7 | statusy {'dno': 207, 'błąd archiwum': 14, 'w toku': 19, 'duplikat': 16, 'brak w archiwum': 4} | czas 6356 s
