@@ -1,0 +1,25 @@
+name: Ręczny import - klucz (jednorazowo)
+on: workflow_dispatch
+permissions: { contents: write }
+concurrency: { group: nocny, cancel-in-progress: false }
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - env: { RAW_KEY: '${{ secrets.RAW_KEY }}' }
+        run: |
+          [ ${#RAW_KEY} -ge 16 ] || { echo "Brak RAW_KEY"; exit 1; }
+          pip install --quiet cryptography
+          python3 kod/reczne.py klucz
+          python3 - <<'PY'
+          import sys; sys.argv = ['x']; sys.path.insert(0, 'kod'); import szyfr
+          szyfr.CELE = ['raw/_klucze']; szyfr.szyfruj()
+          PY
+          rm -f raw/_klucze/reczne.bin
+          git config user.name keura-robot; git config user.email keura-robot@users.noreply.github.com
+          git add raw/_klucze/reczne.bin.enc data/reczne/klucz_publiczny.txt
+          git commit -qm "Ręczny import: klucz publiczny i zaszyfrowany klucz prywatny"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

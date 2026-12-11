@@ -5,7 +5,7 @@
 #   {'fetched', 'zrodlo', 'pracodawca', 'kraj', 'filtr', 'lista': [{id, url, tytul, ...}], 'tresci': {id: {tekst, ...}}}
 # Tylko GET. Bez formularzy, logowania, kont. Bez nazwisk rekruterów (treść czyszczona w kp_parse).
 import html as _html
-import os, re, json, time, datetime, urllib.parse
+import os, re, sys, json, time, datetime, urllib.parse
 from bs4 import BeautifulSoup
 from siec import S, get, znane, zapisz_znane, czas_ok, START, poprzedni_dzien
 
@@ -575,7 +575,19 @@ def _erecruiter(cfg):
 def _z_konfiguracji(c):
     def f(out, day):
         zr = 'pr_' + c['klucz']
-        if c['typ'] == 'workday': lista, pob, pelna = _workday(c['url'])
+        if c['typ'] == 'workday':
+            try: lista, pob, pelna = _workday(c['url'])
+            except RuntimeError as e:
+                # 11.12.2026: Workday odmawia runnerowi - ręczny import z przeglądarki właściciela (kod/reczne.py), jeśli świeży
+                if '429 odmowa' not in str(e): raise
+                sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kod'))
+                import reczne
+                imp = reczne.wczytaj(c['klucz'])
+                if not imp: raise
+                H = {o['id']: o.get('html', '') for o in imp['oferty']}
+                lista = [{k: o.get(k, '') for k in ('id', 'url', 'tytul', 'lokalizacja', 'data')} for o in imp['oferty']]
+                pob, pelna = (lambda it: {'html': H.get(it['id'], '')}), True
+                print(f"{zr}: Workday 429 - ręczny import z {imp.get('data', '?')}, ofert {len(lista)}", flush=True)
         elif c['typ'] == 'smartrecruiters': lista, pob, pelna = _smartr(c['firma'])
         elif c['typ'] == 'greenhouse': lista, pob, pelna = _greenhouse(c['firma'])
         elif c['typ'] == 'lever': lista, pob, pelna = _lever(c['firma'])
