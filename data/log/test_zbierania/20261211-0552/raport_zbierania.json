@@ -1,0 +1,15 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_brucepower": {
+  "ok": false,
+  "err": "No module named 'cryptography'",
+  "s": 2,
+  "od_startu": 2
+ }
+}

@@ -1,0 +1,2 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_brucepower {'ok': False, 'err': "No module named 'cryptography'", 's': 2, 'od_startu': 2}
