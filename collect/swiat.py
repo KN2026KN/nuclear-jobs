@@ -41,6 +41,7 @@ def tresci_nowych(zrodlo, lista, day, limit_s, sel=None, pobierz=None, out=None)
             zn[it['id']] = day
         except Exception as e:
             print(zrodlo, it['id'], str(e)[:150])
+            if 'wstrzymane' in str(e) or 'Workday treść' in str(e): print(zrodlo, 'treści wstrzymane po odmowie serwera'); break
     zapisz_znane(zrodlo, zn, {x['id'] for x in lista})
     return T
 
@@ -507,10 +508,16 @@ def _workday(url):
         for j in jp:
             L.append({'id': j.get('externalPath'), 'url': f'{base}/en-US/{site}' + j.get('externalPath', ''), 'tytul': j.get('title', ''), 'lokalizacja': j.get('locationsText', ''), 'data': j.get('postedOn', '')})
         off += 20
-        if not jp or off >= (d.get('total') or 0): break
+        if off == 20: total = d.get('total') or 0   # 11.12.2026: Workday podaje total tylko w pierwszej odpowiedzi
+        if not jp or off >= total: break
+    stop = []
     def tresc(it):
-        time.sleep(1.2)
-        j = S.get(f'{base}/wday/cxs/{tenant}/{site}' + it['id'], headers={'Accept': 'application/json'}, timeout=40).json().get('jobPostingInfo') or {}
+        # 11.12.2026: przy odmowie (429 / nie-JSON) przestajemy pytać o treści tej nocy - reszta w kolejnych nocach
+        if stop: raise RuntimeError('Workday: treści wstrzymane po odmowie')
+        time.sleep(3)
+        r = S.get(f'{base}/wday/cxs/{tenant}/{site}' + it['id'], headers={'Accept': 'application/json'}, timeout=40)
+        if r.status_code == 429 or 'json' not in r.headers.get('Content-Type', ''): stop.append(1); raise RuntimeError(f'Workday treść: HTTP {r.status_code}')
+        j = r.json().get('jobPostingInfo') or {}
         return {'html': j.get('jobDescription', ''), 'meta': {'jobLocation': j.get('location', ''), 'datePosted': j.get('startDate', '')}}
     return L, tresc, True
 
