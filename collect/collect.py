@@ -214,6 +214,7 @@ if __name__ == '__main__':
             report[w] = {'ok': True, 'n': globals()[w](out, day)}
         except Exception as e:
             report[w] = {'ok': False, 'err': str(e)[:300]}
+            if '429 odmowa' in str(e): report[w]['odmowa'] = True   # 11.12.2026: odmowa serwera (Workday), nie awaria robota
         report[w]['s'] = round(time.time() - t); report[w]['od_startu'] = round(time.time() - swiat.START)
         print(w, report[w], flush=True)
     # 19.11.2026: druga próba dla źródeł z pustą listą albo HTTP 403 (pracuj.pl, SNN, UKAEA, NDA - nocne blokady przejściowe; w dzień te same strony działały)

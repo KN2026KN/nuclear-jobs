@@ -193,8 +193,9 @@
   "typ": "workday",
   "url": "https://awe.wd3.myworkdayjobs.com/en-US/AWE_External_Careers",
   "limit_s": 60,
-  "aktywny": false,
-  "uwagi": "Workday 422 (test 11.11.2026)"
+  "aktywny": true,
+  "uwagi": "Workday 422 (test 11.11.2026)",
+  "uwaga": "; 11.12.2026: włączone z grzeczną próbą (Retry-After), przy odmowie 429 bez obchodzenia"
  },
  {
   "klucz": "ifj",
@@ -453,5 +454,123 @@
   "uwaga": "11.12.2026: widżet eRecruiter (GetHtml.ashx filters=all grid=all, jak w przeglądarce), tylko oferty z treścią jądrową",
   "aktywny": true,
   "cfg": "7198d6af3de746638a0d059b1bda452b"
+ },
+ {
+  "klucz": "xenergy",
+  "pracodawca": "X-energy",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady"
+ },
+ {
+  "klucz": "brucepower",
+  "pracodawca": "Bruce Power",
+  "kraj": "CA",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady"
+ },
+ {
+  "klucz": "gevernova",
+  "pracodawca": "GE Vernova (w tym GE Vernova Hitachi Nuclear Energy)",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "amentum",
+  "pracodawca": "Amentum",
+  "kraj": "GB",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://amentum.wd1.myworkdayjobs.com/External",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "curtisswright",
+  "pracodawca": "Curtiss-Wright",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "duke",
+  "pracodawca": "Duke Energy",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://dukeenergy.wd1.myworkdayjobs.com/search",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "vistra",
+  "pracodawca": "Vistra",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://vst.wd5.myworkdayjobs.com/vistra_careers",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "energynorthwest",
+  "pracodawca": "Energy Northwest",
+  "kraj": "US",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://energynorthwest.wd1.myworkdayjobs.com/External",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "arabelle",
+  "pracodawca": "Arabelle Solutions",
+  "kraj": "FR",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://arabellesolutions.wd3.myworkdayjobs.com/Arabelle_Solutions",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady"
+ },
+ {
+  "klucz": "nordion",
+  "pracodawca": "Nordion (Sotera Health)",
+  "kraj": "CA",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://soterahealth.wd501.myworkdayjobs.com/External",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, z runnera działa (sonda 10.12)",
+  "filtr": "jadrowy"
+ },
+ {
+  "klucz": "triumf",
+  "pracodawca": "TRIUMF",
+  "kraj": "CA",
+  "sektor": "dos",
+  "typ": "workday",
+  "url": "https://triumf.wd10.myworkdayjobs.com/careers-at-triumf-job-postings",
+  "limit_s": 180,
+  "uwaga": "11.12.2026: Workday, z runnera działa (sonda 10.12)",
+  "filtr": "jadrowy"
  }
 ]

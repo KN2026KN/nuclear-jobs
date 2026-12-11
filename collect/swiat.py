@@ -485,6 +485,16 @@ def _konfig():
     except Exception as e:
         print('podlaczone.json:', e); return []
 
+def _wd_post(S, api, off):
+    # 11.12.2026 (decyzja właściciela, wariant 2): przy HTTP 429 jedna grzeczna ponowna próba po czasie z nagłówka Retry-After (do 60 s);
+    # bez zmiany nagłówków i adresów - jeśli Workday dalej odmawia, źródło kończy się błędem „odmowa” i czeka do następnej nocy
+    for proba in (1, 2):
+        r = S.post(api, json={'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': ''}, headers={'Content-Type': 'application/json', 'Accept': 'application/json'}, timeout=40)
+        if r.status_code != 429: r.raise_for_status(); return r
+        ra = r.headers.get('Retry-After', '')
+        if proba == 2 or not ra.isdigit() or int(ra) > 60: raise RuntimeError(f'Workday HTTP 429 odmowa (Retry-After: {ra or "brak"})')
+        time.sleep(int(ra) + 1)
+
 def _workday(url):
     from siec import S
     m = re.match(r'(https://([^.]+)\.(wd\d+)\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([^/?]+)', url)
@@ -492,8 +502,8 @@ def _workday(url):
     api = f'{base}/wday/cxs/{tenant}/{site}/jobs'; L = []; off = 0
     while off < 2000:
         time.sleep(1.2)
-        r = S.post(api, json={'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': ''}, headers={'Content-Type': 'application/json', 'Accept': 'application/json'}, timeout=40)
-        r.raise_for_status(); d = r.json(); jp = d.get('jobPostings') or []
+        r = _wd_post(S, api, off)
+        d = r.json(); jp = d.get('jobPostings') or []
         for j in jp:
             L.append({'id': j.get('externalPath'), 'url': f'{base}/en-US/{site}' + j.get('externalPath', ''), 'tytul': j.get('title', ''), 'lokalizacja': j.get('locationsText', ''), 'data': j.get('postedOn', '')})
         off += 20

@@ -180,6 +180,14 @@
   {
    "nazwa": "Commonwealth Fusion Systems (fuzja)",
    "wzorzec": "Commonwealth Fusion"
+  },
+  {
+   "nazwa": "Arabelle Solutions",
+   "wzorzec": "Arabelle"
+  },
+  {
+   "nazwa": "AWE (Atomic Weapons Establishment)",
+   "wzorzec": "^AWE\\b"
   }
  ],
  "B": [
