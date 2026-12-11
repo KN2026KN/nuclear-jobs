@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pr_brucepower: Workday 429 - ręczny import z 2026-12-11, ofert 23
+pr_brucepower {'ok': True, 'n': (23, 23), 's': 2, 'od_startu': 2}
+PLIK kp_sw_pr_brucepower_202612110553.json lista 23 tresci 23 miejsca [('Bruce Power', 23)]

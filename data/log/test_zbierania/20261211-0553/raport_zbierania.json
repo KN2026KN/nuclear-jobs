@@ -1,0 +1,18 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_brucepower": {
+  "ok": true,
+  "n": [
+   23,
+   23
+  ],
+  "s": 2,
+  "od_startu": 2
+ }
+}
