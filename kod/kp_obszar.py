@@ -105,7 +105,7 @@ DOP2 = {
     'Finanse i administracja': [r'contr[ôo]leur de gestion', r'fiscalit', r'insurance', r'business control', r'invoice', r'catering', r'kitchen', r'cleaner', r'support services', r'services généraux', r'community relations', r'social impact', r'social m[ée]dia', r'value for money'],
     'Badania i rozwój': [r'mesures physiques'],
     'Budowa i montaż': [r'chargehand', r'slinger', r'signaller', r'lifting', r'crane', r'working supervisor', r'electrical supervisor', r'FF&E', r'cordiste', r'execution supervis', r'plant manager', r'déconstruction'],
-    'Eksploatacja i utrzymanie ruchu': [r'operative', r'processoperatör', r'essais', r'agent\w* d.intervention', r'dieseliste', r'frigoriste', r'стругар', r'монт[ьъ]?[oо]р', r'millwright', r'shop helper', r'pre-ops', r'technicus', r'entsorgung', r'atelier', r'responsable de site', r'chef de l.établissement', r'tester'],
+    'Eksploatacja i utrzymanie ruchu': [r'operative', r'processoperatör', r'essais', r'agent\w* d.intervention', r'dieseliste', r'frigoriste', r'стругар', r'монт[ьъ]?[oо]р', r'millwright', r'machinist', r'shop helper', r'pre-ops', r'technicus', r'entsorgung', r'atelier', r'responsable de site', r'chef de l.établissement', r'tester'],
     'Inżynieria i projektowanie': [r'експерт', r'mechanical lead', r'\bISI\b', r'lead process', r'responsable technique', r'r[ée]f[ée]rent technique', r'industrialisation', r'technical capability', r'ligne de produits', r'synoptique', r'train control'],
 }
 REGULY = [(n, re.compile(rx.pattern + ('|' + '|'.join(DOP2[n]) if DOP2.get(n) else ''), re.I)) for n, rx in REGULY]
