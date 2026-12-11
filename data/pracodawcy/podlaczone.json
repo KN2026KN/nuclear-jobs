@@ -423,41 +423,35 @@
   "pracodawca": "Urząd Dozoru Technicznego (UDT)",
   "kraj": "PL",
   "sektor": "doz",
-  "typ": "linki",
-  "url": "https://skk.erecruiter.pl/GetHtml.ashx?cfg=49541f19e9cf4325aac26057dd89e0fe",
-  "wzorzec": "Offer\\.aspx\\?oid=\\d+",
-  "id": "oid=(\\d+)",
+  "typ": "erecruiter",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
-  "aktywny": false
+  "uwaga": "11.12.2026: widżet eRecruiter (GetHtml.ashx filters=all grid=all, jak w przeglądarce), tylko oferty z treścią jądrową",
+  "aktywny": true,
+  "cfg": "49541f19e9cf4325aac26057dd89e0fe"
  },
  {
   "klucz": "doraco",
   "pracodawca": "DORACO",
   "kraj": "PL",
   "sektor": "bud",
-  "typ": "linki",
-  "url": "https://skk.erecruiter.pl/GetHtml.ashx?cfg=54109c85031842b88dbda6dfdc10cf21",
-  "wzorzec": "Offer\\.aspx\\?oid=\\d+",
-  "id": "oid=(\\d+)",
+  "typ": "erecruiter",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
-  "aktywny": false
+  "uwaga": "11.12.2026: widżet eRecruiter (GetHtml.ashx filters=all grid=all, jak w przeglądarce), tylko oferty z treścią jądrową",
+  "aktywny": true,
+  "cfg": "54109c85031842b88dbda6dfdc10cf21"
  },
  {
   "klucz": "famak",
   "pracodawca": "FAMAK",
   "kraj": "PL",
   "sektor": "dos",
-  "typ": "linki",
-  "url": "https://skk.erecruiter.pl/GetHtml.ashx?cfg=7198d6af3de746638a0d059b1bda452b",
-  "wzorzec": "Offer\\.aspx\\?oid=\\d+",
-  "id": "oid=(\\d+)",
+  "typ": "erecruiter",
   "filtr": "jadrowy",
   "limit_s": 180,
-  "uwaga": "10.12.2026: lista z widżetu eRecruiter na stronie kariery pracodawcy (GetHtml.ashx), tylko oferty z treścią jądrową; test 10.12.2026: GetHtml.ashx bez dodatkowych parametrów zwraca pustą listę - do rozpoznania parametrów widżetu",
-  "aktywny": false
+  "uwaga": "11.12.2026: widżet eRecruiter (GetHtml.ashx filters=all grid=all, jak w przeglądarce), tylko oferty z treścią jądrową",
+  "aktywny": true,
+  "cfg": "7198d6af3de746638a0d059b1bda452b"
  }
 ]

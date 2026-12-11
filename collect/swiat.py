@@ -540,6 +540,28 @@ def _lever(firma):
                   'lokalizacja': c.get('location', ''), 'data': time.strftime('%Y-%m-%d', time.gmtime((j.get('createdAt') or 0) / 1000))})
     return L, (lambda it: {'html': H.get(it['id'], '')}), True
 
+def _erecruiter(cfg):
+    # 11.12.2026: widżet eRecruiter na stronie kariery pracodawcy - to samo zapytanie co przeglądarka (GetHtml.ashx, JSONP z tabelą ofert);
+    # link do ogłoszenia: skk.erecruiter.pl/Offer.aspx (strona publiczna), treść z niej
+    import json as _json
+    from bs4 import BeautifulSoup as _BS
+    t = get(f'https://skk.erecruiter.pl//GetHtml.ashx?cfg={cfg}&filters=all&grid=all&jsoncallback=skk&_={int(time.time()*1000)}').text
+    m = re.search(r'^[^(]*\((.*)\)\s*;?\s*$', t, re.S)
+    w = m.group(1) if m else t
+    try:
+        v = _json.loads(w)
+        def _s(x): return x if isinstance(x, str) else ' '.join(_s(y) for y in (x.values() if isinstance(x, dict) else x if isinstance(x, list) else []))
+        w = _s(v)
+    except Exception:
+        w = w.replace('\\"', '"')
+    L = []
+    for tr in _BS(w, 'html.parser').select('tr[offerid]'):
+        td = tr.find_all('td'); oid = tr['offerid']
+        if not td: continue
+        L.append({'id': oid, 'url': f'https://skk.erecruiter.pl/Offer.aspx?oid={oid}&cfg={cfg}', 'tytul': td[0].get_text(' ', strip=True),
+                  'lokalizacja': td[-1].get_text(' ', strip=True) if len(td) > 1 else ''})
+    return L, None, True
+
 def _z_konfiguracji(c):
     def f(out, day):
         zr = 'pr_' + c['klucz']
@@ -547,6 +569,7 @@ def _z_konfiguracji(c):
         elif c['typ'] == 'smartrecruiters': lista, pob, pelna = _smartr(c['firma'])
         elif c['typ'] == 'greenhouse': lista, pob, pelna = _greenhouse(c['firma'])
         elif c['typ'] == 'lever': lista, pob, pelna = _lever(c['firma'])
+        elif c['typ'] == 'erecruiter': lista, pob, pelna = _erecruiter(c['cfg'])
         elif c['typ'] == 'sf':
             return _sf(out, day, zr, c['url'], c.get('zapytanie', 'q=&locationsearch='), c['pracodawca'], c.get('limit_s', 40), kraj=c['kraj'], filtr=c.get('filtr'))
         else:
