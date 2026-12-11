@@ -1,0 +1,57 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_xenergy": {
+  "ok": true,
+  "n": [
+   40,
+   9
+  ],
+  "s": 58,
+  "od_startu": 58
+ },
+ "pr_brucepower": {
+  "ok": false,
+  "err": "Workday HTTP 429 odmowa (Retry-After: brak)",
+  "odmowa": true,
+  "s": 2,
+  "od_startu": 59
+ },
+ "pr_awe": {
+  "ok": false,
+  "err": "Workday HTTP 429 odmowa (Retry-After: brak)",
+  "odmowa": true,
+  "s": 2,
+  "od_startu": 61
+ },
+ "pr_arabelle": {
+  "ok": false,
+  "err": "Workday HTTP 429 odmowa (Retry-After: brak)",
+  "odmowa": true,
+  "s": 2,
+  "od_startu": 63
+ },
+ "pr_nordion": {
+  "ok": true,
+  "n": [
+   40,
+   11
+  ],
+  "s": 59,
+  "od_startu": 121
+ },
+ "pr_triumf": {
+  "ok": true,
+  "n": [
+   5,
+   5
+  ],
+  "s": 9,
+  "od_startu": 130
+ }
+}
