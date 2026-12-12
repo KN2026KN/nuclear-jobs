@@ -1,2 +1,4 @@
 przeliczenie: reguła bez zmian - pomijam
 scalenie: części 4, celów z części 34, celów razem 260, statusy {'dno': 212, 'w toku': 20, 'duplikat': 16, 'błąd archiwum': 8, 'brak w archiwum': 4}
+przeliczenie: reguła bez zmian - pomijam
+scalenie: części 4, celów z części 31, celów razem 260, statusy {'dno': 212, 'w toku': 16, 'błąd archiwum': 12, 'duplikat': 16, 'brak w archiwum': 4}

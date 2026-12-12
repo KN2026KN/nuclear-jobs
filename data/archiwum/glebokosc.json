@@ -115,18 +115,18 @@
   "bledow": 0,
   "firma": "AECOM",
   "gleboko_do": null,
-  "jadrowych_razem": 105,
+  "jadrowych_razem": 114,
   "kraj": "GB",
   "lata": {
    "2026": {
-    "adresow": 12619,
-    "jadrowe": 105,
-    "pobrane": 10068,
-    "szczegolow": 10638
+    "adresow": 12628,
+    "jadrowe": 114,
+    "pobrane": 10480,
+    "szczegolow": 10639
    }
   },
   "najstarszy": "20111201",
-  "ofert_razem": 10068,
+  "ofert_razem": 10480,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "aecom.jobs"
@@ -594,7 +594,8 @@
   "url": "alpiq.com"
  },
  "amentum": {
-  "bledow": 0,
+  "blad": "HTTP 503",
+  "bledow": 1,
   "firma": "Amentum",
   "gleboko_do": "2022",
   "jadrowych_razem": 696,
@@ -641,7 +642,7 @@
   "nastepny_rok": 2021,
   "ofert_razem": 16711,
   "ostatnio": "2026-12-12",
-  "status": "w toku",
+  "status": "błąd archiwum",
   "url": "amentumcareers.com"
  },
  "anav_asc_vandell_s": {
@@ -1505,13 +1506,13 @@
   "bledow": 0,
   "firma": "AtkinsRéalis",
   "gleboko_do": "2026",
-  "jadrowych_razem": 11671,
+  "jadrowych_razem": 11940,
   "kraj": "GB",
   "lata": {
    "2025": {
     "adresow": 19427,
-    "jadrowe": 9398,
-    "pobrane": 11340,
+    "jadrowe": 9667,
+    "pobrane": 11722,
     "szczegolow": 15791
    },
    "2026": {
@@ -1523,7 +1524,7 @@
   },
   "najstarszy": "20231001",
   "nastepny_rok": 2025,
-  "ofert_razem": 13902,
+  "ofert_razem": 14284,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "careers.atkinsrealis.com"
@@ -2073,10 +2074,16 @@
  "bechtel": {
   "bledow": 0,
   "firma": "Bechtel",
-  "gleboko_do": "2025",
-  "jadrowych_razem": 22767,
+  "gleboko_do": "2024",
+  "jadrowych_razem": 23145,
   "kraj": "US",
   "lata": {
+   "2023": {
+    "adresow": 3589,
+    "jadrowe": 378,
+    "pobrane": 378,
+    "szczegolow": 2907
+   },
    "2024": {
     "adresow": 6215,
     "jadrowe": 4581,
@@ -2097,8 +2104,8 @@
    }
   },
   "najstarszy": "20121113",
-  "nastepny_rok": 2024,
-  "ofert_razem": 22767,
+  "nastepny_rok": 2023,
+  "ofert_razem": 23145,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "jobs.bechtel.com"
@@ -3557,8 +3564,8 @@
   "url": "www.cnl.ca/about-cnl/work-with-us"
  },
  "capgemini_engineering": {
-  "blad": "HTTP 504",
-  "bledow": 15,
+  "blad": "HTTP 503",
+  "bledow": 16,
   "firma": "Capgemini Engineering",
   "gleboko_do": "2023",
   "jadrowych_razem": 0,
@@ -3882,7 +3889,7 @@
  },
  "cea": {
   "blad": "HTTP 504",
-  "bledow": 7,
+  "bledow": 8,
   "firma": "CEA",
   "gleboko_do": "2016",
   "jadrowych_razem": 288,
@@ -5204,13 +5211,13 @@
   "bledow": 0,
   "firma": "Dominion Energy",
   "gleboko_do": "2024",
-  "jadrowych_razem": 5282,
+  "jadrowych_razem": 5303,
   "kraj": "US",
   "lata": {
    "2023": {
     "adresow": 10465,
-    "jadrowe": 1402,
-    "pobrane": 4133,
+    "jadrowe": 1423,
+    "pobrane": 4224,
     "szczegolow": 6827
    },
    "2024": {
@@ -5234,7 +5241,7 @@
   },
   "najstarszy": "20170703",
   "nastepny_rok": 2023,
-  "ofert_razem": 16277,
+  "ofert_razem": 16368,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "careers.dominionenergy.com"
@@ -5535,13 +5542,13 @@
   "bledow": 0,
   "firma": "EDF Energy careers",
   "gleboko_do": "2026",
-  "jadrowych_razem": 631,
+  "jadrowych_razem": 633,
   "kraj": "GB",
   "lata": {
    "2025": {
     "adresow": 1120,
-    "jadrowe": 431,
-    "pobrane": 745,
+    "jadrowe": 433,
+    "pobrane": 748,
     "szczegolow": 780
    },
    "2026": {
@@ -5553,7 +5560,7 @@
   },
   "najstarszy": "20180905",
   "nastepny_rok": 2025,
-  "ofert_razem": 1031,
+  "ofert_razem": 1034,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "careers.edfenergy.com"
@@ -5800,13 +5807,13 @@
   "bledow": 0,
   "firma": "EnBW Kernkraft",
   "gleboko_do": "2024",
-  "jadrowych_razem": 338,
+  "jadrowych_razem": 342,
   "kraj": "DE",
   "lata": {
    "2023": {
     "adresow": 14378,
-    "jadrowe": 26,
-    "pobrane": 1255,
+    "jadrowe": 30,
+    "pobrane": 1420,
     "szczegolow": 5399
    },
    "2024": {
@@ -5830,7 +5837,7 @@
   },
   "najstarszy": "19981202",
   "nastepny_rok": 2023,
-  "ofert_razem": 12668,
+  "ofert_razem": 12833,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "enbw.com"
@@ -7880,8 +7887,8 @@
   "url": "firstlightfusion.com"
  },
  "fluor": {
-  "blad": "HTTP 504",
-  "bledow": 1,
+  "blad": "HTTP 503",
+  "bledow": 2,
   "firma": "Fluor",
   "gleboko_do": "2001",
   "jadrowych_razem": 714,
@@ -8496,7 +8503,8 @@
   "url": "gerard-perrier.com"
  },
  "ge_vernova_hitachi_nuclear_energy": {
-  "bledow": 0,
+  "blad": "HTTP 503",
+  "bledow": 1,
   "firma": "GE Vernova Hitachi Nuclear Energy",
   "gleboko_do": "2026",
   "jadrowych_razem": 17606,
@@ -8519,7 +8527,7 @@
   "nastepny_rok": 2025,
   "ofert_razem": 17606,
   "ostatnio": "2026-12-12",
-  "status": "w toku",
+  "status": "błąd archiwum",
   "url": "careers.gevernova.com"
  },
  "gen_energija_jek2": {
@@ -9106,13 +9114,13 @@
   "bledow": 0,
   "firma": "Hatch",
   "gleboko_do": "2023",
-  "jadrowych_razem": 360,
+  "jadrowych_razem": 381,
   "kraj": "CA",
   "lata": {
    "2022": {
     "adresow": 1774,
-    "jadrowe": 30,
-    "pobrane": 767,
+    "jadrowe": 51,
+    "pobrane": 1209,
     "szczegolow": 1308
    },
    "2023": {
@@ -9142,7 +9150,7 @@
   },
   "najstarszy": "20161222",
   "nastepny_rok": 2022,
-  "ofert_razem": 7287,
+  "ofert_razem": 7729,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "jobs.hatch.com"
@@ -9396,10 +9404,16 @@
  "hinkley_jobs": {
   "bledow": 0,
   "firma": "EDF HPC Jobs Service",
-  "gleboko_do": null,
-  "jadrowych_razem": 1145,
+  "gleboko_do": "2026",
+  "jadrowych_razem": 1352,
   "kraj": "GB",
   "lata": {
+   "2025": {
+    "adresow": 1519,
+    "jadrowe": 207,
+    "pobrane": 207,
+    "szczegolow": 1234
+   },
    "2026": {
     "adresow": 1367,
     "jadrowe": 1145,
@@ -9408,7 +9422,8 @@
    }
   },
   "najstarszy": "20190717",
-  "ofert_razem": 1145,
+  "nastepny_rok": 2025,
+  "ofert_razem": 1352,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "hpcjobsservice.edfenergy.com"
@@ -10340,7 +10355,8 @@
   "url": "www.iter.org/public/jobs"
  },
  "jacobs": {
-  "bledow": 0,
+  "blad": "HTTP 503",
+  "bledow": 1,
   "firma": "Jacobs",
   "gleboko_do": "2024",
   "jadrowych_razem": 60,
@@ -10375,7 +10391,7 @@
   "nastepny_rok": 2023,
   "ofert_razem": 3184,
   "ostatnio": "2026-12-12",
-  "status": "w toku",
+  "status": "błąd archiwum",
   "url": "jacobs.com"
  },
  "jacobs_polska_atkinsr_alis_polska": {
@@ -10409,16 +10425,17 @@
   "url": "careers.atkinsrealis.com"
  },
  "jaea_jp": {
-  "bledow": 0,
+  "blad": "HTTP 503",
+  "bledow": 1,
   "firma": "JAEA",
-  "gleboko_do": "2024",
-  "jadrowych_razem": 236,
+  "gleboko_do": "2023",
+  "jadrowych_razem": 382,
   "kraj": "JP",
   "lata": {
    "2023": {
     "adresow": 20000,
-    "jadrowe": 0,
-    "pobrane": 0,
+    "jadrowe": 146,
+    "pobrane": 146,
     "szczegolow": 146
    },
    "2024": {
@@ -10441,10 +10458,10 @@
    }
   },
   "najstarszy": "20051013",
-  "nastepny_rok": 2023,
-  "ofert_razem": 236,
+  "nastepny_rok": 2022,
+  "ofert_razem": 382,
   "ostatnio": "2026-12-12",
-  "status": "w toku",
+  "status": "błąd archiwum",
   "url": "jaea.go.jp"
  },
  "javys": {
@@ -11548,17 +11565,16 @@
   "url": "khnp.co.kr"
  },
  "kiewit": {
-  "blad": "HTTP 503",
-  "bledow": 1,
+  "bledow": 0,
   "firma": "Kiewit",
   "gleboko_do": "2026",
-  "jadrowych_razem": 1149,
+  "jadrowych_razem": 1330,
   "kraj": "US",
   "lata": {
    "2025": {
     "adresow": 20000,
-    "jadrowe": 447,
-    "pobrane": 1931,
+    "jadrowe": 628,
+    "pobrane": 2316,
     "szczegolow": 4850
    },
    "2026": {
@@ -11570,9 +11586,9 @@
   },
   "najstarszy": "19980703",
   "nastepny_rok": 2025,
-  "ofert_razem": 6180,
+  "ofert_razem": 6565,
   "ostatnio": "2026-12-12",
-  "status": "błąd archiwum",
+  "status": "w toku",
   "url": "kiewit.com"
  },
  "kinectrics": {
@@ -11842,10 +11858,22 @@
  "kprm_nabory_paa": {
   "bledow": 0,
   "firma": "Nabory KPRM",
-  "gleboko_do": "2025",
-  "jadrowych_razem": 8,
+  "gleboko_do": "2023",
+  "jadrowych_razem": 10,
   "kraj": "PL",
   "lata": {
+   "2022": {
+    "adresow": 14340,
+    "jadrowe": 2,
+    "pobrane": 2,
+    "szczegolow": 6
+   },
+   "2023": {
+    "adresow": 7309,
+    "jadrowe": 0,
+    "pobrane": 0,
+    "szczegolow": 0
+   },
    "2024": {
     "adresow": 20000,
     "jadrowe": 2,
@@ -11866,8 +11894,8 @@
    }
   },
   "najstarszy": "20160610",
-  "nastepny_rok": 2024,
-  "ofert_razem": 8,
+  "nastepny_rok": 2022,
+  "ofert_razem": 10,
   "ostatnio": "2026-12-12",
   "status": "w toku",
   "url": "nabory.kprm.gov.pl"
@@ -12219,8 +12247,8 @@
   "url": "westinghousenuclear.com"
  },
  "max_planck_institut_f_r_plasmaphysik_ipp": {
-  "blad": "ChunkedEncodingError",
-  "bledow": 15,
+  "blad": "HTTP 503",
+  "bledow": 16,
   "firma": "Max-Planck-Institut für Plasmaphysik (IPP)",
   "gleboko_do": "2026",
   "jadrowych_razem": 36,
@@ -13433,7 +13461,8 @@
   "url": "ncbj.gov.pl/praca"
  },
  "nextera_energy": {
-  "bledow": 0,
+  "blad": "HTTP 503",
+  "bledow": 1,
   "firma": "NextEra Energy",
   "gleboko_do": "2026",
   "jadrowych_razem": 950,
@@ -13456,7 +13485,7 @@
   "nastepny_rok": 2025,
   "ofert_razem": 5999,
   "ostatnio": "2026-12-12",
-  "status": "w toku",
+  "status": "błąd archiwum",
   "url": "nexteraenergy.com"
  },
  "niaep": {
@@ -15596,8 +15625,8 @@
   "url": "pracodawcy.pracuj.pl/company/20010577"
  },
  "pracuj_oferty_jadrowe": {
-  "blad": "HTTP 504",
-  "bledow": 7,
+  "blad": "HTTP 503",
+  "bledow": 8,
   "firma": "pracuj.pl - oferty z jądrowym słowem w adresie",
   "gleboko_do": null,
   "jadrowych_razem": 0,
@@ -16410,17 +16439,35 @@
   "url": "rosatom.ru/career"
  },
  "rosenergoatom": {
-  "blad": "HTTP 503",
-  "bledow": 2,
+  "blad": "HTTP 504",
+  "bledow": 1,
   "firma": "Rosenergoatom",
-  "gleboko_do": "2018",
-  "jadrowych_razem": 81,
+  "gleboko_do": "2014",
+  "jadrowych_razem": 107,
   "kraj": "RU",
   "lata": {
+   "2014": {
+    "adresow": 7869,
+    "jadrowe": 1,
+    "pobrane": 1,
+    "szczegolow": 1
+   },
+   "2015": {
+    "adresow": 1310,
+    "jadrowe": 1,
+    "pobrane": 1,
+    "szczegolow": 1
+   },
+   "2016": {
+    "adresow": 6457,
+    "jadrowe": 11,
+    "pobrane": 11,
+    "szczegolow": 11
+   },
    "2017": {
     "adresow": 11874,
-    "jadrowe": 0,
-    "pobrane": 0,
+    "jadrowe": 13,
+    "pobrane": 13,
     "szczegolow": 13
    },
    "2018": {
@@ -16479,8 +16526,8 @@
    }
   },
   "najstarszy": "20000526",
-  "nastepny_rok": 2017,
-  "ofert_razem": 81,
+  "nastepny_rok": 2013,
+  "ofert_razem": 107,
   "ostatnio": "2026-12-12",
   "status": "błąd archiwum",
   "url": "rosenergoatom.ru"
