@@ -1,0 +1,127 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pej {'ok': True, 'n': (7, 7), 's': 37, 'od_startu': 37}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 39}
+pracuj {'ok': True, 'n': 17, 's': 31, 'od_startu': 70}
+ncbj {'ok': True, 'n': 6, 's': 11, 'od_startu': 81}
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 82}
+kprm: 293 na liście, 0 w terminie
+kprm: brak otwartych naborów - źródło działa
+kprm {'ok': True, 'n': (0, 0), 's': 123, 'od_startu': 205}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 205}
+lista kznpp: 5 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (5, 0), 's': 2, 'od_startu': 208}
+lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
+lista snn: 67 ofert, stron 8, 15 s, pełna: True
+snn {'ok': True, 'n': (67, 0), 's': 15, 'od_startu': 223}
+szc {'ok': True, 'n': (12, 0), 's': 2, 'od_startu': 225}
+hpc {'ok': True, 'n': (219, 0), 's': 30, 'od_startu': 255}
+iter {'ok': True, 'n': (27, 0), 's': 4, 'od_startu': 260}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 260}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1391798", "contestNo": "TAL-MTIT20261203-002", "column": ["Consultant - Data centre Virtualization and Storage Expert", "[\"Austria-Vienna-Vienna-IAEA Headquarters\"]", "2026-12-17, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 23}
+iaea {'ok': True, 'n': (22, 0), 's': 2, 'od_startu': 262}
+lista edfuk: 25 ofert, stron 4, 5 s, pełna: True
+edfuk {'ok': True, 'n': (25, 0), 's': 5, 'od_startu': 267}
+fortum {'ok': True, 'n': (12, 0), 's': 4, 'od_startu': 271}
+lista orano: 396 ofert, stron 67, 202 s, pełna: True
+orano {'ok': True, 'n': (396, 73), 's': 382, 'od_startu': 654}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 560
+edf_rss: z poprzednich nocy 159, sprawdzone 137, wycofane 22; razem 697
+edf_rss {'ok': True, 'n': (697, 697), 's': 453, 'od_startu': 1106}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1108}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1109}
+lista pr_blykalla: 20 ofert, stron 1, 1 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 1, 'od_startu': 1109}
+lista pr_endel: 183 ofert, stron 11, 13 s, pełna: True
+pr_endel {'ok': True, 'n': (183, 0), 's': 13, 'od_startu': 1122}
+lista pr_axpo: 81 ofert, stron 14, 17 s, pełna: True
+pr_axpo {'ok': True, 'n': (81, 0), 's': 17, 'od_startu': 1139}
+lista pr_psi: 16 ofert, stron 1, 0 s, pełna: True
+pr_psi {'ok': True, 'n': (16, 0), 's': 0, 'od_startu': 1140}
+lista pr_egis: 300 ofert, stron 26, 44 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 0), 's': 44, 'od_startu': 1183}
+lista pr_nda: 26 ofert, stron 5, 12 s, pełna: True
+pr_nda {'ok': True, 'n': (26, 0), 's': 12, 'od_startu': 1195}
+lista pr_ukaea: 10 ofert, stron 1, 6 s, pełna: True
+pr_ukaea {'ok': True, 'n': (10, 0), 's': 6, 'od_startu': 1201}
+pr_awe: Workday 429 - ręczny import z 2026-12-11, ofert 66
+pr_awe {'ok': True, 'n': (66, 0), 's': 2, 'od_startu': 1202}
+lista pr_sellafield: 2 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (2, 0), 's': 1, 'od_startu': 1203}
+pr_enec {'ok': True, 'n': (53, 0), 's': 6, 'od_startu': 1209}
+lista pr_jaea: 3 ofert, stron 1, 1 s, pełna: True
+pr_jaea {'ok': True, 'n': (3, 0), 's': 1, 'od_startu': 1210}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:50: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  html = get(url).text; s = BeautifulSoup(html, 'html.parser'); L = {}
+lista pr_seas: 53 ofert, stron 1, 1 s, pełna: True
+pr_seas {'ok': True, 'n': (53, 0), 's': 1, 'od_startu': 1212}
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 84 ofert, stron 2, 2 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (84, 10), 's': 19, 'od_startu': 1230}
+pr_kairos {'ok': True, 'n': (85, 1), 's': 0, 'od_startu': 1230}
+pr_oklo {'ok': True, 'n': (49, 0), 's': 1, 'od_startu': 1232}
+pr_tnc {'ok': True, 'n': (56, 0), 's': 1, 'od_startu': 1233}
+pr_generalmatter {'ok': True, 'n': (146, 0), 's': 1, 'od_startu': 1234}
+pr_lastenergy {'ok': True, 'n': (24, 0), 's': 1, 'od_startu': 1235}
+pr_cfs {'ok': True, 'n': (138, 0), 's': 2, 'od_startu': 1236}
+pr_technicatome {'ok': True, 'n': (59, 0), 's': 0, 'od_startu': 1237}
+pr_boccard {'ok': True, 'n': (77, 0), 's': 1, 'od_startu': 1238}
+pr_assystem {'ok': True, 'n': (1018, 129), 's': 196, 'od_startu': 1434}
+pr_terrapower {'ok': True, 'n': (100, 0), 's': 0, 'od_startu': 1435}
+lista pr_nuscale: 22 ofert, stron 1, 0 s, pełna: True
+pr_nuscale {'ok': True, 'n': (22, 0), 's': 0, 'od_startu': 1435}
+lista pr_pxinfra: 10 ofert, stron 1, 0 s, pełna: True
+pr_pxinfra {'ok': True, 'n': (10, 0), 's': 0, 'od_startu': 1435}
+lista pr_budimex: 12 ofert, stron 1, 1 s, pełna: True
+pr_budimex {'ok': True, 'n': (12, 0), 's': 1, 'od_startu': 1436}
+pr_udt {'ok': True, 'n': (13, 0), 's': 0, 'od_startu': 1437}
+pr_doraco {'ok': True, 'n': (11, 0), 's': 1, 'od_startu': 1438}
+pr_famak {'ok': True, 'n': (15, 0), 's': 1, 'od_startu': 1439}
+pr_xenergy: Workday 429 - ręczny import z 2026-12-12, ofert 97
+pr_xenergy {'ok': True, 'n': (97, 97), 's': 1, 'od_startu': 1440}
+pr_brucepower: Workday 429 - ręczny import z 2026-12-11, ofert 23
+pr_brucepower {'ok': True, 'n': (23, 0), 's': 2, 'od_startu': 1442}
+pr_gevernova {'ok': False, 'err': 'Workday HTTP 429 odmowa (Retry-After: brak)', 'odmowa': True, 's': 1, 'od_startu': 1443}
+pr_amentum {'ok': False, 'err': 'Workday HTTP 429 odmowa (Retry-After: brak)', 'odmowa': True, 's': 1, 'od_startu': 1445}
+pr_curtisswright: Workday 429 - ręczny import z 2026-12-12, ofert 368
+pr_curtisswright {'ok': True, 'n': (368, 368), 's': 1, 'od_startu': 1446}
+pr_duke: Workday 429 - ręczny import z 2026-12-12, ofert 78
+pr_duke {'ok': True, 'n': (78, 78), 's': 1, 'od_startu': 1447}
+pr_vistra: Workday 429 - ręczny import z 2026-12-12, ofert 168
+pr_vistra {'ok': True, 'n': (168, 168), 's': 1, 'od_startu': 1448}
+pr_energynorthwest: Workday 429 - ręczny import z 2026-12-12, ofert 12
+pr_energynorthwest {'ok': True, 'n': (12, 12), 's': 1, 'od_startu': 1450}
+pr_arabelle: Workday 429 - ręczny import z 2026-12-11, ofert 365
+pr_arabelle {'ok': True, 'n': (365, 0), 's': 2, 'od_startu': 1451}
+pr_nordion: Workday 429 - ręczny import z 2026-12-12, ofert 147
+pr_nordion {'ok': True, 'n': (147, 147), 's': 6, 'od_startu': 1457}
+pr_triumf {'ok': True, 'n': (4, 0), 's': 2, 'od_startu': 1459}
+bechtel {'ok': True, 'n': (1223, 127, 0), 's': 179, 'od_startu': 1638}
+wec {'ok': True, 'n': (1093, 0), 's': 59, 'od_startu': 1696}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:159: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (15, 0), 's': 2, 'od_startu': 1698}
