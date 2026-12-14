@@ -1,8 +1,8 @@
 archiwum: start | celów 260 | duplikatów 16 | w tej części 62 | część 2/3 | tylko -
-  rosenergoatom (RU): błąd archiwum | do roku 2014 | lat w tym przebiegu 0 | jądrowych razem 107 | 648 s | błąd HTTP 503
-  npcil_careers (IN): w toku | do roku 2022 | lat w tym przebiegu 0 | jądrowych razem 1010 | 1502 s
-  ase_ec (RU): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 0 | 431 s
-  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 883 s | błąd HTTP 503
-  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 1248 s | błąd HTTP 503
-  capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 862 s | błąd HTTP 503
-archiwum: celów 260 | przerobionych lat 0 | ruszonych celów 6 | statusy {'dno': 212, 'błąd archiwum': 11, 'w toku': 17, 'duplikat': 16, 'brak w archiwum': 4} | czas 5576 s
+  npcil_careers (IN): w toku | do roku 2022 | lat w tym przebiegu 0 | jądrowych razem 1062 | 1604 s
+  rosenergoatom (RU): błąd archiwum | do roku 2014 | lat w tym przebiegu 0 | jądrowych razem 107 | 757 s | błąd HTTP 504
+  ase_ec (RU): dno | do roku 2018 | lat w tym przebiegu 6 | jądrowych razem 2 | 656 s
+  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 882 s | błąd HTTP 503
+  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 1424 s | błąd HTTP 503
+  capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 1485 s | błąd HTTP 503
+archiwum: celów 260 | przerobionych lat 6 | ruszonych celów 6 | statusy {'dno': 214, 'w toku': 16, 'duplikat': 16, 'błąd archiwum': 10, 'brak w archiwum': 4} | czas 6812 s
