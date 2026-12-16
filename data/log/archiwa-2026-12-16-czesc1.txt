@@ -1,0 +1,14 @@
+archiwum: start | celów 260 | duplikatów 16 | w tej części 89 | część 1/3 | tylko -
+  nppa_eg (EG): dno | do roku 2019 | lat w tym przebiegu 8 | jądrowych razem 0 | 793 s
+  aecom (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 125 | 1502 s
+  kiewit (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 1630 | 1519 s
+  enec_ae (AE): błąd archiwum | do roku 2020 | lat w tym przebiegu 3 | jądrowych razem 60 | 768 s | błąd HTTP 503
+  bechtel (US): błąd archiwum | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 24311 | 592 s | błąd HTTP 503
+  cgn_cn (CN): w toku | do roku 2020 | lat w tym przebiegu 0 | jądrowych razem 23 | 37 s
+  jaea_jp (JP): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 382 | 827 s | błąd HTTP 503
+  edf_careers_uk (GB): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 1095 | 1505 s
+  cea (FR): błąd archiwum | do roku 2016 | lat w tym przebiegu 0 | jądrowych razem 288 | 937 s | błąd HTTP 504
+  atkinsr_alis (GB): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 12607 | 752 s | błąd HTTP 503
+  jacobs (GB): w toku | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 61 | 1504 s
+  hatch (CA): w toku | do roku 2022 | lat w tym przebiegu 0 | jądrowych razem 437 | 1509 s
+archiwum: celów 260 | przerobionych lat 11 | ruszonych celów 12 | statusy {'dno': 217, 'w toku': 11, 'duplikat': 16, 'błąd archiwum': 12, 'brak w archiwum': 4} | czas 12254 s
