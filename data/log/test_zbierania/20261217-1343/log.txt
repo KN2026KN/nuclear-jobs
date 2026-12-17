@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista pr_amentum (przeglądarka): 153 ofert, stron 12, 115 s, pełna: True
+pr_amentum {'ok': True, 'n': (153, 153), 's': 680, 'od_startu': 680}
+PLIK kp_sw_pr_amentum_202612171343.json lista 153 tresci 153 miejsca [('', 153)]

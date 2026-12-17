@@ -1,0 +1,18 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_amentum": {
+  "ok": true,
+  "n": [
+   153,
+   153
+  ],
+  "s": 680,
+  "od_startu": 680
+ }
+}
