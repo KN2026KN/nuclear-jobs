@@ -491,11 +491,15 @@
   "pracodawca": "Amentum",
   "kraj": "GB",
   "sektor": "dos",
-  "typ": "workday",
-  "url": "https://amentum.wd1.myworkdayjobs.com/External",
-  "limit_s": 180,
-  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
-  "filtr": "jadrowy"
+  "typ": "linki",
+  "url": "https://www.amentumcareers.com/jobs/search?query=nuclear&page={p}",
+  "limit_s": 240,
+  "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady; 17.12.2026 (decyzja właściciela): zamiast Workday (429 dla runnera, 16.12 strona konserwacji) własna strona kariery amentumcareers.com - lista HTML z wyszukiwania „nuclear” (17.12.2026: 102 oferty, 11 stron po 10, strona 12 pusta), treść ze strony oferty; robots.txt pozwala",
+  "filtr": "jadrowy",
+  "wzorzec": "amentumcareers\\.com/jobs/[a-z0-9-]+-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+  "id": "-([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$",
+  "strony": 20,
+  "url_workday_dawny": "https://amentum.wd1.myworkdayjobs.com/External"
  },
  {
   "klucz": "curtisswright",
