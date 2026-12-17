@@ -1,0 +1,141 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+pej {'ok': True, 'n': (7, 7), 's': 11, 'od_startu': 11}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 13}
+pracuj {'ok': True, 'n': 20, 's': 33, 'od_startu': 46}
+ncbj {'ok': True, 'n': 6, 's': 12, 'od_startu': 57}
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 58}
+kprm: 293 na liście, 0 w terminie
+kprm: brak otwartych naborów - źródło działa
+kprm {'ok': True, 'n': (0, 0), 's': 139, 'od_startu': 197}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 197}
+lista kznpp: 11 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (11, 1), 's': 4, 'od_startu': 201}
+lista https://nuclearelectrica.ro/snn/category/joburi/page/8/ https://nuclearelectrica.ro/snn/category/joburi/page/8/: HTTP 404
+lista snn: 69 ofert, stron 8, 16 s, pełna: True
+snn {'ok': True, 'n': (69, 1), 's': 18, 'od_startu': 219}
+szc {'ok': True, 'n': (12, 3), 's': 8, 'od_startu': 227}
+hpc {'ok': True, 'n': (180, 4), 's': 39, 'od_startu': 266}
+iter {'ok': True, 'n': (3, 0), 's': 3, 'od_startu': 269}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 269}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1374178", "contestNo": "2026/0466 (080497)", "column": ["Laboratory Technician (FSCL)(G5)", "[\"Austria-Lower Austria-Seibersdorf-IAEA Laboratories in Seibersdorf\"]", "2027-01-10, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 20}
+iaea {'ok': True, 'n': (19, 3), 's': 5, 'od_startu': 274}
+lista edfuk: 29 ofert, stron 4, 6 s, pełna: True
+edfuk {'ok': True, 'n': (29, 4), 's': 12, 'od_startu': 287}
+fortum {'ok': True, 'n': (17, 3), 's': 10, 'od_startu': 297}
+lista orano: 384 ofert, stron 65, 185 s, pełna: True
+orano {'ok': True, 'n': (384, 66), 's': 368, 'od_startu': 664}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 550
+edf_rss: z poprzednich nocy 250, sprawdzone 100, wycofane 83; razem 717
+edf_rss {'ok': True, 'n': (717, 717), 's': 610, 'od_startu': 1274}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1276}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1277}
+lista pr_blykalla: 20 ofert, stron 1, 1 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 1), 's': 3, 'od_startu': 1280}
+lista pr_endel: 181 ofert, stron 11, 23 s, pełna: True
+pr_endel {'ok': True, 'n': (181, 2), 's': 25, 'od_startu': 1305}
+lista pr_axpo: 84 ofert, stron 14, 30 s, pełna: True
+pr_axpo {'ok': True, 'n': (84, 0), 's': 30, 'od_startu': 1335}
+lista pr_psi: 17 ofert, stron 1, 66 s, pełna: True
+pr_psi {'ok': True, 'n': (17, 1), 's': 84, 'od_startu': 1419}
+lista pr_egis: 300 ofert, stron 26, 46 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 38), 's': 106, 'od_startu': 1525}
+lista pr_nda: 32 ofert, stron 6, 9 s, pełna: True
+pr_nda {'ok': True, 'n': (32, 0), 's': 9, 'od_startu': 1534}
+lista pr_ukaea: 10 ofert, stron 1, 3 s, pełna: True
+pr_ukaea {'ok': True, 'n': (10, 0), 's': 3, 'od_startu': 1537}
+pr_awe: Workday 429 - ręczny import z 2026-12-11, ofert 66
+pr_awe {'ok': True, 'n': (66, 0), 's': 2, 'od_startu': 1539}
+lista pr_sellafield: 2 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (2, 0), 's': 1, 'od_startu': 1540}
+pr_enec {'ok': True, 'n': (61, 4), 's': 13, 'od_startu': 1552}
+lista pr_jaea: 6 ofert, stron 1, 1 s, pełna: True
+pr_jaea {'ok': True, 'n': (6, 2), 's': 4, 'od_startu': 1556}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:50: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  html = get(url).text; s = BeautifulSoup(html, 'html.parser'); L = {}
+lista pr_seas: 64 ofert, stron 1, 2 s, pełna: True
+pr_seas {'ok': True, 'n': (64, 6), 's': 20, 'od_startu': 1576}
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 84 ofert, stron 2, 3 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (84, 0), 's': 3, 'od_startu': 1579}
+pr_kairos {'ok': True, 'n': (87, 1), 's': 0, 'od_startu': 1579}
+pr_oklo {'ok': True, 'n': (51, 0), 's': 1, 'od_startu': 1580}
+pr_tnc {'ok': True, 'n': (56, 0), 's': 1, 'od_startu': 1582}
+pr_generalmatter {'ok': True, 'n': (146, 0), 's': 1, 'od_startu': 1583}
+pr_lastenergy {'ok': True, 'n': (24, 0), 's': 0, 'od_startu': 1583}
+pr_cfs {'ok': True, 'n': (144, 5), 's': 1, 'od_startu': 1585}
+pr_technicatome {'ok': True, 'n': (57, 1), 's': 2, 'od_startu': 1587}
+pr_boccard {'ok': True, 'n': (78, 4), 's': 7, 'od_startu': 1594}
+pr_assystem {'ok': True, 'n': (995, 123), 's': 196, 'od_startu': 1790}
+pr_terrapower {'ok': True, 'n': (98, 2), 's': 0, 'od_startu': 1790}
+lista pr_nuscale: 8 ofert, stron 1, 0 s, pełna: True
+pr_nuscale {'ok': True, 'n': (8, 0), 's': 0, 'od_startu': 1790}
+lista pr_pxinfra: 10 ofert, stron 1, 0 s, pełna: True
+pr_pxinfra {'ok': True, 'n': (10, 0), 's': 0, 'od_startu': 1791}
+lista pr_budimex: 12 ofert, stron 1, 1 s, pełna: True
+pr_budimex {'ok': True, 'n': (12, 5), 's': 8, 'od_startu': 1798}
+pr_udt {'ok': True, 'n': (14, 0), 's': 1, 'od_startu': 1800}
+pr_doraco {'ok': True, 'n': (11, 0), 's': 1, 'od_startu': 1801}
+pr_famak {'ok': True, 'n': (15, 5), 's': 8, 'od_startu': 1809}
+pr_xenergy: Workday 429 - ręczny import z 2026-12-12, ofert 97
+pr_xenergy {'ok': True, 'n': (97, 39), 's': 1, 'od_startu': 1811}
+pr_brucepower: Workday 429 - ręczny import z 2026-12-11, ofert 23
+pr_brucepower {'ok': True, 'n': (23, 0), 's': 2, 'od_startu': 1812}
+pr_gevernova: Workday 429 - ręczny import z 2026-12-13, ofert 2167
+pr_gevernova {'ok': True, 'n': (2167, 0), 's': 1, 'od_startu': 1814}
+lista https://www.amentumcareers.com/jobs/search?query=nuclear&page=7 https://www.amentumcareers.com/jobs/search?query=nuclear&page=7: HTTP 202
+lista pr_amentum: 88 ofert, stron 7, 46 s, pełna: False
+pr_amentum 1f187048-90ea-4b67-95b9-65c2777fafc7 https://www.amentumcareers.com/jobs/nuclear-safety-engineer-2-aiken-south-carolina-united-states-oak-ridge-tennessee-1f187048-90ea-4b67-95b9-65c2777fa
+pr_amentum a0a80416-3187-46d1-bcf3-14e58b63f2e7 https://www.amentumcareers.com/jobs/nuclear-safety-engineer-4-oak-ridge-tennessee-united-states-aiken-south-carolina-richland-washington-a0a80416-3187
+pr_amentum 96361b37-4d11-489c-ab2e-ef39fe5b6b38 https://www.amentumcareers.com/jobs/nuclear-technical-engineer-risley-england-united-kingdom-96361b37-4d11-489c-ab2e-ef39fe5b6b38: HTTP 202
+pr_amentum 799c19c0-00b4-49d8-9efb-16c23db4690c https://www.amentumcareers.com/jobs/mid-level-process-engineer-hybrid-remote-oak-ridge-tennessee-united-states-799c19c0-00b4-49d8-9efb-16c23db4690c: H
+pr_amentum 91a904f5-ccc1-48ff-ad47-478b58b96a08 https://www.amentumcareers.com/jobs/licensing-engineer-oak-ridge-tennessee-united-states-91a904f5-ccc1-48ff-ad47-478b58b96a08: HTTP 202
+pr_amentum c56089a1-9d00-4d94-9166-775eac523ace https://www.amentumcareers.com/jobs/engineering-project-manager-oak-ridge-oak-ridge-tennessee-united-states-c56089a1-9d00-4d94-9166-775eac523ace: HTTP
+pr_amentum a7b47906-f1c8-4a19-8a5b-d2d6b525048b https://www.amentumcareers.com/jobs/fire-protection-engineer-remote-hybrid-onsite-oak-ridge-tennessee-united-states-a7b47906-f1c8-4a19-8a5b-d2d6b52504
+pr_amentum f1a23650-84b1-47a7-a5b1-281cdd8bb151 https://www.amentumcareers.com/jobs/senior-architect-oak-ridge-tennessee-united-states-f1a23650-84b1-47a7-a5b1-281cdd8bb151: HTTP 202
+pr_amentum 0beb9ac3-3573-4413-8a1c-7b5a5456abad https://www.amentumcareers.com/jobs/manager-of-discipline-engineering-i-englewood-colorado-united-states-0beb9ac3-3573-4413-8a1c-7b5a5456abad: HTTP 20
+pr_amentum eb0a321b-7ce4-48f9-b02c-a171d4477fb9 https://www.amentumcareers.com/jobs/criticality-safety-engineer-richland-washington-united-states-eb0a321b-7ce4-48f9-b02c-a171d4477fb9: HTTP 202
+pr_amentum {'ok': True, 'n': (88, 0), 's': 287, 'od_startu': 2101}
+pr_curtisswright: Workday 429 - ręczny import z 2026-12-12, ofert 368
+pr_curtisswright {'ok': True, 'n': (368, 0), 's': 1, 'od_startu': 2102}
+pr_duke: Workday 429 - ręczny import z 2026-12-12, ofert 78
+pr_duke {'ok': True, 'n': (78, 0), 's': 1, 'od_startu': 2103}
+pr_vistra /job/Shippingport-Pennsylvania/Major-Projects---Cost-Analyst-at-Beaver-Valley-Nuclear_40017150-3 Workday treść: HTTP 429
+pr_vistra treści wstrzymane po odmowie serwera
+pr_vistra {'ok': True, 'n': (168, 1), 's': 20, 'od_startu': 2124}
+pr_energynorthwest {'ok': True, 'n': (9, 1), 's': 5, 'od_startu': 2129}
+pr_arabelle: Workday 429 - ręczny import z 2026-12-11, ofert 365
+pr_arabelle {'ok': True, 'n': (365, 0), 's': 2, 'od_startu': 2131}
+pr_nordion /job/Charlotte-EO/Shipping-Receiving_R-2026-1244 Workday treść: HTTP 429
+pr_nordion treści wstrzymane po odmowie serwera
+pr_nordion {'ok': True, 'n': (144, 2), 's': 24, 'od_startu': 2154}
+pr_triumf {'ok': True, 'n': (4, 0), 's': 2, 'od_startu': 2156}
+bechtel {'ok': True, 'n': (1219, 121, 8), 's': 216, 'od_startu': 2372}
+wec {'ok': True, 'n': (1112, 20), 's': 96, 'od_startu': 2468}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:159: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (16, 0), 's': 2, 'od_startu': 2470}
