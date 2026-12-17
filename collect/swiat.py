@@ -596,18 +596,22 @@ def _przegladarka(c):
             m = re.search(c.get('id', r'(.+)'), h); i = m.group(1) if m else h
             L.setdefault(i, {'id': i, 'url': h.split('?')[0], 'tytul': re.sub(r'[-_]+', ' ', h.split('?')[0].rstrip('/').rsplit('/', 1)[-1].replace(m.group(0) if m else '\x00', '')).strip().capitalize()})
         return L
-    W = {}; pelna = False; t0 = time.time(); n = 0
+    W = {}; pelna = False; t0 = time.time(); n = 0; puste = 0
     try:
         for n in range(c.get('strony', 1)):
             if time.time() - t0 > c.get('limit_listy', 300) or time.time() - START > 3000: print('lista: limit czasu', c['klucz']); break
             pg.goto(c['url'].format(p=n + 1), wait_until='domcontentloaded', timeout=60000)
-            L = {}
-            for _ in range(20):   # do 20 s na wyrenderowanie listy przez skrypt strony
+            L = {}; pop = None; stab = 0
+            for _ in range(25):   # do 25 s na wyrenderowanie listy przez skrypt strony; czekamy, aż zestaw linków się ustabilizuje (3 s bez zmian)
                 pg.wait_for_timeout(1000); L = linki_strony()
-                if L: break
+                stab = stab + 1 if L and set(L) == pop else 0; pop = set(L)
+                if stab >= 3: break
             nowe = [k for k in L if k not in W]
             for k in nowe: W[k] = L[k]
-            if not nowe: pelna = True; break
+            if not nowe:
+                puste += 1
+                if puste >= 2 or not L: pelna = True; break   # 17.12.2026: jedna strona bez nowych to jeszcze nie koniec listy
+            else: puste = 0
             if n + 1 == c.get('strony', 1) and c.get('pelna_po_limicie'): pelna = True   # wyszukiwanie wg trafności: dalsze strony bez ofert jądrowych
             time.sleep(2)
     except Exception:
