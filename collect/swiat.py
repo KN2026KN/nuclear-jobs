@@ -480,7 +480,7 @@ def edf_rss(out, day):
 
 # ---------------------------------------------------------------- pracodawcy z konfiguracji (11.11.2026): data/pracodawcy/podlaczone.json
 # typ „linki”: strona listy (opcjonalnie {p} = numer strony) + wzorzec linku oferty; „workday”: publiczna wyszukiwarka JSON (POST, tylko odczyt);
-# „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK. filtr „jadrowy” = tylko oferty z treścią jądrową.
+# „smartrecruiters”: publiczne API; „sf”: SuccessFactors RMK; „przegladarka” (17.12.2026): strona ładowana skryptem, Playwright bez okna. filtr „jadrowy” = tylko oferty z treścią jądrową.
 def _konfig():
     try: return json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'pracodawcy', 'podlaczone.json'), encoding='utf-8'))
     except Exception as e:
@@ -579,6 +579,52 @@ def _erecruiter(cfg):
                   'lokalizacja': td[-1].get_text(' ', strip=True) if len(td) > 1 else ''})
     return L, None, True
 
+def _przegladarka(c):
+    """17.12.2026 (decyzja właściciela): strony kariery ładowane skryptem (np. AtkinsRéalis - lista i oferty z API z tokenem)
+    - zwykłe otwarcie stron w przeglądarce bez okna (Playwright + Chromium), tylko odczyt, przerwy 2 s; bez formularzy i logowania.
+    url z {p} = numer strony listy; wzorzec / id jak w typie „linki”; treść = tekst wyrenderowanej strony oferty."""
+    from playwright.sync_api import sync_playwright
+    pw = sync_playwright().start(); br = pw.chromium.launch()
+    pg = br.new_page(locale='en-US', viewport={'width': 1366, 'height': 900})
+    def zamknij():
+        try: br.close(); pw.stop()
+        except Exception: pass
+    def linki_strony():
+        L = {}
+        for h in pg.eval_on_selector_all('a[href]', 'els => els.map(e => e.href)'):
+            if not re.search(c['wzorzec'], h): continue
+            m = re.search(c.get('id', r'(.+)'), h); i = m.group(1) if m else h
+            L.setdefault(i, {'id': i, 'url': h.split('?')[0], 'tytul': re.sub(r'[-_]+', ' ', h.split('?')[0].rstrip('/').rsplit('/', 1)[-1].replace(m.group(0) if m else '\x00', '')).strip().capitalize()})
+        return L
+    W = {}; pelna = False; t0 = time.time(); n = 0
+    try:
+        for n in range(c.get('strony', 1)):
+            if time.time() - t0 > c.get('limit_listy', 300) or time.time() - START > 3000: print('lista: limit czasu', c['klucz']); break
+            pg.goto(c['url'].format(p=n + 1), wait_until='domcontentloaded', timeout=60000)
+            L = {}
+            for _ in range(20):   # do 20 s na wyrenderowanie listy przez skrypt strony
+                pg.wait_for_timeout(1000); L = linki_strony()
+                if L: break
+            nowe = [k for k in L if k not in W]
+            for k in nowe: W[k] = L[k]
+            if not nowe: pelna = True; break
+            if n + 1 == c.get('strony', 1) and c.get('pelna_po_limicie'): pelna = True   # wyszukiwanie wg trafności: dalsze strony bez ofert jądrowych
+            time.sleep(2)
+    except Exception:
+        if not W: zamknij(); raise
+        print('lista', c['klucz'], 'przerwana na stronie', n + 1, flush=True)
+    print(f"lista pr_{c['klucz']} (przeglądarka): {len(W)} ofert, stron {n + 1}, {round(time.time() - t0)} s, pełna: {pelna}", flush=True)
+    def tresc(it):
+        time.sleep(2)
+        pg.goto(it['url'], wait_until='domcontentloaded', timeout=60000)
+        for _ in range(20):
+            pg.wait_for_timeout(1000)
+            h1, t = tekst_strony(pg.content(), c.get('sel'))
+            if len(t) > 800 and '{{' not in t[:3000]: break
+        if '{{' in t[:3000]: raise RuntimeError('strona oferty niewyrenderowana')
+        return {'h1': h1, 'tekst': t}
+    return list(W.values()), tresc, pelna, zamknij
+
 def _z_konfiguracji(c):
     def f(out, day):
         zr = 'pr_' + c['klucz']
@@ -595,6 +641,7 @@ def _z_konfiguracji(c):
                 lista = [{k: o.get(k, '') for k in ('id', 'url', 'tytul', 'lokalizacja', 'data')} for o in imp['oferty']]
                 pob, pelna = (lambda it: {'html': H.get(it['id'], '')}), True
                 print(f"{zr}: Workday 429 - ręczny import z {imp.get('data', '?')}, ofert {len(lista)}", flush=True)
+        elif c['typ'] == 'przegladarka': lista, pob, pelna, zamknij = _przegladarka(c)
         elif c['typ'] == 'smartrecruiters': lista, pob, pelna = _smartr(c['firma'])
         elif c['typ'] == 'greenhouse': lista, pob, pelna = _greenhouse(c['firma'])
         elif c['typ'] == 'lever': lista, pob, pelna = _lever(c['firma'])
@@ -604,9 +651,13 @@ def _z_konfiguracji(c):
         else:
             lista = stronicuj(c['url'], c['wzorzec'], c.get('id', r'(.+)'), c.get('strony', 1), start=c.get('start', 1), krok=c.get('krok', 1), zrodlo=zr)
             pob, pelna = None, PELNA.get(zr, True)
-        if not lista: raise RuntimeError(f"{c['pracodawca']}: pusta lista")
+        if not lista:
+            if c['typ'] == 'przegladarka': zamknij()
+            raise RuntimeError(f"{c['pracodawca']}: pusta lista")
         PELNA[zr] = pelna
-        T = tresci_nowych(zr, lista, day, c.get('limit_s', 40), sel=c.get('sel'), pobierz=pob, out=out)
+        try: T = tresci_nowych(zr, lista, day, c.get('limit_s', 40), sel=c.get('sel'), pobierz=pob, out=out)
+        finally:
+            if c['typ'] == 'przegladarka': zamknij()
         zapisz(out, day, zr, {'pracodawca': c['pracodawca'], 'kraj': c['kraj'], 'filtr': c.get('filtr'), 'sektor': c.get('sektor')}, lista, T)
         return len(lista), len(T)
     return f

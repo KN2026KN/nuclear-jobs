@@ -47,6 +47,9 @@ jobs:
         run: pip install --quiet cryptography && python3 kod/szyfr.py odszyfruj
       - name: Biblioteki
         run: pip install --quiet requests beautifulsoup4 openpyxl langdetect
+      - name: Przeglądarka bez okna dla stron ładowanych skryptem (typ przegladarka, 17.12.2026)
+        continue-on-error: true
+        run: pip install --quiet playwright && python3 -m playwright install --with-deps chromium > /dev/null
       - name: Oferty pracy z oficjalnych stron
         continue-on-error: true
         run: |

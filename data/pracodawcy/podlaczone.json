@@ -576,5 +576,22 @@
   "limit_s": 180,
   "uwaga": "11.12.2026: Workday, z runnera działa (sonda 10.12)",
   "filtr": "jadrowy"
+ },
+ {
+  "klucz": "atkinsrealis",
+  "pracodawca": "AtkinsRéalis",
+  "kraj": "GB",
+  "sektor": "dos",
+  "typ": "przegladarka",
+  "url": "https://careers.atkinsrealis.com/en/jobs?q=nuclear&page={p}",
+  "wzorzec": "careers\\.atkinsrealis\\.com/en/jobs/[a-z0-9-]+-r-\\d+$",
+  "id": "-(r-\\d+)$",
+  "strony": 30,
+  "pelna_po_limicie": true,
+  "limit_listy": 400,
+  "limit_s": 900,
+  "sel": "main",
+  "filtr": "jadrowy",
+  "uwaga": "17.12.2026 (decyzja właściciela): strona kariery ładowana skryptem (token z atkinsats-prod-api.connectid.cloud, robots.txt 403) - przeglądarka bez okna (Playwright) na runnerze, zwykłe otwarcie stron. Wyszukiwanie „nuclear” sortuje wg trafności (17.12.2026: 174 strony po 12, od ok. strony 20 głównie oferty niejądrowe) - zbieramy 30 stron i traktujemy je jako pełną listę; treść tylko nowych ofert, filtr jądrowy"
  }
 ]
