@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra']
+lista pr_atkinsrealis (przeglądarka): 143 ofert, stron 13, 116 s, pełna: True
+pr_atkinsrealis {'ok': True, 'n': (143, 143), 's': 649, 'od_startu': 649}
+PLIK kp_sw_pr_atkinsrealis_202612171323.json lista 143 tresci 143 miejsca [('', 143)]
