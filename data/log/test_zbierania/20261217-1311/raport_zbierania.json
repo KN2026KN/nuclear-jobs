@@ -1,0 +1,27 @@
+{
+ "_rotacja": {
+  "noc": 1,
+  "pominiete": [
+   "cea",
+   "vattenfall"
+  ]
+ },
+ "pr_atkinsrealis": {
+  "ok": true,
+  "n": [
+   24,
+   24
+  ],
+  "s": 103,
+  "od_startu": 103
+ },
+ "pr_amentum": {
+  "ok": true,
+  "n": [
+   88,
+   0
+  ],
+  "s": 295,
+  "od_startu": 398
+ }
+}
