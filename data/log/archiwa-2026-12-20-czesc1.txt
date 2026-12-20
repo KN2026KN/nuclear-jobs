@@ -1,14 +1,14 @@
 archiwum: start | celów 260 | duplikatów 16 | w tej części 89 | część 1/3 | tylko -
-  nppa_eg (EG): dno | do roku 2019 | lat w tym przebiegu 8 | jądrowych razem 0 | 1003 s
-  atkinsr_alis (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 13082 | 1596 s
-  aecom (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 126 | 1501 s
-  kiewit (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 1674 | 1524 s
-  enec_ae (AE): dno | do roku 2008 | lat w tym przebiegu 15 | jądrowych razem 60 | 1028 s
-  bechtel (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 25391 | 1503 s
-  cgn_cn (CN): w toku | do roku 2014 | lat w tym przebiegu 0 | jądrowych razem 439 | 817 s
-  jaea_jp (JP): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 382 | 828 s | błąd HTTP 503
-  edf_careers_uk (GB): błąd archiwum | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 1508 | 718 s | błąd HTTP 503
-  cea (FR): błąd archiwum | do roku 2016 | lat w tym przebiegu 0 | jądrowych razem 296 | 828 s | błąd HTTP 504
-  jacobs (GB): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 61 | 884 s | błąd HTTP 504
-  hatch (CA): w toku | do roku 2021 | lat w tym przebiegu 0 | jądrowych razem 486 | 1527 s
-archiwum: celów 260 | przerobionych lat 23 | ruszonych celów 12 | statusy {'dno': 220, 'w toku': 9, 'duplikat': 16, 'błąd archiwum': 11, 'brak w archiwum': 4} | czas 13762 s
+  nppa_eg (EG): błąd archiwum | do roku 2025 | lat w tym przebiegu 2 | jądrowych razem 0 | 825 s | błąd HTTP 503
+  edf_careers_uk (GB): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 1531 | 1503 s
+  enec_ae (AE): błąd archiwum | do roku 2020 | lat w tym przebiegu 3 | jądrowych razem 60 | 994 s | błąd HTTP 502
+  bechtel (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 25481 | 1507 s
+  cgn_cn (CN): w toku | do roku 2014 | lat w tym przebiegu 0 | jądrowych razem 439 | 87 s
+  jaea_jp (JP): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 382 | 1181 s | błąd HTTP 503
+  cea (FR): błąd archiwum | do roku 2016 | lat w tym przebiegu 0 | jądrowych razem 296 | 773 s | błąd HTTP 503
+  atkinsr_alis (GB): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 13082 | 882 s | błąd HTTP 503
+  jacobs (GB): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 61 | 1107 s | błąd HTTP 503
+  aecom (GB): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 126 | 1514 s
+  hatch (CA): w toku | do roku 2021 | lat w tym przebiegu 0 | jądrowych razem 489 | 512 s
+  kiewit (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 1678 | 1525 s
+archiwum: celów 260 | przerobionych lat 5 | ruszonych celów 12 | statusy {'dno': 218, 'w toku': 12, 'duplikat': 16, 'błąd archiwum': 10, 'brak w archiwum': 4} | czas 12415 s
