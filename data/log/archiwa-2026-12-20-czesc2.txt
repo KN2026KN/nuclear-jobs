@@ -1,6 +1,6 @@
 archiwum: start | celów 260 | duplikatów 16 | w tej części 62 | część 2/3 | tylko -
-  rosenergoatom (RU): błąd archiwum | do roku 2012 | lat w tym przebiegu 1 | jądrowych razem 110 | 832 s | błąd HTTP 503
-  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 776 s | błąd HTTP 503
-  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 718 s | błąd HTTP 503
+  rosenergoatom (RU): błąd archiwum | do roku 2012 | lat w tym przebiegu 0 | jądrowych razem 110 | 860 s | błąd HTTP 502
+  pracuj_oferty_jadrowe (PL): błąd archiwum | do roku None | lat w tym przebiegu 0 | jądrowych razem 0 | 828 s | błąd HTTP 503
+  max_planck_institut_f_r_plasmaphysik_ipp (DE): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 36 | 1519 s | błąd HTTP 503
   capgemini_engineering (FR): błąd archiwum | do roku 2023 | lat w tym przebiegu 0 | jądrowych razem 0 | 718 s | błąd HTTP 503
-archiwum: celów 260 | przerobionych lat 1 | ruszonych celów 4 | statusy {'dno': 218, 'w toku': 12, 'duplikat': 16, 'błąd archiwum': 10, 'brak w archiwum': 4} | czas 3046 s
+archiwum: celów 260 | przerobionych lat 0 | ruszonych celów 4 | statusy {'dno': 218, 'błąd archiwum': 14, 'duplikat': 16, 'w toku': 8, 'brak w archiwum': 4} | czas 3926 s
