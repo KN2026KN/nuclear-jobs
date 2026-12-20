@@ -1,0 +1,138 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra', 'rosatom']
+pej https://pej.pl/o-nas/kariera/oferty-pracy/specjalistka-specjalista-ds-administracji-i-zaopatrzenia-biura-budowy/ https://pej.pl/o-nas/kariera/oferty-pracy/specjalistka-specjalista-ds-administracji-i-zaopatrzenia-biura-budowy/: HTTP 404
+pej https://pej.pl/o-nas/kariera/oferty-pracy/kierowniczka-kierownik-projektu-ds-infrastruktury-drogowej/ https://pej.pl/o-nas/kariera/oferty-pracy/kierowniczka-kierownik-projektu-ds-infrastruktury-drogowej/: HTTP 404
+pej {'ok': True, 'n': (7, 7), 's': 20, 'od_startu': 20}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 22}
+pracuj {'ok': True, 'n': 16, 's': 32, 'od_startu': 54}
+ncbj {'ok': True, 'n': 7, 's': 14, 'od_startu': 68}
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 68}
+kprm: 293 na liście, 0 w terminie
+kprm: brak otwartych naborów - źródło działa
+kprm {'ok': True, 'n': (0, 0), 's': 124, 'od_startu': 192}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 193}
+lista kznpp: 11 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (11, 0), 's': 2, 'od_startu': 195}
+lista snn: 0 ofert, stron 1, 1 s, pełna: True
+snn {'ok': False, 'err': 'Nuclearelectrica: pusta lista', 's': 1, 'od_startu': 196}
+szc {'ok': False, 'err': "https://jobs.sizewellc.com/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='jobs.sizewellc.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.sizewellc.com", 's': 144, 'od_startu': 340}
+hpc {'ok': False, 'err': "https://hpcjobsservice.edfenergy.com/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='hpcjobsservice.edfenergy.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hpcjobss", 's': 144, 'od_startu': 484}
+iter {'ok': False, 'err': "https://iter.jobs.hr.cloud.sap/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='iter.jobs.hr.cloud.sap', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='iter.jobs.hr.c", 's': 144, 'od_startu': 629}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 629}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1367631", "contestNo": "2026/0453 (010322)", "column": ["Business Analyst (SG)(P3)", "[\"Austria-Vienna-Vienna-IAEA Headquarters\"]", "2026-12-30, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 18}
+iaea {'ok': True, 'n': (17, 0), 's': 2, 'od_startu': 631}
+lista edfuk: 36 ofert, stron 4, 6 s, pełna: True
+edfuk {'ok': True, 'n': (36, 0), 's': 6, 'od_startu': 637}
+fortum {'ok': True, 'n': (22, 0), 's': 5, 'od_startu': 642}
+lista cea: 569 ofert, stron 58, 93 s, pełna: True
+cea {'ok': True, 'n': (569, 6), 's': 104, 'od_startu': 746}
+lista vattenfall: 300 ofert, stron 26, 42 s, pełna: True
+vattenfall {'ok': True, 'n': (300, 52), 's': 127, 'od_startu': 873}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 571
+edf_rss: z poprzednich nocy 204, sprawdzone 160, wycofane 44; razem 731
+edf_rss {'ok': True, 'n': (731, 731), 's': 571, 'od_startu': 1444}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1446}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1446}
+lista pr_blykalla: 20 ofert, stron 1, 0 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 0, 'od_startu': 1447}
+lista pr_endel: 183 ofert, stron 11, 17 s, pełna: True
+pr_endel {'ok': True, 'n': (183, 0), 's': 17, 'od_startu': 1464}
+lista pr_axpo: 80 ofert, stron 14, 24 s, pełna: True
+pr_axpo {'ok': True, 'n': (80, 0), 's': 24, 'od_startu': 1488}
+lista pr_psi: 16 ofert, stron 1, 0 s, pełna: True
+pr_psi {'ok': True, 'n': (16, 0), 's': 0, 'od_startu': 1488}
+lista pr_egis: 300 ofert, stron 26, 50 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 1), 's': 51, 'od_startu': 1539}
+lista pr_nda: 32 ofert, stron 6, 13 s, pełna: True
+pr_nda {'ok': True, 'n': (32, 0), 's': 13, 'od_startu': 1553}
+lista pr_ukaea: 0 ofert, stron 1, 1 s, pełna: True
+pr_ukaea {'ok': False, 'err': 'UK Atomic Energy Authority (UKAEA): pusta lista', 's': 1, 'od_startu': 1553}
+pr_awe {'ok': False, 'err': 'Workday HTTP 429 odmowa (Retry-After: brak)', 'odmowa': True, 's': 2, 'od_startu': 1555}
+lista pr_sellafield: 2 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (2, 0), 's': 1, 'od_startu': 1556}
+pr_enec {'ok': False, 'err': "https://careers.enec.ae/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='careers.enec.ae', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.enec.ae', por", 's': 145, 'od_startu': 1701}
+lista pr_jaea: 5 ofert, stron 1, 1 s, pełna: True
+pr_jaea {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1701}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:50: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  html = get(url).text; s = BeautifulSoup(html, 'html.parser'); L = {}
+lista pr_seas: 65 ofert, stron 1, 1 s, pełna: True
+pr_seas {'ok': True, 'n': (65, 0), 's': 1, 'od_startu': 1702}
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 83 ofert, stron 2, 3 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (83, 0), 's': 3, 'od_startu': 1705}
+pr_kairos {'ok': True, 'n': (92, 0), 's': 0, 'od_startu': 1705}
+pr_oklo {'ok': True, 'n': (62, 0), 's': 1, 'od_startu': 1706}
+pr_tnc {'ok': True, 'n': (55, 0), 's': 1, 'od_startu': 1708}
+pr_generalmatter {'ok': True, 'n': (149, 0), 's': 1, 'od_startu': 1709}
+pr_lastenergy {'ok': True, 'n': (25, 0), 's': 0, 'od_startu': 1709}
+pr_cfs {'ok': True, 'n': (142, 0), 's': 9, 'od_startu': 1718}
+pr_technicatome {'ok': True, 'n': (56, 0), 's': 0, 'od_startu': 1719}
+pr_boccard {'ok': True, 'n': (80, 0), 's': 2, 'od_startu': 1720}
+pr_assystem {'ok': True, 'n': (1001, 0), 's': 16, 'od_startu': 1737}
+pr_terrapower {'ok': True, 'n': (99, 0), 's': 0, 'od_startu': 1737}
+lista pr_nuscale: 7 ofert, stron 1, 0 s, pełna: True
+pr_nuscale {'ok': True, 'n': (7, 0), 's': 0, 'od_startu': 1737}
+lista pr_pxinfra: 10 ofert, stron 1, 0 s, pełna: True
+pr_pxinfra {'ok': True, 'n': (10, 0), 's': 0, 'od_startu': 1737}
+lista https://budimex.pl/kariera/oferty-pracy/ https://budimex.pl/kariera/oferty-pracy/: HTTPSConnectionPool(host='budimex.pl', port=443): Max retries exceeded with ur
+pr_budimex {'ok': False, 'err': "https://budimex.pl/kariera/oferty-pracy/: HTTPSConnectionPool(host='budimex.pl', port=443): Max retries exceeded with url: /kariera/oferty-pracy/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='budimex.pl', port=443) at 0x7f25372b8320>,", 's': 144, 'od_startu': 1881}
+pr_udt {'ok': True, 'n': (13, 0), 's': 1, 'od_startu': 1882}
+pr_doraco {'ok': True, 'n': (10, 0), 's': 1, 'od_startu': 1883}
+pr_famak {'ok': True, 'n': (15, 0), 's': 1, 'od_startu': 1885}
+pr_xenergy: Workday 429 - ręczny import z 2026-12-19, ofert 97
+pr_xenergy {'ok': True, 'n': (97, 38), 's': 1, 'od_startu': 1886}
+pr_brucepower {'ok': False, 'err': 'Workday HTTP 429 odmowa (Retry-After: brak)', 'odmowa': True, 's': 2, 'od_startu': 1888}
+pr_gevernova: Workday 429 - ręczny import z 2026-12-13, ofert 2167
+pr_gevernova {'ok': True, 'n': (2167, 0), 's': 1, 'od_startu': 1889}
+lista pr_amentum (przeglądarka): 153 ofert, stron 12, 125 s, pełna: True
+pr_amentum {'ok': True, 'n': (153, 0), 's': 126, 'od_startu': 2015}
+pr_curtisswright: Workday 429 - ręczny import z 2026-12-12, ofert 368
+pr_curtisswright {'ok': True, 'n': (368, 0), 's': 1, 'od_startu': 2016}
+pr_duke: Workday 429 - ręczny import z 2026-12-12, ofert 78
+pr_duke {'ok': True, 'n': (78, 0), 's': 1, 'od_startu': 2017}
+pr_vistra: Workday 429 - ręczny import z 2026-12-12, ofert 168
+pr_vistra {'ok': True, 'n': (168, 0), 's': 1, 'od_startu': 2019}
+pr_energynorthwest: Workday 429 - ręczny import z 2026-12-12, ofert 12
+pr_energynorthwest {'ok': True, 'n': (12, 0), 's': 1, 'od_startu': 2020}
+pr_arabelle {'ok': False, 'err': 'Workday HTTP 429 odmowa (Retry-After: brak)', 'odmowa': True, 's': 2, 'od_startu': 2022}
+pr_nordion: Workday 429 - ręczny import z 2026-12-19, ofert 143
+pr_nordion {'ok': True, 'n': (143, 9), 's': 9, 'od_startu': 2031}
+pr_triumf {'ok': True, 'n': (3, 0), 's': 2, 'od_startu': 2033}
+lista pr_atkinsrealis (przeglądarka): 358 ofert, stron 30, 227 s, pełna: True
+pr_atkinsrealis {'ok': True, 'n': (358, 119), 's': 668, 'od_startu': 2701}
+bechtel {'ok': True, 'n': (1216, 120, 0), 's': 190, 'od_startu': 2891}
+wec {'ok': True, 'n': (1119, 0), 's': 72, 'od_startu': 2963}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:159: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (15, 0), 's': 2, 'od_startu': 2965}
+druga próba po 90 s: ['snn', 'szc', 'hpc', 'iter', 'pr_ukaea', 'pr_enec', 'pr_budimex']
+lista: limit czasu snn
+lista snn: 0 ofert, stron 1, 0 s, pełna: False
+snn {'ok': False, 'err': 'Nuclearelectrica: pusta lista', 'druga_proba': True, 's': 0, 'od_startu': 3055}
+szc {'ok': False, 'err': "https://jobs.sizewellc.com/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='jobs.sizewellc.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.sizewellc.com", 'druga_proba': True, 's': 144, 'od_startu': 3199}
+hpc {'ok': False, 'err': "https://hpcjobsservice.edfenergy.com/search/?q=&locationsearch=&startrow=0: HTTPSConnectionPool(host='hpcjobsservice.edfenergy.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hpcjobss", 'druga_proba': True, 's': 144, 'od_startu': 3344}
+druga próba: limit czasu iter
