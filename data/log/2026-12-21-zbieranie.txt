@@ -1,0 +1,133 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra', 'rosatom']
+pej https://pej.pl/o-nas/kariera/oferty-pracy/specjalistka-specjalista-ds-administracji-i-zaopatrzenia-biura-budowy/ https://pej.pl/o-nas/kariera/oferty-pracy/specjalistka-specjalista-ds-administracji-i-zaopatrzenia-biura-budowy/: HTTP 404
+pej https://pej.pl/o-nas/kariera/oferty-pracy/kierowniczka-kierownik-projektu-ds-infrastruktury-drogowej/ https://pej.pl/o-nas/kariera/oferty-pracy/kierowniczka-kierownik-projektu-ds-infrastruktury-drogowej/: HTTP 404
+pej {'ok': True, 'n': (7, 7), 's': 18, 'od_startu': 18}
+osge diag 0 []
+osge: brak otwartych ofert - źródło działa
+osge {'ok': True, 'n': (0, 0), 's': 2, 'od_startu': 19}
+pracuj {'ok': True, 'n': 16, 's': 35, 'od_startu': 54}
+ncbj {'ok': True, 'n': 6, 's': 12, 'od_startu': 66}
+zuop: brak otwartych ofert - źródło działa
+zuop {'ok': True, 'n': (0, 0), 's': 1, 'od_startu': 67}
+kprm: 293 na liście, 0 w terminie
+kprm: brak otwartych naborów - źródło działa
+kprm {'ok': True, 'n': (0, 0), 's': 126, 'od_startu': 193}
+clor {'ok': True, 'n': 4, 's': 1, 'od_startu': 194}
+lista kznpp: 12 ofert, stron 2, 2 s, pełna: True
+kznpp {'ok': True, 'n': (12, 1), 's': 4, 'od_startu': 198}
+lista https://nuclearelectrica.ro/snn/category/joburi/page/10/ https://nuclearelectrica.ro/snn/category/joburi/page/10/: HTTP 404
+lista snn: 81 ofert, stron 10, 21 s, pełna: True
+snn {'ok': True, 'n': (81, 6), 's': 33, 'od_startu': 231}
+szc {'ok': True, 'n': (13, 0), 's': 3, 'od_startu': 234}
+hpc {'ok': True, 'n': (175, 4), 's': 34, 'od_startu': 268}
+iter {'ok': True, 'n': (3, 0), 's': 3, 'od_startu': 271}
+f4e {'ok': True, 'n': (2, 2), 's': 1, 'od_startu': 271}
+iaea diag ['requisitionList', 'facetResults', 'pagingData', 'queryString', 'careerSectionUnAvailable', 'supportedLanguages'] [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "1367631", "contestNo": "2026/0453 (010322)", "column": ["Business Analyst (SG)(P3)", "[\"Austria-Vienna-Vienna-IAEA Headquarters\"]", "2026-12-30, 11:59:00 PM"], "linkedColumn": 0, "locationsColumns": [1]}] {"currentPageNo": 1, "pageSize": 25, "totalCount": 17}
+iaea {'ok': True, 'n': (16, 0), 's': 2, 'od_startu': 273}
+lista edfuk: 35 ofert, stron 4, 6 s, pełna: True
+edfuk {'ok': True, 'n': (35, 0), 's': 6, 'od_startu': 279}
+fortum {'ok': True, 'n': (22, 0), 's': 5, 'od_startu': 284}
+lista orano: 384 ofert, stron 65, 193 s, pełna: True
+orano {'ok': True, 'n': (384, 65), 's': 375, 'od_startu': 659}
+edf_rss: kanałów 141, błędów 0, ofert w kanałach 580
+edf_rss: z poprzednich nocy 196, sprawdzone 130, wycofane 40; razem 736
+edf_rss {'ok': True, 'n': (736, 736), 's': 621, 'od_startu': 1280}
+lista pr_anav: 2 ofert, stron 1, 2 s, pełna: True
+pr_anav {'ok': True, 'n': (2, 0), 's': 2, 'od_startu': 1282}
+lista pr_gns: 5 ofert, stron 1, 1 s, pełna: True
+pr_gns {'ok': True, 'n': (5, 0), 's': 1, 'od_startu': 1282}
+lista pr_blykalla: 20 ofert, stron 1, 2 s, pełna: True
+pr_blykalla {'ok': True, 'n': (20, 0), 's': 2, 'od_startu': 1284}
+lista pr_endel: 183 ofert, stron 11, 21 s, pełna: True
+pr_endel {'ok': True, 'n': (183, 1), 's': 23, 'od_startu': 1308}
+lista pr_axpo: 80 ofert, stron 14, 32 s, pełna: True
+pr_axpo {'ok': True, 'n': (80, 1), 's': 34, 'od_startu': 1342}
+lista pr_psi: 16 ofert, stron 1, 1 s, pełna: True
+pr_psi {'ok': True, 'n': (16, 0), 's': 1, 'od_startu': 1343}
+lista pr_egis: 300 ofert, stron 26, 47 s, pełna: True
+pr_egis {'ok': True, 'n': (300, 12), 's': 67, 'od_startu': 1409}
+lista pr_nda: 36 ofert, stron 6, 9 s, pełna: True
+pr_nda {'ok': True, 'n': (36, 4), 's': 15, 'od_startu': 1424}
+lista pr_ukaea: 10 ofert, stron 1, 3 s, pełna: True
+pr_ukaea {'ok': True, 'n': (10, 0), 's': 3, 'od_startu': 1427}
+pr_awe: Workday 429 - ręczny import z 2026-12-20, ofert 89
+pr_awe {'ok': True, 'n': (89, 57), 's': 2, 'od_startu': 1429}
+lista pr_sellafield: 2 ofert, stron 1, 1 s, pełna: True
+pr_sellafield {'ok': True, 'n': (2, 0), 's': 1, 'od_startu': 1430}
+pr_enec {'ok': True, 'n': (60, 1), 's': 8, 'od_startu': 1438}
+lista pr_jaea: 5 ofert, stron 1, 0 s, pełna: True
+pr_jaea {'ok': True, 'n': (5, 0), 's': 0, 'od_startu': 1438}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:50: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  html = get(url).text; s = BeautifulSoup(html, 'html.parser'); L = {}
+lista pr_seas: 64 ofert, stron 1, 1 s, pełna: True
+pr_seas {'ok': True, 'n': (64, 1), 's': 4, 'od_startu': 1442}
+lista https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2 https://gsz.gov.by/registration/vacancy-search/?business_entity=203499&paginate_by=100&page=2: HTTP 404
+lista pr_gsz_belaes: 83 ofert, stron 2, 3 s, pełna: True
+pr_gsz_belaes {'ok': True, 'n': (83, 0), 's': 3, 'od_startu': 1446}
+pr_kairos {'ok': True, 'n': (92, 0), 's': 0, 'od_startu': 1446}
+pr_oklo {'ok': True, 'n': (62, 0), 's': 1, 'od_startu': 1447}
+pr_tnc {'ok': True, 'n': (55, 0), 's': 1, 'od_startu': 1448}
+pr_generalmatter {'ok': True, 'n': (148, 0), 's': 1, 'od_startu': 1450}
+pr_lastenergy {'ok': True, 'n': (25, 0), 's': 17, 'od_startu': 1467}
+pr_cfs {'ok': True, 'n': (142, 0), 's': 1, 'od_startu': 1468}
+pr_technicatome {'ok': True, 'n': (56, 0), 's': 0, 'od_startu': 1469}
+pr_boccard {'ok': True, 'n': (77, 1), 's': 3, 'od_startu': 1472}
+pr_assystem {'ok': True, 'n': (1002, 4), 's': 22, 'od_startu': 1493}
+pr_terrapower {'ok': True, 'n': (99, 0), 's': 0, 'od_startu': 1494}
+lista pr_nuscale: 7 ofert, stron 1, 0 s, pełna: True
+pr_nuscale {'ok': True, 'n': (7, 0), 's': 0, 'od_startu': 1494}
+lista pr_pxinfra: 10 ofert, stron 1, 1 s, pełna: True
+pr_pxinfra {'ok': True, 'n': (10, 0), 's': 1, 'od_startu': 1495}
+lista pr_budimex: 12 ofert, stron 1, 1 s, pełna: True
+pr_budimex {'ok': True, 'n': (12, 5), 's': 7, 'od_startu': 1502}
+pr_udt {'ok': True, 'n': (13, 0), 's': 1, 'od_startu': 1504}
+pr_doraco {'ok': True, 'n': (9, 0), 's': 1, 'od_startu': 1505}
+pr_famak {'ok': True, 'n': (15, 0), 's': 1, 'od_startu': 1507}
+pr_xenergy: Workday 429 - ręczny import z 2026-12-19, ofert 97
+pr_xenergy {'ok': True, 'n': (97, 0), 's': 1, 'od_startu': 1508}
+pr_brucepower: Workday 429 - ręczny import z 2026-12-20, ofert 27
+pr_brucepower {'ok': True, 'n': (27, 5), 's': 2, 'od_startu': 1510}
+pr_gevernova: Workday 429 - ręczny import z 2026-12-13, ofert 2167
+pr_gevernova {'ok': True, 'n': (2167, 0), 's': 1, 'od_startu': 1511}
+lista pr_amentum (przeglądarka): 153 ofert, stron 12, 132 s, pełna: True
+pr_amentum {'ok': True, 'n': (153, 0), 's': 132, 'od_startu': 1643}
+pr_curtisswright: Workday 429 - ręczny import z 2026-12-20, ofert 361
+pr_curtisswright {'ok': True, 'n': (361, 27), 's': 1, 'od_startu': 1645}
+pr_duke: Workday 429 - ręczny import z 2026-12-20, ofert 79
+pr_duke {'ok': True, 'n': (79, 46), 's': 1, 'od_startu': 1646}
+pr_vistra: Workday 429 - ręczny import z 2026-12-20, ofert 166
+pr_vistra {'ok': True, 'n': (166, 18), 's': 1, 'od_startu': 1647}
+pr_energynorthwest: Workday 429 - ręczny import z 2026-12-20, ofert 9
+pr_energynorthwest {'ok': True, 'n': (9, 1), 's': 1, 'od_startu': 1649}
+pr_arabelle: Workday 429 - ręczny import z 2026-12-20, ofert 361
+pr_arabelle {'ok': True, 'n': (361, 20), 's': 2, 'od_startu': 1650}
+pr_nordion: Workday 429 - ręczny import z 2026-12-19, ofert 143
+pr_nordion {'ok': True, 'n': (143, 0), 's': 8, 'od_startu': 1658}
+pr_triumf {'ok': True, 'n': (3, 0), 's': 2, 'od_startu': 1660}
+lista pr_atkinsrealis (przeglądarka): 358 ofert, stron 30, 230 s, pełna: True
+pr_atkinsrealis {'ok': True, 'n': (358, 38), 's': 376, 'od_startu': 2036}
+bechtel {'ok': True, 'n': (1223, 120, 3), 's': 204, 'od_startu': 2240}
+wec {'ok': True, 'n': (1118, 34), 's': 113, 'od_startu': 2353}
+/home/runner/work/nuclear-jobs/nuclear-jobs/collect/swiat.py:159: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  x = BeautifulSoup(get(f'{base}/services/rss/job/?locale=en_GB&keywords=(nuclear)').text, 'html.parser')
+opg {'ok': True, 'n': (15, 4), 's': 8, 'od_startu': 2362}
