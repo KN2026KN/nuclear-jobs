@@ -49,6 +49,7 @@ for key, firm, ext, url, title, city, posted, mode, smin, smax, per, emp, cat, l
         s = SEKTOR_TYP.get(typ) or emp.get('sektor_zr') or SEKTOR_ZR.get(firm, 'dos')
     if firm in ('bechtel', 'westinghouse', 'pej') and k == 'PL':     # inwestor i wykonawcy AP1000: każda oferta w Polsce dotyczy projektu
         s = 'bud'; pr = pr or 'AP1000 Lubiatowo-Kopalino'; typ = typ or 'bud'
+    if s not in ('bud', 'eks', 'dos', 'doz', 'nau', 'odp'): s = SEKTOR_ZR.get(firm, 'dos')   # 22.12.2026: nieznany sektor dawał pusty wiersz w filtrze
     if dl and re.match(r'\d{2}\.\d{2}\.\d{4}', dl): dl = f'{dl[6:10]}-{dl[3:5]}-{dl[0:2]}'
     if dl and re.match(r'\d{4}-\d{2}-\d{2}', dl) and dl < DZIEN: pominiete['po_terminie'] += 1; continue
     c = (city or '').strip()

@@ -13,7 +13,11 @@ def clean_html(h):
     return re.sub(r'\n\s*\n+', '\n', t).strip()
 
 def num(s):
-    return int(re.sub(r'[^\d]', '', s)) if s and re.search(r'\d', s) else None
+    if not s or not re.search(r'\d', s): return None
+    # 22.12.2026: „13 916,66” to 13 917, nie 1 391 666 - 2 cyfry po ostatnim przecinku lub kropce to grosze
+    m = re.search(r'^(.*\d)[.,](\d{2})\D*$', s.strip())
+    if m: return int(re.sub(r'\D', '', m.group(1))) + (1 if int(m.group(2)) >= 50 else 0)
+    return int(re.sub(r'\D', '', s))
 
 def h12(s):
     return hashlib.sha256(s.encode('utf-8')).hexdigest()[:12]
