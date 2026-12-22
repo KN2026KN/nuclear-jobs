@@ -1,8 +1,8 @@
 archiwum: start | celów 260 | duplikatów 16 | w tej części 93 | część 0/3 | tylko -
-  paks2_hu (HU): dno | do roku 2020 | lat w tym przebiegu 7 | jądrowych razem 114 | 442 s
-  hinkley_jobs (GB): w toku | do roku 2022 | lat w tym przebiegu 0 | jądrowych razem 3548 | 1584 s
-  enbw_kernkraft (DE): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 426 | 1608 s
-  dominion_energy (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 5528 | 1533 s
-  ge_vernova_hitachi_nuclear_energy (US): w toku | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 19295 | 1501 s
-  nextera_energy (US): w toku | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 1085 | 1535 s
-archiwum: celów 260 | przerobionych lat 7 | ruszonych celów 6 | statusy {'dno': 219, 'w toku': 10, 'duplikat': 16, 'błąd archiwum': 11, 'brak w archiwum': 4} | czas 8206 s
+  paks2_hu (HU): błąd archiwum | do roku 2026 | lat w tym przebiegu 1 | jądrowych razem 38 | 1068 s | błąd HTTP 503
+  hinkley_jobs (GB): w toku | do roku 2022 | lat w tym przebiegu 0 | jądrowych razem 3574 | 1530 s
+  enbw_kernkraft (DE): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 427 | 1559 s
+  dominion_energy (US): w toku | do roku 2024 | lat w tym przebiegu 0 | jądrowych razem 5528 | 1563 s
+  ge_vernova_hitachi_nuclear_energy (US): błąd archiwum | do roku 2026 | lat w tym przebiegu 0 | jądrowych razem 19295 | 718 s | błąd HTTP 503
+  nextera_energy (US): błąd archiwum | do roku 2025 | lat w tym przebiegu 0 | jądrowych razem 1085 | 883 s | błąd HTTP 503
+archiwum: celów 260 | przerobionych lat 1 | ruszonych celów 6 | statusy {'dno': 218, 'w toku': 9, 'duplikat': 16, 'błąd archiwum': 13, 'brak w archiwum': 4} | czas 7324 s
