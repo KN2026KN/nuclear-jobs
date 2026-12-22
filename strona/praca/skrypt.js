@@ -13,14 +13,14 @@ var T=EN?{
  f:{s:'Sector',k:'Country',l:'Job ad language',p:'Project',c:'City',e:'Employer',fn:'Area',lv:'Level',m:'Work mode',sal:'Salary'},
  salY:'Salary stated only',salN:'Salary not stated',noSal:'Salary not stated',gross:'gross',see:'View job →',added:'added',valid:'valid until',src:'Source',
  all:'All',more:'Show all',less:'Show less',empty:'No jobs match the selected filters.',stan:'as of',
- n:function(n){return n===1?'job':'jobs'},staz:'Internships and graduates',allC:'All countries',allL:'All languages',labC:'Country',labL:'Ad language'
+ n:function(n){return n===1?'job':'jobs'},staz:'Internships and graduates',allC:'All countries',allL:'All languages',labC:'Country',labL:'Ad language',mk:'More countries',ml:'More languages',mn:'Show more'
 }:{
  sect:{bud:'Budowa elektrowni jądrowych',eks:'Eksploatacja elektrowni',dos:'Dostawcy i produkcja',doz:'Dozór i instytucje',nau:'Nauka i fuzja',odp:'Odpady i wycofywanie'},
  mode:{st:'Stacjonarnie',hy:'Hybrydowo',zd:'Zdalnie',np:'Tryb pracy: nie podano'},per:{mies:'miesiąc',rok:'rok',godz:'godzinę',dzien:'dzień'},
  f:{s:'Sektor',k:'Kraj',l:'Język ogłoszenia',p:'Projekt',c:'Miasto',e:'Pracodawca',fn:'Obszar',lv:'Poziom',m:'Tryb pracy',sal:'Wynagrodzenie'},
  salY:'Tylko z podanym wynagrodzeniem',salN:'Bez podanego wynagrodzenia',noSal:'Wynagrodzenie nie podane',gross:'brutto',see:'Zobacz ofertę →',added:'dodano',valid:'ważna do',src:'Źródło',
  all:'Wszystkie',more:'Pokaż wszystkie',less:'Pokaż mniej',empty:'Brak ofert dla wybranych filtrów.',stan:'stan na',
- n:function(n){return n===1?'oferta':(n%10>=2 && n%10<=4 && (n%100<12 || n%100>14)?'oferty':'ofert')},staz:'Praktyki i staże',allC:'Wszystkie kraje',allL:'Wszystkie języki',labC:'Kraj',labL:'Język ogłoszenia'
+ n:function(n){return n===1?'oferta':(n%10>=2 && n%10<=4 && (n%100<12 || n%100>14)?'oferty':'ofert')},staz:'Praktyki i staże',allC:'Wszystkie kraje',allL:'Wszystkie języki',labC:'Kraj',labL:'Język ogłoszenia',mk:'Więcej krajów',ml:'Więcej języków',mn:'Pokaż więcej'
 };
 var LV_EN={'Praktyka lub staż':'Internship','Kierownik':'Manager','Senior lub ekspert':'Senior or expert','Junior / wykonawczy':'Junior / operative','Specjalista':'Specialist'};
 var FN_EN={'Inżynieria i projektowanie': 'Engineering and design', 'Budowa i montaż': 'Construction and installation', 'Eksploatacja i utrzymanie ruchu': 'Operations and maintenance', 'Bezpieczeństwo jądrowe i ochrona radiologiczna': 'Nuclear safety and radiation protection', 'Jakość (QA/QC)': 'Quality (QA/QC)', 'BHP i środowisko': 'Health, safety and environment', 'Zarządzanie projektem': 'Project management', 'Zakupy i łańcuch dostaw': 'Procurement and supply chain', 'IT i cyberbezpieczeństwo': 'IT and cybersecurity', 'Finanse i administracja': 'Finance and administration', 'HR i szkolenia': 'HR and training', 'Prawo i regulacje': 'Legal and regulatory', 'Ochrona fizyczna': 'Physical security', 'Badania i rozwój': 'Research and development', 'Staże i praktyki': 'Internships and graduates', 'Inne': 'Other'};
@@ -48,9 +48,10 @@ var FACETS=[
  {id:'lv',v:function(j){return j.lv},lab:function(v){return tr(LV_EN,v)}},
  {id:'m',v:function(j){return j.m},lab:function(v){return T.mode[v]}},
  {id:'sal',v:function(j){return j.sal?'z':'b'},lab:function(v){return v==='z'?T.salY:T.salN}}];
-var TOP=[{id:'k',v:function(j){return j.k},lab:function(v){return flag(v)+esc(kraj(v))},all:T.allC,first:'PL',name:T.labC},
- {id:'l',v:function(j){return j.l},lab:function(v){return esc(v)},all:T.allL,first:EN?'EN':'PL',name:T.labL}];
+var TOP=[{id:'k',v:function(j){return j.k},lab:function(v){return flag(v)+esc(kraj(v))},all:T.allC,first:'PL',name:T.labC,lim:7,mo:T.mk},
+ {id:'l',v:function(j){return j.l},lab:function(v){return esc(v)},all:T.allL,first:EN?'EN':'PL',name:T.labL,lim:6,mo:T.ml}];
 var sel={},more={};FACETS.concat(TOP).forEach(function(f){sel[f.id]=new Set()});
+var ILE=30,ile=ILE;   // 22.12.2026: lista porcjami, nie wszystkie oferty naraz
 var q='',sort='sal',tylkoJ=false,tylkoS=false;
 var jestStaz=function(j){return j.fn==='Staże i praktyki'||j.lv==='Praktyka lub staż'};   // 01.12.2026: kafelek „Praktyki i staże”
 function pasuje(j,pomin){if(tylkoJ && !j.nj)return false;if(tylkoS && pomin!=='staz' && !jestStaz(j))return false;if(q && (j.t+' '+j.e+' '+j.c+' '+j.fn+' '+j.p+' '+kraj(j.k)).toLowerCase().indexOf(q)<0)return false;
@@ -58,10 +59,12 @@ function pasuje(j,pomin){if(tylkoJ && !j.nj)return false;if(tylkoS && pomin!=='s
 function wartosci(f){var m={};J.forEach(function(j){var v=f.v(j);if(v)m[v]=(m[v]||0)+1});return m}
 function renderTop(){$('topf').innerHTML=TOP.map(function(f){var w=wartosci(f),vs=Object.keys(w);if(vs.length<2)return '';
  vs.sort(function(a,b){return (b===f.first)-(a===f.first)||w[b]-w[a]||String(a).localeCompare(String(b))});
- var ch=vs.map(function(v){var c=J.filter(function(j){return f.v(j)===v && pasuje(j,f.id)}).length;if(!c && !sel[f.id].has(v))return '';
+ var nr=0,ukr=0,ch=vs.map(function(v){var c=J.filter(function(j){return f.v(j)===v && pasuje(j,f.id)}).length;if(!c && !sel[f.id].has(v))return '';
+  nr++;if(!more[f.id] && nr>f.lim && !sel[f.id].has(v)){ukr++;return ''}
   return '<button class="chip'+(sel[f.id].has(v)?' on':'')+'" data-t="'+f.id+'" data-v="'+esc(v)+'">'+f.lab(v)+' <small>'+c+'</small></button>'}).join('');
- return '<div class="row"><span class="lab">'+f.name+'</span><button class="chip'+(sel[f.id].size?'':' on')+'" data-t="'+f.id+'" data-v="">'+f.all+'</button>'+ch+'</div>'}).join('');
- $('topf').querySelectorAll('.chip').forEach(function(b){b.onclick=function(){var s=sel[b.dataset.t];if(!b.dataset.v)s.clear();else s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);render()}})}
+ return '<div class="row"><span class="lab">'+f.name+'</span><button class="chip'+(sel[f.id].size?'':' on')+'" data-t="'+f.id+'" data-v="">'+f.all+'</button>'+ch+(ukr||(more[f.id] && nr>f.lim)?'<button class="chip mo" data-mo="'+f.id+'" aria-expanded="'+(more[f.id]?'true':'false')+'">'+(more[f.id]?T.less+' ▴':f.mo+' ▾')+'</button>':'')+'</div>'}).join('');
+ $('topf').querySelectorAll('.mo').forEach(function(b){b.onclick=function(){more[b.dataset.mo]=!more[b.dataset.mo];renderTop()}});
+ $('topf').querySelectorAll('.chip:not(.mo)').forEach(function(b){b.onclick=function(){var s=sel[b.dataset.t];if(!b.dataset.v)s.clear();else s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);render()}})}
 function renderFacets(){$('facets').innerHTML=FACETS.map(function(f){var w=wartosci(f),vs=Object.keys(w).filter(function(v){return J.some(function(j){return f.v(j)===v && pasuje(j,f.id)}) || sel[f.id].has(v)});
  if(vs.length<2 && !sel[f.id].size)return '';
  var cnt={};vs.forEach(function(v){cnt[v]=J.filter(function(j){return f.v(j)===v && pasuje(j,f.id)}).length});
@@ -77,17 +80,20 @@ function renderSectors(){var w={};J.forEach(function(j){if(pasuje(j,'s'))w[j.s]=
  var ns=J.filter(function(j){return jestStaz(j) && pasuje(j,'staz')}).length;if(ns||tylkoS)$('sectors').insertAdjacentHTML('beforeend','<button class="sec staz'+(tylkoS?' on':'')+'" data-staz="1"><span class="ic">'+svg('grad')+'</span><span><b>'+T.staz+'</b><span class="n">'+ns+' '+T.n(ns)+'</span></span></button>');
  $('sectors').querySelectorAll('.sec').forEach(function(b){b.onclick=function(){if(b.dataset.staz){tylkoS=!tylkoS;render();return}var k=b.dataset.s;sel.s.has(k)?sel.s.delete(k):sel.s.add(k);render()}})}
 function karta(j){var src=j.u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0];
+ var zr='<span class="zr">'+T.src+': <a href="'+esc(j.u)+'" target="_blank" rel="noopener">'+esc(src)+'</a></span>';
  return '<article class="job"><div class="h"><div><h3>'+esc(j.t)+'</h3><div class="firm">'+esc(j.e)+'</div></div><div class="right">'+salHtml(j.sal)+'<a class="btn" href="'+esc(j.u)+'" target="_blank" rel="noopener">'+T.see+'</a></div></div>'
  +'<div class="meta"><span>'+flag(j.k)+esc((j.c?j.c+', ':'')+kraj(j.k))+'</span>'+(j.l?'<span class="lng" title="'+T.f.l+'">'+esc(j.l)+'</span>':'')+'<span class="mode '+j.m+'">'+T.mode[j.m]+'</span><span>'+svg('brief')+esc(tr(FN_EN,j.fn))+'</span><span class="muted">'+svg('lvl')+esc(tr(LV_EN,j.lv))+'</span></div>'
- +'<div class="tags"><span class="tag">'+esc(T.sect[j.s])+'</span>'+(j.p?'<span class="tag st">'+esc(j.p)+'</span>':'')+'</div>'
- +'<div class="foot"><span>'+svg('cal')+(j.pub?T.added+' '+dd(j.pub):'')+(j.dl?(j.pub?' · ':'')+T.valid+' '+dd(j.dl):'')+'</span><span>'+T.src+': <a href="'+esc(j.u)+'" target="_blank" rel="noopener">'+esc(src)+'</a></span></div></article>'}
+ +'<div class="tags"><span class="tag">'+esc(T.sect[j.s])+'</span>'+(j.p?'<span class="tag st">'+esc(j.p)+'</span>':'')+(j.pub||j.dl?'':zr)+'</div>'
+ +(j.pub||j.dl?'<div class="foot"><span>'+svg('cal')+(j.pub?T.added+' '+dd(j.pub):'')+(j.dl?(j.pub?' · ':'')+T.valid+' '+dd(j.dl):'')+'</span>'+zr+'</div>':'')+'</article>'}
 var EUR_K={AT:1,BE:1,BG:1,CH:1,CY:1,CZ:1,DE:1,DK:1,EE:1,ES:1,FI:1,FR:1,GB:1,GR:1,HR:1,HU:1,IE:1,IT:1,LT:1,LU:1,LV:1,MT:1,NL:1,NO:1,PT:1,RO:1,SE:1,SI:1,SK:1,UA:1,RS:1,AL:1,MK:1,BA:1,ME:1,MD:1,IS:1};
 function grupa(j){return j.k==='PL'?0:EUR_K[j.k]?1:2}   /* 19.11.2026 (właściciel, wariant 2): Polska na górze, potem Europa, potem świat; w grupie wybrane sortowanie */
-function render(){var L=J.filter(function(j){return pasuje(j)});
+function lista(L){$('list').innerHTML=L.length?L.slice(0,ile).map(karta).join('')+(L.length>ile?'<div class="wiecej"><button class="btn" id="wiecej">'+T.mn+'</button><small>'+ile+' / '+L.length+'</small></div>':''):'<div class="empty">'+T.empty+'</div>';
+ var w=$('wiecej');if(w)w.onclick=function(){ile+=ILE;lista(L)}}
+function render(){ile=ILE;var L=J.filter(function(j){return pasuje(j)});
  var por=sort==='sal'?function(a,b){return pln(b.sal)-pln(a.sal)}:sort==='new'?function(a,b){return (b.pub||'').localeCompare(a.pub||'')}:function(a,b){return (a.dl||'9').localeCompare(b.dl||'9')};
  L.sort(function(a,b){return grupa(a)-grupa(b)||por(a,b)});
  $('count').innerHTML=L.length+' '+T.n(L.length)+' <small>· '+T.stan+' '+dd(D.stan)+'</small>';
- $('list').innerHTML=L.length?L.map(karta).join(''):'<div class="empty">'+T.empty+'</div>';
+ lista(L);
  var a=[];FACETS.concat(TOP).forEach(function(f){sel[f.id].forEach(function(v){a.push('<button class="pill" data-f="'+f.id+'" data-v="'+esc(v)+'">'+(f.id==='k'?esc(kraj(v)):esc(f.lab && f.id!=='l'?String(f.lab(v)).replace(/<[^>]+>/g,''):v))+' ×</button>')})});
  if(tylkoS)a.push('<button class="pill" data-staz="1">'+T.staz+' ×</button>');$('active').innerHTML=a.join('');$('active').querySelectorAll('.pill').forEach(function(p){p.onclick=function(){if(p.dataset.staz)tylkoS=false;else sel[p.dataset.f].delete(p.dataset.v);render()}});
  renderTop();renderSectors();renderFacets()}
