@@ -1,0 +1,17 @@
+name: Sonda Workday i strony kariery (bez Chrome)
+on: { workflow_dispatch: {} }
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q requests
+      - run: python3 narzedzia/sonda_workday_alt.py data/log/sonda/workday_alt.json
+      - run: |
+          git config user.name "keura-robot"; git config user.email "keura-robot@users.noreply.github.com"
+          git add data/log/sonda/workday_alt.json; git commit -qm "Sonda Workday i strony kariery $(date +%F)" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

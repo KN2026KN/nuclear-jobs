@@ -640,6 +640,8 @@ def _z_konfiguracji(c):
                 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kod'))
                 import reczne
                 imp = reczne.wczytaj(c['klucz'])
+                try: reczne.do_zebrania(c, imp)
+                except Exception as e2: print(zr, 'do_zebrania:', str(e2)[:150], flush=True)
                 if not imp: raise
                 H = {o['id']: o.get('html', '') for o in imp['oferty']}
                 lista = [{k: o.get(k, '') for k in ('id', 'url', 'tytul', 'lokalizacja', 'data')} for o in imp['oferty']]
