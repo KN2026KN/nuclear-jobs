@@ -629,24 +629,88 @@ def _przegladarka(c):
         return {'h1': h1, 'tekst': t}
     return list(W.values()), tresc, pelna, zamknij
 
+def _reczny_import(c):
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kod'))
+    import reczne
+    return reczne.wczytaj(c['klucz'])
+
+def _z_importem(c, pob):
+    """23.12.2026: lista z API Workday działa, ale treści odmówione (429) - treść z importu z Chrome, jeśli jest."""
+    H = []
+    def f(it):
+        try: return pob(it)
+        except RuntimeError as e:
+            if 'Workday' not in str(e): raise
+            if not H: H.append({o['id']: o.get('html', '') for o in ((_reczny_import(c) or {}).get('oferty') or [])})
+            if H[0].get(it['id']): return {'html': H[0][it['id']]}
+            raise
+    return f
+
+def _www_mapa(c, zr):
+    """23.12.2026: oferty z mapy strony (sitemap) własnej strony kariery, gdy API Workday odmawia runnerowi.
+    c['www_mapa'] = indeks map, c['www_wzor'] = wzorzec adresu oferty z grupą numeru (np. /job/(R\\d+)$).
+    Id oferty znanej już z Workday (kończy się _<numer>) zostaje bez zmian; nowe oferty: id = numer."""
+    r = get(c['www_mapa']); mapy = re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', r.text)
+    mapy = [u for u in mapy if u.endswith('.xml') and re.search(c.get('www_mapa_jezyk', r'-en\.xml$'), u)] or [c['www_mapa']]
+    zn = znane(zr); po_numerze = {}
+    for k in zn:
+        m = re.search(r'_([A-Z]*\d+)(?:-\d+)?$', k)
+        if m: po_numerze[m.group(1)] = k
+    L = {}
+    for mp in mapy:
+        time.sleep(2); x = get(mp).text
+        for u in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', x):
+            m = re.search(c['www_wzor'], u)
+            if not m: continue
+            nr = m.group(1); slug = u.rstrip('/').split('/')[-3] if u.count('/') >= 5 else ''
+            L[nr] = {'id': po_numerze.get(nr, nr), 'url': u, 'tytul': re.sub(r'[-_]+', ' ', urllib.parse.unquote(slug)).strip().capitalize(), 'lokalizacja': '', 'data': ''}
+    if len(L) < 10: raise RuntimeError(f'mapa strony: tylko {len(L)} ofert')
+    try: P = {o['id']: o for o in ((_reczny_import(c) or {}).get('oferty') or [])}   # tytuł i lokalizacja z ostatniego importu z Chrome
+    except Exception: P = {}
+    for it in L.values():
+        if it['id'] in P: it.update({k: P[it['id']].get(k) or it[k] for k in ('tytul', 'lokalizacja', 'data')})
+    def tresc(it):
+        time.sleep(2)
+        html = get(it['url']).text
+        h1, t = tekst_strony(html, c.get('sel'))
+        if h1: it['tytul'] = h1
+        if not it.get('lokalizacja'):
+            lok = [x for x in (re.search(r'"addressLocality"\s*:\s*"([^"]+)"', html), re.search(r'"addressCountry"\s*:\s*(?:\{[^}]*?"name"\s*:\s*)?"([^"]+)"', html)) if x]
+            if lok: it['lokalizacja'] = ', '.join(x.group(1) for x in lok)
+        return {'h1': h1, 'tekst': t}
+    return list(L.values()), tresc, True
+
 def _z_konfiguracji(c):
     def f(out, day):
         zr = 'pr_' + c['klucz']
         if c['typ'] == 'workday':
-            try: lista, pob, pelna = _workday(c['url'])
+            try:
+                lista, pob, pelna = _workday(c['url'])
+                pob = _z_importem(c, pob)
             except RuntimeError as e:
+                if '429 odmowa' in str(e) and c.get('www_mapa'):
+                    # 23.12.2026 (właściciel: „чтобы мой компьютер вообще не нужен был”): własna strona kariery pracodawcy
+                    # (robots.txt zezwala), id ofert znanych z Workday zachowane - bez duplikatów i bez ponownego pobierania treści
+                    try:
+                        lista, pob, pelna = _www_mapa(c, zr)
+                        print(f"{zr}: Workday 429 - strona kariery {c['www_mapa']}, ofert {len(lista)}", flush=True)
+                    except Exception as e3:
+                        print(zr, 'strona kariery:', str(e3)[:150], flush=True); lista = None
+                    if lista: e = None
+                if e is None: pass
+                else:
                 # 11.12.2026: Workday odmawia runnerowi - ręczny import z przeglądarki właściciela (kod/reczne.py), jeśli świeży
-                if '429 odmowa' not in str(e): raise
-                sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kod'))
-                import reczne
-                imp = reczne.wczytaj(c['klucz'])
-                try: reczne.do_zebrania(c, imp)
-                except Exception as e2: print(zr, 'do_zebrania:', str(e2)[:150], flush=True)
-                if not imp: raise
-                H = {o['id']: o.get('html', '') for o in imp['oferty']}
-                lista = [{k: o.get(k, '') for k in ('id', 'url', 'tytul', 'lokalizacja', 'data')} for o in imp['oferty']]
-                pob, pelna = (lambda it: {'html': H.get(it['id'], '')}), True
-                print(f"{zr}: Workday 429 - ręczny import z {imp.get('data', '?')}, ofert {len(lista)}", flush=True)
+                    if '429 odmowa' not in str(e): raise e
+                    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kod'))
+                    import reczne
+                    imp = reczne.wczytaj(c['klucz'])
+                    try: reczne.do_zebrania(c, imp)
+                    except Exception as e2: print(zr, 'do_zebrania:', str(e2)[:150], flush=True)
+                    if not imp: raise e
+                    H = {o['id']: o.get('html', '') for o in imp['oferty']}
+                    lista = [{k: o.get(k, '') for k in ('id', 'url', 'tytul', 'lokalizacja', 'data')} for o in imp['oferty']]
+                    pob, pelna = (lambda it: {'html': H.get(it['id'], '')}), True
+                    print(f"{zr}: Workday 429 - ręczny import z {imp.get('data', '?')}, ofert {len(lista)}", flush=True)
         elif c['typ'] == 'przegladarka': lista, pob, pelna, zamknij = _przegladarka(c)
         elif c['typ'] == 'smartrecruiters': lista, pob, pelna = _smartr(c['firma'])
         elif c['typ'] == 'greenhouse': lista, pob, pelna = _greenhouse(c['firma'])

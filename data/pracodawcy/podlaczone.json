@@ -484,7 +484,10 @@
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
   "limit_s": 180,
   "uwaga": "11.12.2026: Workday, raz na noc, przy 429 jedna próba po Retry-After (decyzja właściciela, wariant 2) - bez obchodzenia blokady",
-  "filtr": "jadrowy"
+  "filtr": "jadrowy",
+  "www_mapa": "https://careers.gevernova.com/sitemap.xml",
+  "www_wzor": "careers\\.gevernova\\.com/[^/]+/job/(R\\d+)$",
+  "uwaga_www": "23.12.2026: przy 429 z API Workday oferty z mapy strony careers.gevernova.com (robots.txt bez zakazów, sonda 23.12: 2117 ofert, strony 200) - bez Chrome właściciela"
  },
  {
   "klucz": "amentum",
