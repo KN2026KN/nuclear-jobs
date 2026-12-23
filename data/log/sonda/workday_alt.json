@@ -1,0 +1,90 @@
+{
+ "czas": "2026-12-23 18:13 UTC",
+ "workday": {
+  "awe": {
+   "http": 429,
+   "total": null
+  },
+  "xenergy": {
+   "http": 429,
+   "total": null
+  },
+  "brucepower": {
+   "http": 200,
+   "total": 27
+  },
+  "gevernova": {
+   "http": 429,
+   "total": null
+  },
+  "curtisswright": {
+   "http": 200,
+   "total": 363
+  },
+  "duke": {
+   "http": 200,
+   "total": 70
+  },
+  "vistra": {
+   "http": 429,
+   "total": null
+  },
+  "energynorthwest": {
+   "http": 429,
+   "total": null
+  },
+  "arabelle": {
+   "http": 429,
+   "total": null
+  },
+  "nordion": {
+   "http": 200,
+   "total": 145
+  },
+  "triumf": {
+   "http": 200,
+   "total": 3
+  }
+ },
+ "gevernova_www": {
+  "indeks": 200,
+  "mapy": [
+   "https://careers.gevernova.com/sitemap-5242e6cd-en.xml",
+   "https://careers.gevernova.com/sitemap-529d7eaf-fr.xml",
+   "https://careers.gevernova.com/sitemap-content.xml",
+   "https://careers.gevernova.com/sitemap-f30eb546-de.xml"
+  ],
+  "mapa_en": 200,
+  "ofert_w_mapie": 2117,
+  "przyklady": [
+   "https://careers.gevernova.com/lean-manufacturing-specialist/job/R5061716",
+   "https://careers.gevernova.com/operador-de-máquinas-a/job/R5060187",
+   "https://careers.gevernova.com/senior-ito-contract-manager/job/R5056565",
+   "https://careers.gevernova.com/engineering-manager/job/R5060295",
+   "https://careers.gevernova.com/consulting-engineer-hvdc-transformer-systems/job/R5058043"
+  ],
+  "strony": [
+   {
+    "url": "https://careers.gevernova.com/lean-manufacturing-specialist/job/R5061716",
+    "http": 200,
+    "dl_tekstu": 7992,
+    "nuclear": false,
+    "workday_link": true
+   },
+   {
+    "url": "https://careers.gevernova.com/operador-de-máquinas-a/job/R5060187",
+    "http": 200,
+    "dl_tekstu": 3161,
+    "nuclear": false,
+    "workday_link": true
+   },
+   {
+    "url": "https://careers.gevernova.com/senior-ito-contract-manager/job/R5056565",
+    "http": 200,
+    "dl_tekstu": 3801,
+    "nuclear": false,
+    "workday_link": true
+   }
+  ]
+ }
+}
