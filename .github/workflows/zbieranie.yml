@@ -34,7 +34,7 @@ jobs:
     if: needs.sprawdz.outputs.juz != '1'
     runs-on: ubuntu-latest
     # 01.12.2026: repo publiczne - minuty bez limitu; 40 min obcinało przebieg od 23.11 (zbieranie ~22 min + baza ~16 min)
-    timeout-minutes: 120
+    timeout-minutes: 240   # 23.12.2026: 120 min nie starczyło (zbieranie 43 min + baza)
     steps:
       - uses: actions/checkout@v4
         with:
@@ -113,7 +113,7 @@ jobs:
     needs: noc
     if: always() && needs.noc.result != 'skipped'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
