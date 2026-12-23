@@ -4,6 +4,9 @@ import json, re, html, hashlib, os, urllib.parse, gzip
 def _open(path):
     return gzip.open(path, 'rt', encoding='utf-8') if path.endswith('.gz') else open(path, encoding='utf-8')
 
+# 23.12.2026: odbudowa czyta te same treści z każdego dnia - wynik funkcji tekstowych zapamiętany (robot przekraczał 120 min)
+from kp_pamiec import pamietaj
+@pamietaj
 def clean_html(h):
     h = re.sub(r'(?i)<br\s*/?>|</p>|</li>|</div>|</h\d>|</tr>', '\n', h or '')
     h = re.sub(r'(?i)<li[^>]*>', '\n• ', h)
@@ -51,6 +54,7 @@ def split_sections(text):
         out[cur].append(l)
     return {k: v for k, v in out.items() if v}
 
+@pamietaj
 def mode_of(t):
     tl = t.lower()
     if re.search(r'#li-remote|fully remote|praca zdalna|100% zdaln|remote work', tl): return 'zdalnie'
@@ -290,6 +294,7 @@ def parse_ncbj(path, pam=None):
 # --- wynagrodzenie w dowolnej walucie (11.2026) ---------------------------------
 WAL = [('GBP', r'£|GBP'), ('EUR', r'€|EUR|euro'), ('USD', r'US\$|USD|\$'), ('CZK', r'Kč|CZK'), ('BGN', r'лв\.?|BGN'), ('RON', r'\bRON\b|\blei\b'),
        ('SEK', r'\bSEK\b|\bkr\b'), ('AED', r'AED'), ('CAD', r'CAD'), ('CHF', r'CHF'), ('PLN', r'PLN|zł')]
+@pamietaj
 def placa(text):
     """(min, max, okres, waluta); 11.11.2026: kwota „miesięczna” powyżej 25 000 EUR/GBP/USD/CHF/CAD to w praktyce roczna (np. Westinghouse Włochy: „€29.100 to €37.000 per month”)."""
     lo, hi, per, kod = _placa(text)
@@ -359,10 +364,12 @@ def placa_jedna(t):
 
 
 # --- nowe źródła świata: raw/RRRR-MM-DD/kp_sw_<źródło>_<dzień>.json (11.2026) ----------
+@pamietaj
 def _bez_osob(t):
     """Usuwa linie z danymi kontaktowymi rekruterów (e-mail, telefon, „Contact: Imię Nazwisko”)."""
     return '\n'.join(l for l in (t or '').split('\n') if not re.search(r'\S+@\S+\.\w+|\+?\d[\d \-]{8,}\d|^(contact|kontakt|recruiter|rekruter|kontaktní osoba|контакт)\b.{0,60}$', l.strip(), re.I))
 
+@pamietaj
 def napraw_kodowanie(s):
     """14.11.2026: Vattenfall zwraca UTF-8 odczytany jako Latin-1/cp1252 („AvfallsingenjÃ¶r”) - naprawa po kawałkach (w tekście bywają też poprawne znaki)."""
     if not s or not re.search(r'[ÂÃâÄÅ][\x80-\xbf\u0152\u0153\u0160\u0161\u0178\u017d\u017e\u02c6\u02dc\u2013-\u203a\u20ac\u2122¡-¿]', s): return s
@@ -377,8 +384,14 @@ def napraw_kodowanie(s):
 # 14.11.2026: Vattenfall wstawia pod ofertą listę innych ofert („Apply Apply … Salary Location Forsmark … Expiry Date”) - stąd farmy wiatrowe
 # „na Forsmarku”. Karty innych ofert usuwamy z tekstu dla filtra jądrowego; lokalizacja oferty idzie z meta (jobLocation).
 KARTA_RX = re.compile(r'(?:Apply\s+Apply\s+(?:(?!Apply\s+Apply).){0,200}?)?Salary\s+Location\s.{0,400}?Expiry Date\s+\S+', re.S)
+@pamietaj
 def bez_kart(t): return KARTA_RX.sub(' ', t or '')
 
+@pamietaj
+def _linie(t):
+    return tuple((x, re.sub(r'\s+', ' ', x).strip().lower()) for x in t.split('\n'))
+
+@pamietaj
 def _tytul_awaryjny(url, text):
     """15.11.2026: tytuł z adresu (…/elektryk-utrzymania-ruchu-123) albo z pierwszej sensownej linii treści."""
     for x in reversed(urllib.parse.urlparse(url).path.strip('/').split('/')):
@@ -409,10 +422,10 @@ def parse_swiat(path, pam=None):
     _tyt = {it['id']: (it.get('tytul') or '').strip().lower() for it in d.get('lista') or []}
     _ln = {}
     for i, t in TX.items():
-        for l in {re.sub(r'\s+', ' ', x).strip().lower() for x in t.split('\n')}:
+        for l in {n for _, n in _linie(t)}:
             if len(l) > 30: _ln.setdefault(l, set()).add(_tyt.get(i, i))
     STOPKA = {l for l, n in _ln.items() if len(n) >= 4}
-    bez_stopki = lambda t: '\n'.join(x for x in t.split('\n') if re.sub(r'\s+', ' ', x).strip().lower() not in STOPKA)
+    bez_stopki = lambda t: '\n'.join(x for x, n in _linie(t) if n not in STOPKA)
     for it in d.get('lista') or []:
         tr = pam.get(it['id']) or {}
         if not tr and not it.get('bez_tresci'): continue          # treść pobierze następna noc

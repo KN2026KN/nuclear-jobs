@@ -3,6 +3,7 @@
 # - kraj(): kod ISO kraju z lokalizacji (miasto / nazwa kraju)
 # - tylko_analiza(): Rosatom i spółki, Rosja, Białoruś, Węgry (w całości, także Paks II) -> w bazie TAK, na stronie NIE
 # - jezyk(): język ogłoszenia (langdetect, gdy jest; inaczej prosta heurystyka)
+from kp_pamiec import pamietaj
 import re
 
 TYP = {'bud': 'w budowie', 'eks': 'w eksploatacji', 'smr': 'SMR', 'bad': 'reaktor badawczy', 'fuz': 'fuzja',
@@ -150,6 +151,7 @@ NAZWA_EN = {'PL': 'Poland', 'CZ': 'Czechia', 'SK': 'Slovakia', 'BG': 'Bulgaria',
             'KR': 'South Korea', 'JP': 'Japan', 'CN': 'China', 'ZA': 'South Africa', 'BR': 'Brazil', 'AR': 'Argentina', 'TR': 'Türkiye', 'EG': 'Egypt', 'BD': 'Bangladesh', 'IR': 'Iran',
             'HU': 'Hungary', 'RU': 'Russia', 'BY': 'Belarus', 'SA': 'Saudi Arabia', 'QA': 'Qatar', 'AU': 'Australia', 'MX': 'Mexico', 'SG': 'Singapore', 'VN': 'Vietnam', 'PH': 'Philippines', 'PK': 'Pakistan', 'UZ': 'Uzbekistan', 'KZ': 'Kazakhstan', 'NZ': 'New Zealand'}
 
+@pamietaj
 def kraj(*teksty, domyslny=None):
     """Pierwszy kraj rozpoznany w lokalizacji (kolejność: przekazane teksty od najbardziej konkretnego)."""
     for t in teksty:
@@ -163,6 +165,7 @@ def kraj(*teksty, domyslny=None):
             if rx.search(t): return kod
     return domyslny
 
+@pamietaj
 def projekt(tytul='', lokalizacja='', tekst='', pracodawca=''):
     """(etykieta, typ) albo (None, None). Najpierw tytuł i lokalizacja, potem treść (pierwsze 4000 znaków)."""
     for n, zrodlo in enumerate((f'{tytul} {lokalizacja}', pracodawca or '', (tekst or '')[:4000])):
@@ -171,6 +174,7 @@ def projekt(tytul='', lokalizacja='', tekst='', pracodawca=''):
             if rx.search(zrodlo): return e, t
     return None, None
 
+@pamietaj
 def tylko_analiza(pracodawca='', kraj_kod=None, projekt_et=None, tekst=''):
     if kraj_kod in WYKLUCZONE_KRAJE: return True
     if projekt_et in ANALIZA_PROJEKTY: return True
@@ -187,6 +191,7 @@ JEZYKI = {'pl': 'PL', 'en': 'EN', 'fr': 'FR', 'de': 'DE', 'cs': 'CS', 'sk': 'SK'
 _HEUR = [('PL', r'\b(oraz|wymagania|obowiązk|doświadczen|się|który|będzie|praca)\b'), ('FR', r'\b(et|vous|pour|avec|des|poste|expérience)\b'),
          ('DE', r'\b(und|Sie|mit|für|die|der|Erfahrung)\b'), ('CS', r'\b(a|pro|zkušenost|práce|nabízíme|požadujeme)\b'), ('EN', r'\b(the|and|you|with|experience|will)\b')]
 
+@pamietaj
 def jezyk(tekst):
     t = re.sub(r'https?://\S+|\S+@\S+', ' ', tekst or '')[:5000]
     if len(t.strip()) < 40: return None

@@ -60,7 +60,6 @@ def ingest(db, day, source, firm, recs, full_list=True):
     cur = db.cursor(); seen = set()
     for r in recs:
         key = f"{r['firm']}:{r['ext_id']}"; seen.add(key)
-        sec = split_sections(r['text']); tags = extract(sec, r['text'])
         payload = json.dumps([r['title'], r['city'], r['mode'], r['sal_min'], r['sal_max'], r['sal_period'], r['text']], ensure_ascii=False)
         hh = h12(payload)
         row = cur.execute('SELECT status, first_seen, last_seen FROM jobs WHERE job_key=?', (key,)).fetchone()
@@ -76,6 +75,7 @@ def ingest(db, day, source, firm, recs, full_list=True):
                 cur.execute('INSERT INTO events VALUES(?,?,?,?)', (key, day, 'wznowiona', source))
         last = cur.execute('SELECT hash, sal_min, sal_max, title, mode, tags FROM versions WHERE job_key=? AND seen<=? ORDER BY seen DESC, id DESC LIMIT 1', (key, day)).fetchone()
         if not last or last[0] != hh:
+            sec = split_sections(r['text']); tags = extract(sec, r['text'])   # 23.12.2026: tylko dla nowej wersji (wcześniej każda oferta każdego dnia)
             if last:
                 ch = []
                 if (last[1], last[2]) != (r['sal_min'], r['sal_max']): ch.append(f"wynagrodzenie {last[1]}-{last[2]} -> {r['sal_min']}-{r['sal_max']}")

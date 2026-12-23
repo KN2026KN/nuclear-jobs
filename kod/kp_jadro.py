@@ -7,6 +7,7 @@
 # Obiekt rozpoznajemy po tytule i lokalizacji, potem po początku treści. Reaktory badawcze, fuzja i instytucje - bez tego wyjątku.
 # Klasy pracodawców (12.11.2026, data/pracodawcy/klasy.json): A - firma jądrowa, każda oferta się liczy; B - energetyka mieszana; C - reszta.
 import re, os, json
+from kp_pamiec import pamietaj
 from kp_projekty import projekt as _projekt
 
 def _klasy():
@@ -55,6 +56,10 @@ def stanowisko_jadrowe(tytul, obszar_):
     return obszar_ not in WSPIERAJACE
 
 def jadrowa(pracodawca, tytul, sekcje):
+    return _jadrowa(pracodawca, tytul, tuple(tuple(s) for s in sekcje))
+
+@pamietaj
+def _jadrowa(pracodawca, tytul, sekcje):
     """sekcje: lista (typ, tekst). Zwraca (True/False, trafienie)."""
     if PROJEKT.search(pracodawca or ''): return True, 'projekt'
     k, n = klasa(pracodawca)
