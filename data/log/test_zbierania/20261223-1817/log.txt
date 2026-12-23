@@ -1,0 +1,4 @@
+pominięte - zakaz właściciela strony: ['cez', 'hh', 'pr_nagra', 'rosatom']
+pr_gevernova: Workday 429 - strona kariery https://careers.gevernova.com/sitemap.xml, ofert 2081
+pr_gevernova {'ok': True, 'n': (2081, 83), 's': 185, 'od_startu': 185}
+PLIK kp_sw_pr_gevernova_202612231817.json lista 2081 tresci 83 miejsca [('Количество месторасположе', 420), ('Remote', 181), ('Greenville', 75), ('Schenectady', 61)]
