@@ -1,0 +1,66 @@
+{
+ "arabelle": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 361,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Arabelle Solutions",
+  "url": "https://arabellesolutions.wd3.myworkdayjobs.com/Arabelle_Solutions"
+ },
+ "awe": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 89,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "AWE",
+  "url": "https://awepeople.wd3.myworkdayjobs.com/External_Careers"
+ },
+ "brucepower": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 27,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Bruce Power",
+  "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower"
+ },
+ "curtisswright": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 361,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Curtiss-Wright",
+  "url": "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site"
+ },
+ "duke": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 79,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Duke Energy",
+  "url": "https://dukeenergy.wd1.myworkdayjobs.com/search"
+ },
+ "energynorthwest": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 9,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Energy Northwest",
+  "url": "https://energynorthwest.wd1.myworkdayjobs.com/External"
+ },
+ "vistra": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 166,
+  "ostatni_import": "2026-12-20",
+  "pracodawca": "Vistra",
+  "url": "https://vst.wd5.myworkdayjobs.com/vistra_careers"
+ },
+ "xenergy": {
+  "import_uzyty": true,
+  "odmowa": "2026-12-24",
+  "ofert": 97,
+  "ostatni_import": "2026-12-19",
+  "pracodawca": "X-energy",
+  "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS"
+ }
+}

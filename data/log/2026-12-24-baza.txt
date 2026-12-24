@@ -1,0 +1,431 @@
+UWAGA 2026-11-10 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-10 cea: lista niepełna - bez zamykania ofert
+UWAGA 2026-11-10 cea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-10 snn: lista niepełna - bez zamykania ofert
+UWAGA 2026-11-10 snn: 42 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-10 vattenfall: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-11 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-11 kprm: 14 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-11 pr_egis: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-11 pr_nda: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-11 pr_ukaea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-12 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-12 kprm: 14 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-12 pr_nda: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-12 pr_ukaea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-13 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-13 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-14 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-14 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-14 pr_ukaea: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-15 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-15 pej: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-15 pracuj: 8 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-15 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-15 orano: 119 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-16 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-16 pej: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-16 pracuj: 8 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-16 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-17 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-17 pej: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-17 pracuj: 8 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-17 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-17 snn: lista niepełna - bez zamykania ofert
+UWAGA 2026-11-17 snn: 53 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-18 ncbj: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-18 pej: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-18 kprm: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-18 pr_nda: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-19 pej: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-19 kprm: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-19 szc: 18 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-20 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-20 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-20 pr_egis: 14 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-20 szc: 14 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-21 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-21 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-21 szc: 19 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-22 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-22 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-22 szc: 19 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-23 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-23 fortum: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-23 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-23 szc: 18 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-24 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-24 fortum: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-24 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-24 szc: 19 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-24 vattenfall: 54 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-25 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-25 fortum: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-25 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-25 szc: 17 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-26 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-26 fortum: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-26 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-26 szc: 17 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-26 vattenfall: 51 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-27 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-27 fortum: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-27 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-27 szc: 17 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-28 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-28 fortum: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-28 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-28 szc: 17 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-28 vattenfall: 61 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-29 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-29 fortum: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-29 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-29 szc: 17 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-30 pej: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-30 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-30 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-30 szc: 16 ofert - wczytane bez zamykania ofert
+UWAGA 2026-11-30 vattenfall: 52 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-01 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-01 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-01 szc: 15 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-03 fortum: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-03 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-03 pr_enec: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-03 pr_ukaea: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-03 szc: 21 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 fortum: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 pr_enec: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 pr_ukaea: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 szc: 22 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-04 vattenfall: 37 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-05 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-05 pr_enec: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-05 pr_nda: lista niepełna - bez zamykania ofert
+UWAGA 2026-12-05 pr_nda: 28 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-05 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-05 szc: 18 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-06 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-06 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-06 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-06 szc: 18 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-06 vattenfall: 38 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-07 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-07 kznpp: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-07 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-07 pr_ukaea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-07 szc: 19 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 kznpp: 6 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 opg: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_gsz_belaes: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_jaea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_seas: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_sellafield: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 pr_ukaea: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 szc: 18 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-08 vattenfall: 21 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-09 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-09 kznpp: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-09 szc: 16 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 kznpp: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 pr_sellafield: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 szc: 15 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-10 vattenfall: 29 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 kznpp: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 pr_sellafield: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-11 szc: 15 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 kznpp: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-12 vattenfall: 36 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 kznpp: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-13 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 kznpp: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-14 vattenfall: 33 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-15 szc: 11 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_nuscale: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 pr_xenergy: 59 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 szc: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-16 vattenfall: 38 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 fortum: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 opg: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_amentum: lista niepełna - bez zamykania ofert
+UWAGA 2026-12-17 pr_amentum: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_nuscale: 8 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-17 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 opg: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_nuscale: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 pr_xenergy: 58 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-18 vattenfall: 52 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 opg: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_nuscale: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 pr_xenergy: 60 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-19 szc: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 opg: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_nuscale: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-20 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 opg: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_duke: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_nuscale: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_psi: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-21 szc: 13 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 fortum: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 opg: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_duke: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_nuscale: 7 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 pr_ukaea: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-22 szc: 11 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 opg: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_budimex: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_duke: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_nuscale: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 pr_ukaea: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-23 szc: 12 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 ncbj: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 fortum: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 iter: 3 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 opg: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_doraco: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_duke: 4 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_famak: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_nuscale: 5 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_psi: 1 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_pxinfra: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_sellafield: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_triumf: 2 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 pr_udt: 0 ofert - wczytane bez zamykania ofert
+UWAGA 2026-12-24 szc: 14 ofert - wczytane bez zamykania ofert
+('bechtel', 'closed', 119)
+('bechtel', 'open', 114)
+('cea', 'closed', 23)
+('cea', 'open', 32)
+('cez', 'closed', 1)
+('cez', 'open', 6)
+('clor', 'open', 4)
+('edf_rss', 'closed', 215)
+('edf_rss', 'open', 266)
+('edfuk', 'closed', 35)
+('edfuk', 'open', 16)
+('f4e', 'open', 4)
+('fortum', 'closed', 2)
+('fortum', 'open', 19)
+('hpc', 'closed', 272)
+('hpc', 'open', 195)
+('iaea', 'closed', 36)
+('iaea', 'open', 15)
+('iter', 'closed', 2)
+('iter', 'open', 27)
+('kprm', 'open', 110)
+('kznpp', 'closed', 6)
+('kznpp', 'open', 13)
+('ncbj', 'open', 2)
+('opg', 'open', 8)
+('orano', 'closed', 418)
+('orano', 'open', 233)
+('pej', 'closed', 103)
+('pej', 'open', 7)
+('pr_amentum', 'closed', 10)
+('pr_amentum', 'open', 147)
+('pr_anav', 'open', 2)
+('pr_arabelle', 'closed', 24)
+('pr_arabelle', 'open', 361)
+('pr_assystem', 'closed', 117)
+('pr_assystem', 'open', 605)
+('pr_atkinsrealis', 'closed', 65)
+('pr_atkinsrealis', 'open', 158)
+('pr_awe', 'closed', 34)
+('pr_awe', 'open', 89)
+('pr_axpo', 'closed', 12)
+('pr_axpo', 'open', 8)
+('pr_blykalla', 'closed', 2)
+('pr_blykalla', 'open', 20)
+('pr_boccard', 'closed', 16)
+('pr_boccard', 'open', 41)
+('pr_brucepower', 'closed', 1)
+('pr_brucepower', 'open', 27)
+('pr_budimex', 'open', 1)
+('pr_cfs', 'closed', 18)
+('pr_cfs', 'open', 139)
+('pr_curtisswright', 'closed', 12)
+('pr_curtisswright', 'open', 89)
+('pr_duke', 'open', 11)
+('pr_egis', 'closed', 72)
+('pr_egis', 'open', 32)
+('pr_endel', 'closed', 20)
+('pr_endel', 'open', 100)
+('pr_enec', 'closed', 9)
+('pr_enec', 'open', 66)
+('pr_energynorthwest', 'closed', 2)
+('pr_energynorthwest', 'open', 8)
+('pr_generalmatter', 'closed', 8)
+('pr_generalmatter', 'open', 149)
+('pr_gevernova', 'closed', 790)
+('pr_gevernova', 'open', 1990)
+('pr_gns', 'closed', 4)
+('pr_gns', 'open', 5)
+('pr_gsz_belaes', 'closed', 10)
+('pr_gsz_belaes', 'open', 76)
+('pr_jaea', 'closed', 1)
+('pr_jaea', 'open', 5)
+('pr_kairos', 'closed', 7)
+('pr_kairos', 'open', 92)
+('pr_lastenergy', 'open', 25)
+('pr_nagra', 'open', 2)
+('pr_nda', 'closed', 54)
+('pr_nda', 'open', 34)
+('pr_nordion', 'closed', 1)
+('pr_nordion', 'open', 4)
+('pr_nuscale', 'closed', 5)
+('pr_nuscale', 'open', 20)
+('pr_oklo', 'closed', 5)
+('pr_oklo', 'open', 63)
+('pr_psi', 'open', 3)
+('pr_seas', 'closed', 16)
+('pr_seas', 'open', 60)
+('pr_sellafield', 'closed', 1)
+('pr_sellafield', 'open', 7)
+('pr_technicatome', 'closed', 14)
+('pr_technicatome', 'open', 57)
+('pr_terrapower', 'closed', 23)
+('pr_terrapower', 'open', 94)
+('pr_tnc', 'closed', 3)
+('pr_tnc', 'open', 54)
+('pr_triumf', 'closed', 1)
+('pr_triumf', 'open', 3)
+('pr_ukaea', 'closed', 46)
+('pr_ukaea', 'open', 15)
+('pr_vistra', 'closed', 11)
+('pr_vistra', 'open', 64)
+('pr_xenergy', 'closed', 47)
+('pr_xenergy', 'open', 97)
+('pracuj', 'closed', 17)
+('pracuj', 'open', 16)
+('snn', 'closed', 7)
+('snn', 'open', 82)
+('szc', 'closed', 11)
+('szc', 'open', 72)
+('vattenfall', 'closed', 119)
+('vattenfall', 'open', 103)
+('westinghouse', 'closed', 623)
+('westinghouse', 'open', 1104)
+migawki listy PEJ: (18, 3)
