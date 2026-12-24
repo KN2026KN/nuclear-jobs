@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-24",
+ "godzina": "18:52",
+ "zrodla": {
+  "arabelle": {
+   "stan": "ok",
+   "ofert": 371,
+   "nowych": 23,
+   "uwagi": ""
+  },
+  "awe": {
+   "stan": "ok",
+   "ofert": 121,
+   "nowych": 39,
+   "uwagi": ""
+  },
+  "brucepower": {
+   "stan": "ok",
+   "ofert": 27,
+   "nowych": 6,
+   "uwagi": ""
+  },
+  "curtisswright": {
+   "stan": "ok",
+   "ofert": 363,
+   "nowych": 14,
+   "uwagi": ""
+  },
+  "duke": {
+   "stan": "ok",
+   "ofert": 67,
+   "nowych": 12,
+   "uwagi": ""
+  },
+  "energynorthwest": {
+   "stan": "ok",
+   "ofert": 11,
+   "nowych": 3,
+   "uwagi": ""
+  },
+  "vistra": {
+   "stan": "ok",
+   "ofert": 169,
+   "nowych": 7,
+   "uwagi": ""
+  },
+  "xenergy": {
+   "stan": "ok",
+   "ofert": 88,
+   "nowych": 10,
+   "uwagi": ""
+  }
+ },
+ "bledy": []
+}
