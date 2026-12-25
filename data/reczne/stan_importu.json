@@ -1,53 +1,59 @@
 {
- "data": "2026-12-24",
- "godzina": "18:52",
+ "data": "2026-12-25",
+ "godzina": "18:50",
  "zrodla": {
   "arabelle": {
    "stan": "ok",
    "ofert": 371,
-   "nowych": 23,
+   "nowych": 0,
    "uwagi": ""
   },
   "awe": {
    "stan": "ok",
    "ofert": 121,
-   "nowych": 39,
+   "nowych": 0,
    "uwagi": ""
   },
   "brucepower": {
    "stan": "ok",
    "ofert": 27,
-   "nowych": 6,
+   "nowych": 0,
    "uwagi": ""
   },
   "curtisswright": {
    "stan": "ok",
-   "ofert": 363,
-   "nowych": 14,
+   "ofert": 364,
+   "nowych": 2,
    "uwagi": ""
   },
   "duke": {
    "stan": "ok",
-   "ofert": 67,
-   "nowych": 12,
+   "ofert": 65,
+   "nowych": 1,
    "uwagi": ""
   },
   "energynorthwest": {
    "stan": "ok",
    "ofert": 11,
-   "nowych": 3,
+   "nowych": 0,
+   "uwagi": ""
+  },
+  "nordion": {
+   "stan": "ok",
+   "ofert": 145,
+   "nowych": 7,
    "uwagi": ""
   },
   "vistra": {
    "stan": "ok",
    "ofert": 169,
-   "nowych": 7,
+   "nowych": 0,
    "uwagi": ""
   },
   "xenergy": {
    "stan": "ok",
    "ofert": 88,
-   "nowych": 10,
+   "nowych": 0,
    "uwagi": ""
   }
  },
