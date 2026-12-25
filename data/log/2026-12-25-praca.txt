@@ -1,0 +1,38 @@
+ofert na stronie: 7144 | kraje: {'US': 3226, 'FR': 1569, 'GB': 995, 'CA': 319, 'IN': 176, 'PL': 159, 'SE': 134, 'RO': 98, 'AE': 77, 'SK': 65, 'DE': 59, 'ES': 55, 'IT': 39, 'SG': 29, 'BG': 16, 'CH': 16, 'CZ': 14, 'AT': 14, 'BE': 12, 'SA': 11, 'JP': 10, 'CN': 8, 'FI': 7, 'NL': 6, 'AU': 5, 'BR': 5, 'MX': 4, 'EG': 4, 'TR': 3, 'NO': 2, 'ZA': 2, 'KR': 2, 'DK': 1, 'KZ': 1, 'VN': 1} | sektory: {'bud': 995, 'dos': 5141, 'odp': 162, 'eks': 538, 'nau': 294, 'doz': 14} | pracodawcy: 62 | pominięte: {'tylko_analiza': 89, 'po_terminie': 112, 'duplikat': 11}
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/nuclear-jobs/nuclear-jobs/strona/praca_publikuj.py", line 32, in <module>
+    ok = zapisz(STRONA_PL, open(sys.argv[1], encoding='utf-8').read(), 'pl')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nuclear-jobs/nuclear-jobs/strona/praca_publikuj.py", line 14, in zapisz
+    teraz = requests.get(api + '?context=edit&_fields=status,content', auth=(U, P), headers=UA, timeout=60).json()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+panel: ofert w historii 10856 | otwartych 7349 | z wynagrodzeniem 4051
+statystyki: 7267 otwartych, 89 tylko do analizy, 62 okresów
+Traceback (most recent call last):
+  File "/home/runner/work/nuclear-jobs/nuclear-jobs/strona/statystyki_publikuj.py", line 18, in <module>
+    r.raise_for_status(); s = r.json()
+    ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://keura.eu/wp-json/wp/v2/pages?slug=kp-statystyki-dane&status=private%2Cdraft%2Cpublish&context=edit&_fields=id%2Cstatus
+czas do statystyk: 3299 s
+kursy: 2026-12-24 walut 49 | PPP krajów 206
