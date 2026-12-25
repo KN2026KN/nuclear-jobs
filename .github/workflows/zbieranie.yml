@@ -88,6 +88,12 @@ jobs:
           python3 kod/statystyki.py /tmp/kp.sqlite $DAY data/statystyki/$DAY.json 2>&1 | tee -a data/log/$DAY-praca.txt
           python3 strona/statystyki_publikuj.py data/statystyki/$DAY.json 2>&1 | tee -a data/log/$DAY-praca.txt
           echo "czas do statystyk: $(( $(date +%s) - START )) s" | tee -a data/log/$DAY-praca.txt
+      - name: Oferty podające ISO 19443, NQA-1 albo ISO 9001 (sygnał dla rejestru ISO 19443, prywatna strona WP; 25.12.2026)
+        continue-on-error: true
+        env:
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: python3 kod/oferty_normy.py /tmp/kp.sqlite $DAY /tmp/oferty_normy.json publikuj 2>&1 | tee -a data/log/$DAY-praca.txt
       - name: Kursy walut i PPP (dla kalkulatora; zapis razem z danymi)
         continue-on-error: true
         run: python3 kod/kursy.py 2>&1 | tail -3 | tee -a data/log/$DAY-praca.txt
