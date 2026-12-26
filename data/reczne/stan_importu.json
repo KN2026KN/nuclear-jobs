@@ -1,11 +1,11 @@
 {
- "data": "2026-12-25",
- "godzina": "18:50",
+ "data": "2026-12-26",
+ "godzina": "18:51",
  "zrodla": {
   "arabelle": {
    "stan": "ok",
-   "ofert": 371,
-   "nowych": 0,
+   "ofert": 372,
+   "nowych": 1,
    "uwagi": ""
   },
   "awe": {
@@ -23,13 +23,13 @@
   "curtisswright": {
    "stan": "ok",
    "ofert": 364,
-   "nowych": 2,
+   "nowych": 0,
    "uwagi": ""
   },
   "duke": {
    "stan": "ok",
-   "ofert": 65,
-   "nowych": 1,
+   "ofert": 62,
+   "nowych": 0,
    "uwagi": ""
   },
   "energynorthwest": {
@@ -41,7 +41,7 @@
   "nordion": {
    "stan": "ok",
    "ofert": 145,
-   "nowych": 7,
+   "nowych": 0,
    "uwagi": ""
   },
   "vistra": {
