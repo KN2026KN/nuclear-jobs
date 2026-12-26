@@ -1,0 +1,10 @@
+ofert na stronie: 7116 | kraje: {'US': 3250, 'FR': 1565, 'GB': 989, 'CA': 315, 'IN': 158, 'PL': 157, 'SE': 134, 'RO': 96, 'AE': 76, 'SK': 65, 'DE': 59, 'ES': 55, 'IT': 39, 'SG': 28, 'BG': 16, 'CH': 15, 'CZ': 14, 'AT': 14, 'BE': 12, 'JP': 10, 'SA': 9, 'FI': 7, 'CN': 7, 'AU': 5, 'NL': 5, 'EG': 4, 'MX': 3, 'NO': 2, 'ZA': 2, 'KR': 2, 'DK': 1, 'KZ': 1, 'TR': 1} | sektory: {'bud': 990, 'dos': 5119, 'odp': 163, 'eks': 536, 'nau': 294, 'doz': 14} | pracodawcy: 62 | pominięte: {'tylko_analiza': 89, 'po_terminie': 112, 'duplikat': 10}
+praca pl: strona 7194, zapisano 7116 ofert, status private, zgodne po odczycie: True
+praca en: strona 7238, zapisano 7116 ofert, status private, zgodne po odczycie: True
+panel: ofert w historii 10856 | otwartych 7321 | z wynagrodzeniem 4051
+statystyki: 7238 otwartych, 89 tylko do analizy, 62 okresów
+statystyki: strona 7240 status private bajtów 391660
+czas do statystyk: 2646 s
+oferty z normami: 253 {'ISO 19443': 61, 'ASME NQA-1': 153, 'ISO 9001': 78} pracodawców 28
+oferty z normami: strona 7800 private
+kursy: 2026-12-24 walut 49 | PPP krajów 206
